@@ -8,8 +8,8 @@
       "city": "Ibiza",
       "target_query": "ibiza hippy markets",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/hippy-markets/",
-      "status": "committed",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "4018e0aa25340a47bf8dd5108e2f02a671ec3222",
       "research_sources": [
         {
           "url": "https://lasdalias.es/en/markets",
@@ -63,11 +63,24 @@
         "editorial": "Full candidate HTML reviewed against official operator pages. No prices, guaranteed openings, search volumes, imagery, firsthand visits or invented Spotify URLs.",
         "music": "Live established Ibiza public-page iframe loaded Shryder Season by Shaddow - Topic and Play video control; oEmbed unavailable through search.",
         "responsive": "Full HTML and shared CSS reviewed; two-column cards and music/grid stack at 760px, wrapping links and full-width mobile buttons.",
-        "visual_preview": "Prepublication local render unavailable: installed Playwright has no Chromium executable. Full HTML and responsive CSS reviewed. Live desktop visual verification follows publication."
+        "visual_preview": "Live desktop hero and two-column market comparison visually reviewed in Chrome. Shaddow player loaded title, artist and Play video control. Mobile layout source-reviewed; local Chromium render unavailable."
       },
       "maintenance": "Current main 5edb776 reconciled with full recursive checkout and state: no pending or same-day property. Ibiza hub and music verified live. Recovered Nov 26 candidate research after environment failure. JDM deferral retained. Expired 27–28 November Pattaya fireworks entry and FAQ; retained source-check dates and durable URL.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 46210482144,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/46210482144",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-11-29T01:18:39.186Z",
+        "initial_public_check": "404 while exact-SHA Pages workflow was still in progress; reload after success returned expected new guide",
+        "public_checks": {
+          "title": "Ibiza Hippy Markets: Las Dalias or Punta Arabí? | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/hippy-markets/",
+          "property_marker": "Ibiza Property #4 · Hippy markets",
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "method": "Live browser DOM and visual inspection after exact production SHA Pages workflow succeeded; canonical, expected marker, links and loaded Shaddow player checked. No indexing claim."
+        }
       }
     },
     {
