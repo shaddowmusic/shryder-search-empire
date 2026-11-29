@@ -2,6 +2,75 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-11-29",
+      "property_number": 4,
+      "path": "cities/ibiza/hippy-markets/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza hippy markets",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/hippy-markets/",
+      "status": "committed",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://lasdalias.es/en/markets",
+          "checked_at": "2026-11-29",
+          "supported_facts": [
+            "Sant Carles market; separate June–September night-market format. General January guidance conflicts and 2024 download remains; exact times and year-round opening promises omitted."
+          ]
+        },
+        {
+          "url": "https://lasdalias.es/eventos",
+          "checked_at": "2026-11-29",
+          "supported_facts": [
+            "Dated agenda lists November/December weekend markets, January special markets and break; garden and Akasha activities separate. No event dates copied into new durable guide."
+          ]
+        },
+        {
+          "url": "https://www.hippymarket.info/en/market/",
+          "checked_at": "2026-11-29",
+          "supported_facts": [
+            "Published Wednesday April–October season; crafts, fashion, jewellery, food and music; hotel grounds. No winter opening asserted."
+          ]
+        },
+        {
+          "url": "https://www.hippymarket.info/en/contact/",
+          "checked_at": "2026-11-29",
+          "supported_facts": [
+            "Es Canar, Santa Eularia des Riu, FERGUS Style Punta Arabi grounds. Transport timetable and duration claims omitted."
+          ]
+        },
+        {
+          "url": "https://keywordtool.io/",
+          "checked_at": "2026-11-29",
+          "supported_facts": [
+            "Free Google English global suggestions: ibiza hippy markets; what days are the hippy markets in ibiza; hippy markets ibiza saturday; hippy markets ibiza sunday; hippy markets ibiza wednesday. Keyword text only; no cached metrics or volume claim."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/",
+          "checked_at": "2026-11-29",
+          "supported_facts": [
+            "Live public iframe loaded Shryder Season title, Shaddow - Topic channel and Play video control for Z68yCwcvCOk."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh free autocomplete supports market choice by day and season; current primary operator pages support two distinct options.",
+        "distinctiveness": "Craft-shopping location, seasonal calendar and seller questions; distinct from winter nightlife, overnight hotels and sunset scenery."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete current checkout with edits.",
+        "editorial": "Full candidate HTML reviewed against official operator pages. No prices, guaranteed openings, search volumes, imagery, firsthand visits or invented Spotify URLs.",
+        "music": "Live established Ibiza public-page iframe loaded Shryder Season by Shaddow - Topic and Play video control; oEmbed unavailable through search.",
+        "responsive": "Full HTML and shared CSS reviewed; two-column cards and music/grid stack at 760px, wrapping links and full-width mobile buttons.",
+        "visual_preview": "Prepublication local render unavailable: installed Playwright has no Chromium executable. Full HTML and responsive CSS reviewed. Live desktop visual verification follows publication."
+      },
+      "maintenance": "Current main 5edb776 reconciled with full recursive checkout and state: no pending or same-day property. Ibiza hub and music verified live. Recovered Nov 26 candidate research after environment failure. JDM deferral retained. Expired 27–28 November Pattaya fireworks entry and FAQ; retained source-check dates and durable URL.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-11-24",
       "property_number": 3,
       "path": "cities/ibiza/sunset-spots/index.html",

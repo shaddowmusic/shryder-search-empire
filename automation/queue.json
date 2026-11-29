@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "properties": [
+    {
+      "property_number": 4,
+      "path": "cities/ibiza/hippy-markets/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza hippy markets",
+      "status": "committed"
+    },
     {
       "property_number": 3,
       "path": "cities/ibiza/sunset-spots/index.html",
