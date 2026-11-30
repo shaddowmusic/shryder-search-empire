@@ -8,8 +8,8 @@
       "city": "Ibiza",
       "target_query": "what to do in ibiza old town",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/old-town-walk/",
-      "status": "committed",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "df6ba6a2f4e53c175d161bfee9bd0aa948e7d0ce",
       "research_sources": [
         {
           "url": "https://turismo.eivissa.es/el-recinto-amurallado-de-dalt-vila",
@@ -63,11 +63,26 @@
         "editorial": "Full candidate factual review against opened primary sources; no invented hours, prices, precise duration, firsthand experience, imagery or Spotify URL. No step-free or all-access promise.",
         "music": "Existing Shryder Season module rechecked live on latest public Ibiza guide, title and artist loaded.",
         "responsive": "Full candidate HTML and shared responsive CSS reviewed: cards/grid/music stack at 760px, fluid 16:9 iframe, wrapping source links and full-width mobile buttons.",
-        "visual_preview": "Prepublication local rendered preview unavailable; source-reviewed responsive layout. Live browser visual review follows deployment."
+        "visual_preview": "Live desktop hero and three-column walking-route cards visually checked in Chrome, with readable text and wrapping links. Loaded player showed Shryder Season, Shaddow - Topic and Play video control. Mobile layout source-reviewed, not rendered."
       },
       "maintenance": "Current main a5626fc and recursive full checkout reconciled with queue and run records: no pending or same-day property; all published queue paths exist. Latest Ibiza property matched live. Pattaya October race and November fireworks already archived; remaining December entries not expired. Existing JDM deferral retained.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 46335059577,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/46335059577",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-11-30T01:29:27.284Z",
+        "public_checks": {
+          "title": "Ibiza Old Town Walk: Choose Your Dalt Vila Route | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/old-town-walk/",
+          "property_marker": "Ibiza Property #5 · Old Town walk",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow succeeded; browser DOM and desktop screenshots verified guide; player title/artist/control loaded. Hub initially showed cached prior version, then one reload showed new guide link. Public sitemap contained canonical new URL. No indexing claim."
+        }
       }
     },
     {
