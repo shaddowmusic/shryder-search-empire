@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "properties": [
+    {
+      "property_number": 5,
+      "path": "cities/ibiza/old-town-walk/index.html",
+      "city": "Ibiza",
+      "target_query": "what to do in ibiza old town",
+      "status": "committed"
+    },
     {
       "property_number": 4,
       "path": "cities/ibiza/hippy-markets/index.html",

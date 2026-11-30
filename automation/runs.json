@@ -2,6 +2,75 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-11-30",
+      "property_number": 5,
+      "path": "cities/ibiza/old-town-walk/index.html",
+      "city": "Ibiza",
+      "target_query": "what to do in ibiza old town",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/old-town-walk/",
+      "status": "committed",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://turismo.eivissa.es/el-recinto-amurallado-de-dalt-vila",
+          "checked_at": "2026-11-30",
+          "supported_facts": [
+            "Portal de ses Taules faces La Marina; Rastrillo courtyard; bastion route through Santa Llucia, Ronda Narcis Puget Vinas and Sant Joan; city and port views. Physical terrain includes ascent and tunnels. No continuous access claim."
+          ]
+        },
+        {
+          "url": "https://www.illesbalears.travel/en/ibiza/discover-dalt-vila",
+          "checked_at": "2026-11-30",
+          "supported_facts": [
+            "Placa de Vila connected to main gateway; interior route through Santa Creu, Sant Antoni, Placa del Sol, Joan Roman, sa Portella and cathedral square. Steps and ascent described. Museum appearance on route is not live opening evidence."
+          ]
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/417/",
+          "checked_at": "2026-11-30",
+          "supported_facts": [
+            "Fortified Upper Town is part of wider Ibiza, Biodiversity and Culture World Heritage property; Renaissance military architecture significance."
+          ]
+        },
+        {
+          "url": "https://mace.eivissa.es/es/contacta",
+          "checked_at": "2026-11-30",
+          "supported_facts": [
+            "Municipal timetable lists Mondays closed for MACE, Museu Puget and Casa Broner and seasonal hours. No ticket prices or exhibition availability copied."
+          ]
+        },
+        {
+          "url": "https://keywordtool.io/",
+          "checked_at": "2026-11-30",
+          "supported_facts": [
+            "Free Google / English / Global suggestions included what to do in ibiza old town, ibiza old town and what is ibiza old town called. No cached metrics available or volume claim used."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/hippy-markets/",
+          "checked_at": "2026-11-30",
+          "supported_facts": [
+            "Live guide matched latest deployed property; iframe loaded Shryder Season by Shaddow - Topic with Play video control for Z68yCwcvCOk."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh free autocomplete supplies exact what-to-do query; municipal and regional tourism routes support actionable cultural walking choices.",
+        "distinctiveness": "First Ibiza historic-quarter walking guide: gateway versus interior ascent versus bastion focus, with museum-day planning and access distinctions; separate from nightlife, hotels, craft shopping and coastal sunset viewpoints."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check on complete edited checkout.",
+        "editorial": "Full candidate factual review against opened primary sources; no invented hours, prices, precise duration, firsthand experience, imagery or Spotify URL. No step-free or all-access promise.",
+        "music": "Existing Shryder Season module rechecked live on latest public Ibiza guide, title and artist loaded.",
+        "responsive": "Full candidate HTML and shared responsive CSS reviewed: cards/grid/music stack at 760px, fluid 16:9 iframe, wrapping source links and full-width mobile buttons.",
+        "visual_preview": "Prepublication local rendered preview unavailable; source-reviewed responsive layout. Live browser visual review follows deployment."
+      },
+      "maintenance": "Current main a5626fc and recursive full checkout reconciled with queue and run records: no pending or same-day property; all published queue paths exist. Latest Ibiza property matched live. Pattaya October race and November fireworks already archived; remaining December entries not expired. Existing JDM deferral retained.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-11-29",
       "property_number": 4,
       "path": "cities/ibiza/hippy-markets/index.html",
