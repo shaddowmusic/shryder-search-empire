@@ -8,8 +8,8 @@
       "city": "Ibiza",
       "target_query": "ibiza coworking",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/coworking-day-passes/",
-      "status": "committed",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "f2ffcf9b5c18567849e0901ce83504fde6e99a8e",
       "research_sources": [
         {
           "url": "https://origenibiza.com/en/home/",
@@ -70,11 +70,26 @@
         "editorial": "Full candidate reviewed against opened primary operator pages; numeric rates and opening hours omitted, day-pass claims separated from membership benefits; Origen address conflict scoped. No firsthand, measured speed, availability or Spotify invention.",
         "music": "Existing Ibiza Shryder Season embed freshly verified on live latest guide, title/artist and Play video control loaded.",
         "responsive": "Full HTML and shared responsive CSS reviewed: two-card grid, music and conversion stack below 760px; fluid 16:9 player, wrapping links and full-width mobile buttons.",
-        "visual_preview": "Prepublication local render unavailable; responsive source reviewed. Live desktop visual review follows publication."
+        "visual_preview": "Live desktop hero and two-column operator comparison visually checked in Chrome; readable typography, source links and CTAs. Shaddow player loaded title, artist and Play video control. Mobile layout source-reviewed, not rendered."
       },
       "maintenance": "Current main fa10bc5 and complete recursive checkout reconciled with all queue/run records: no pending or same-day property and all published paths exist. Latest Ibiza guide and media matched live. Past Pattaya October/November entries already archived; December dates not expired. Conditional JDM deferral retained.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 46554782830,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/46554782830",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-01T01:38:52.074Z",
+        "public_checks": {
+          "title": "Ibiza Coworking Day Passes: Origen or theHUB? | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/coworking-day-passes/",
+          "property_marker": "Ibiza Property #6 · Coworking day passes",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow succeeded. Live browser DOM and desktop screenshots verified expected guide. Player showed Shryder Season, Shaddow - Topic and Play video control. Hub initially cached prior version; one reload showed new discovery link. Public sitemap contained new canonical URL. No indexing claim."
+        }
       }
     },
     {
