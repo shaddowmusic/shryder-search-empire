@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "properties": [
+    {
+      "property_number": 6,
+      "path": "cities/ibiza/coworking-day-passes/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza coworking",
+      "status": "committed"
+    },
     {
       "property_number": 5,
       "path": "cities/ibiza/old-town-walk/index.html",

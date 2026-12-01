@@ -2,6 +2,82 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-01",
+      "property_number": 6,
+      "path": "cities/ibiza/coworking-day-passes/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza coworking",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/coworking-day-passes/",
+      "status": "committed",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://origenibiza.com/en/home/",
+          "checked_at": "2026-12-01",
+          "supported_facts": [
+            "Operator places workspace near Talamanca Beach and Marina Botafoc; offers day/week passes. Walking-duration claims omitted."
+          ]
+        },
+        {
+          "url": "https://origenibiza.com/en/coworking-ing/",
+          "checked_at": "2026-12-01",
+          "supported_facts": [
+            "Day/week-pass description includes flexible workspace, Wi-Fi, two hours phone booths, water and coffee; half-day option. Fixed-desk wired access not generalized to day passes."
+          ]
+        },
+        {
+          "url": "https://origenibiza.com/en/contact/",
+          "checked_at": "2026-12-01",
+          "supported_facts": [
+            "Illa Plana location. Page mixes street numbers 5 and 7; numeric street address omitted and visitor directed to confirm entrance."
+          ]
+        },
+        {
+          "url": "https://www.thehubibiza.com/product-page/one-day-flexi-pass",
+          "checked_at": "2026-12-01",
+          "supported_facts": [
+            "Specific day product: coworking desk, internet, focus zones, garden/terrace, one hour phone booth and weekday access. Address Carrer del Pedrer 4, Ca Na Palava, Nuestra Senora de Jesus. Tax extra at checkout; no price copied."
+          ]
+        },
+        {
+          "url": "https://www.thehubibiza.com/coworking-passes",
+          "checked_at": "2026-12-01",
+          "supported_facts": [
+            "Multiple pass formats and separate music-professional/studio context. Membership and summer-upgrade benefits not generalized to day visitors."
+          ]
+        },
+        {
+          "url": "https://keywordtool.io/",
+          "checked_at": "2026-12-01",
+          "supported_facts": [
+            "Free Google English Global suggestions included ibiza coworking, origen ibiza coworking, the hub ibiza coworking, ibiza coworking space and coworking ibiza town. No cached metrics or volume claims."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/old-town-walk/",
+          "checked_at": "2026-12-01",
+          "supported_facts": [
+            "Latest deployed page matched live; Shryder Season iframe showed Shaddow - Topic and Play video control for Z68yCwcvCOk."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh free autocomplete supports general and named-operator Ibiza coworking queries. Specific official day-pass products qualify a visitor comparison.",
+        "distinctiveness": "Short-stay workspace choice by island area, day-pass inclusions and call/booth needs; distinct from existing nightlife, hotel rooms, market shopping, coastal sunsets and Old Town walking. Ibiza operator-specific distinctions, not a Bangkok city-name swap."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check on complete edited checkout.",
+        "editorial": "Full candidate reviewed against opened primary operator pages; numeric rates and opening hours omitted, day-pass claims separated from membership benefits; Origen address conflict scoped. No firsthand, measured speed, availability or Spotify invention.",
+        "music": "Existing Ibiza Shryder Season embed freshly verified on live latest guide, title/artist and Play video control loaded.",
+        "responsive": "Full HTML and shared responsive CSS reviewed: two-card grid, music and conversion stack below 760px; fluid 16:9 player, wrapping links and full-width mobile buttons.",
+        "visual_preview": "Prepublication local render unavailable; responsive source reviewed. Live desktop visual review follows publication."
+      },
+      "maintenance": "Current main fa10bc5 and complete recursive checkout reconciled with all queue/run records: no pending or same-day property and all published paths exist. Latest Ibiza guide and media matched live. Past Pattaya October/November entries already archived; December dates not expired. Conditional JDM deferral retained.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-11-30",
       "property_number": 5,
       "path": "cities/ibiza/old-town-walk/index.html",
