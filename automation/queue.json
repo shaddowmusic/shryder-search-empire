@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "properties": [
+    {
+      "property_number": 7,
+      "path": "cities/ibiza/beaches-near-town/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza town beaches",
+      "status": "committed"
+    },
     {
       "property_number": 6,
       "path": "cities/ibiza/coworking-day-passes/index.html",

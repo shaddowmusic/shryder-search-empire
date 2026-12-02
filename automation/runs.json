@@ -2,6 +2,82 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-02",
+      "property_number": 7,
+      "path": "cities/ibiza/beaches-near-town/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza town beaches",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/beaches-near-town/",
+      "status": "committed",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://turismo.eivissa.es/playas/-/asset_publisher/yvsaYtqdBNCh/content/talamanca",
+          "checked_at": "2026-12-02",
+          "supported_facts": [
+            "Bay beside port, fine sand and raised wooden walkway. No permanent calm-water or year-round-service guarantee copied."
+          ]
+        },
+        {
+          "url": "https://turismo.eivissa.es/playas/-/asset_publisher/yvsaYtqdBNCh/content/ses-figueretes",
+          "checked_at": "2026-12-02",
+          "supported_facts": [
+            "Urban small beaches/coves linked by rocky sections, access on foot/bicycle/public transport. Specific timings and operating schedules omitted."
+          ]
+        },
+        {
+          "url": "https://www.illesbalears.travel/es/ibiza/playa-talamanca",
+          "checked_at": "2026-12-02",
+          "supported_facts": [
+            "Bay separated from port by Es Botafoc peninsula; boardwalk for walking/exercise. Exact transport routes/times and live business availability not inferred."
+          ]
+        },
+        {
+          "url": "https://www.illesbalears.travel/es/ibiza/playa-ses-figueretes",
+          "checked_at": "2026-12-02",
+          "supported_facts": [
+            "Promenade links beach sections, multiple access points and restaurants. Service descriptions not treated as current operating evidence."
+          ]
+        },
+        {
+          "url": "https://esports.eivissa.es/es/web/ayuntamiento-de-ibiza/informaci%C3%B3n",
+          "checked_at": "2026-12-02",
+          "supported_facts": [
+            "Municipal beach guidance: observe flags and lifeguard instructions, red flag prohibits bathing. No current water-quality or lifeguard availability claim."
+          ]
+        },
+        {
+          "url": "https://keywordtool.io/",
+          "checked_at": "2026-12-02",
+          "supported_facts": [
+            "Free Google English Global suggestions included ibiza town beaches, beaches near ibiza town, beaches near ibiza old town and are there beaches in ibiza town. Keyword text only, no cached metrics or volume claim."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/coworking-day-passes/",
+          "checked_at": "2026-12-02",
+          "supported_facts": [
+            "Latest deployed guide matched live; Shryder Season iframe showed Shaddow - Topic and Play video control for Z68yCwcvCOk."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh free autocomplete supports beaches near town and Old Town; official city/regional descriptions qualify two concrete settings.",
+        "distinctiveness": "Town-based shoreline choice by bay/boardwalk versus urban coves/promenade and access; separate from remote sunset-viewpoint itinerary, nightlife, hotel, market, coworking and historic-quarter guides."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate reviewed against opened municipal and regional primary sources; no seasonal transport, prices, measured distances, firsthand visits, stock imagery, live water-quality or beach-service promises.",
+        "music": "Established Ibiza Shryder Season embed freshly verified on live latest guide, title/artist and Play video control loaded.",
+        "responsive": "Full candidate HTML and shared responsive CSS reviewed: two-card grid, music and conversion stack at 760px; fluid 16:9 player, wrapping links and full-width mobile buttons.",
+        "visual_preview": "Prepublication local render unavailable; responsive source reviewed. Live desktop visual review follows publication."
+      },
+      "maintenance": "Current main 7d8b3a4 and recursive full checkout reconciled against queue/run records: no pending or same-day property; all published queue paths exist. Latest Ibiza guide matched live. Pattaya October/November dates already archived; remaining December entries not expired. JDM conditional deferral retained.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-01",
       "property_number": 6,
       "path": "cities/ibiza/coworking-day-passes/index.html",
