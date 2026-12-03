@@ -8,8 +8,8 @@
       "city": "Ibiza",
       "target_query": "ibiza to formentera day trip",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/formentera-day-trip/",
-      "status": "committed",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "675119bbe1b8469d32dcf4b3db1c4c10ddb1ce6f",
       "research_sources": [
         {
           "url": "https://www.balearia.com/en/routes-timetables/ferry-ibiza-formentera",
@@ -70,11 +70,26 @@
         "editorial": "Full candidate HTML reviewed against primary sources. No exact sailings, rates, seasonal openings, firsthand visits, invented imagery or Spotify URL.",
         "music": "Existing Ibiza Shryder Season iframe freshly showed track, Shaddow - Topic and Play video control.",
         "responsive": "Full HTML and shared responsive CSS reviewed: grids stack at 760px, fluid player, wrapping source links and mobile buttons.",
-        "visual_preview": "Local browser preview unavailable; full source and shared responsive CSS reviewed. Live visual verification pending."
+        "visual_preview": "Live desktop hero, music module and two-column route comparison visually reviewed in Chrome: readable text and wrapping source links. Mobile layout source-reviewed, not rendered; local preview unavailable."
       },
       "maintenance": "Current main e2bcf0e and recursive complete checkout reconciled: no pending or same-day property; published queue paths exist. Latest Ibiza guide matched live. Past Pattaya October/November events archived, December events not expired. JDM conditional deferral retained.",
       "deployment": {
-        "status": "deployment_pending"
+        "workflow_run_id": 47009427274,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/47009427274",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-03T01:12:35.654Z",
+        "public_checks": {
+          "title": "Ibiza to Formentera Day Trip: Ferry and Route Planner | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/formentera-day-trip/",
+          "property_marker": "Ibiza Property #8 · Formentera day trip",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Live DOM metadata, property marker, player track/artist and Play video control verified. Desktop hero and route comparison visually reviewed. Hub initially cached prior content; one reload showed new discovery link. Public sitemap contained canonical. No indexing claim."
+        }
       }
     },
     {
