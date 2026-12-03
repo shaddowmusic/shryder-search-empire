@@ -2,6 +2,82 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-03",
+      "property_number": 8,
+      "path": "cities/ibiza/formentera-day-trip/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza to formentera day trip",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/formentera-day-trip/",
+      "status": "committed",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.balearia.com/en/routes-timetables/ferry-ibiza-formentera",
+          "checked_at": "2026-12-03",
+          "supported_facts": [
+            "Ibiza to La Savina ferry route and booking resources; no generic timetable, duration or pricing copied."
+          ]
+        },
+        {
+          "url": "https://www.trasmapi.com/informacion-pasajero",
+          "checked_at": "2026-12-03",
+          "supported_facts": [
+            "OPEN passenger ticket on selected date subject to seats at boarding. No guaranteed sailing availability."
+          ]
+        },
+        {
+          "url": "https://www.formentera.es/en/explore/green-routes/la-savina-ses-illetes",
+          "checked_at": "2026-12-03",
+          "supported_facts": [
+            "Official 3.3km route La Savina to Ses Illetes via salt-making landscape, Sa Sequi/Sa Guia and Cavall den Borras. Clearly distinguished from return outing; extension excluded."
+          ]
+        },
+        {
+          "url": "https://www.formentera.es/en/explore/villages/sant-francesc",
+          "checked_at": "2026-12-03",
+          "supported_facts": [
+            "Parish church opposite Island Council, defensive design and central village streets; seasonal stalls and opening hours omitted."
+          ]
+        },
+        {
+          "url": "https://www.formentera.es/en/transport",
+          "checked_at": "2026-12-03",
+          "supported_facts": [
+            "Official tourism transport information identifies bicycle and public bus options; date-specific service not assumed."
+          ]
+        },
+        {
+          "url": "https://keywordtool.io/",
+          "checked_at": "2026-12-03",
+          "supported_facts": [
+            "Free English Global suggestions: ibiza to formentera day trip; can you do a day trip to formentera from ibiza; how to get to formentera from ibiza; how long is the ferry from ibiza to formentera. Keyword text only; no cached volume metrics."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/beaches-near-town/",
+          "checked_at": "2026-12-03",
+          "supported_facts": [
+            "Latest publication matched live. Z68yCwcvCOk loaded Shryder Season, Shaddow - Topic and Play video control."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh free autocomplete supports day-trip feasibility and ferry planning; official operator and island tourism evidence qualifies a foot-passenger route planner.",
+        "distinctiveness": "Inter-island return-ferry planning with a choice of port-based coastal walk or separately transferred village visit. Distinct from Ibiza town beaches, sunset points, hotels, markets, coworking, Old Town and nightlife."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate HTML reviewed against primary sources. No exact sailings, rates, seasonal openings, firsthand visits, invented imagery or Spotify URL.",
+        "music": "Existing Ibiza Shryder Season iframe freshly showed track, Shaddow - Topic and Play video control.",
+        "responsive": "Full HTML and shared responsive CSS reviewed: grids stack at 760px, fluid player, wrapping source links and mobile buttons.",
+        "visual_preview": "Local browser preview unavailable; full source and shared responsive CSS reviewed. Live visual verification pending."
+      },
+      "maintenance": "Current main e2bcf0e and recursive complete checkout reconciled: no pending or same-day property; published queue paths exist. Latest Ibiza guide matched live. Past Pattaya October/November events archived, December events not expired. JDM conditional deferral retained.",
+      "deployment": {
+        "status": "deployment_pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-02",
       "property_number": 7,
       "path": "cities/ibiza/beaches-near-town/index.html",

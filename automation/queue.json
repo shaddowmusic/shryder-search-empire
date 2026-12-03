@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "properties": [
+    {
+      "property_number": 8,
+      "path": "cities/ibiza/formentera-day-trip/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza to formentera day trip",
+      "status": "committed"
+    },
     {
       "property_number": 7,
       "path": "cities/ibiza/beaches-near-town/index.html",
