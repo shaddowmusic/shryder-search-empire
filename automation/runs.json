@@ -8,8 +8,8 @@
       "city": "Ibiza",
       "target_query": "ibiza record shops",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/record-stores/",
-      "status": "committed",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "86ce69ae2b69aa12ab670c871718bd57f46e6704",
       "research_sources": [
         {
           "url": "https://www.waxcafeibiza.com/",
@@ -77,11 +77,26 @@
         "editorial": "Full candidate reviewed against opened primary operator and municipal sources. No stock, hours, current event schedule, first-person visits, images or invented Spotify URL. GOTANE Amsterdam footer conflict explicitly scoped; WAX old calendar not carried forward.",
         "music": "Established Shryder Season iframe freshly verified on latest live guide; track, Shaddow - Topic and Play video control loaded.",
         "responsive": "Full candidate HTML and shared responsive CSS reviewed: cards, music and conversion stack at 760px; fluid player, wrapping source links and full-width mobile buttons.",
-        "visual_preview": "Local browser preview unavailable; complete HTML and responsive CSS reviewed. Live desktop verification pending."
+        "visual_preview": "Live desktop hero and two-column vinyl comparison visually reviewed in Chrome: readable typography, CTA and wrapping source links. Shryder Season player loaded track, Shaddow - Topic and Play video control. Mobile source-reviewed, not rendered; local browser preview unavailable."
       },
       "maintenance": "Current main a1c6ed0 and complete recursive checkout reconciled with queue and all runs; no pending or same-day property, all published paths exist. Latest guide matched live. October/November Pattaya events already archived; remaining December entries have not expired. Conditional JDM deferral retained.",
       "deployment": {
-        "status": "deployment_pending"
+        "workflow_run_id": 47243650934,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/47243650934",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-04T01:29:55.904Z",
+        "public_checks": {
+          "title": "Ibiza Record Shops: Vinyl Browsing in Ibiza Town | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/record-stores/",
+          "property_marker": "Ibiza Property #9 · Record shops",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Live DOM metadata, marker, music track/artist and Play video control verified. Desktop hero and two-column comparison visually checked. Hub initially cached prior content; one reload showed record-shop discovery link. Public sitemap contains canonical. No indexing claim."
+        }
       }
     },
     {
