@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "properties": [
+    {
+      "property_number": 9,
+      "path": "cities/ibiza/record-stores/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza record shops",
+      "status": "committed"
+    },
     {
       "property_number": 8,
       "path": "cities/ibiza/formentera-day-trip/index.html",

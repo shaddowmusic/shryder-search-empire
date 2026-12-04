@@ -2,6 +2,89 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-04",
+      "property_number": 9,
+      "path": "cities/ibiza/record-stores/index.html",
+      "city": "Ibiza",
+      "target_query": "ibiza record shops",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/record-stores/",
+      "status": "committed",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.waxcafeibiza.com/",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Operator presents coffee, food, vinyl and events. No specialist genre stock, opening times or current events inferred."
+          ]
+        },
+        {
+          "url": "https://www.waxcafeibiza.com/event-list",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Retrieved calendar displayed December 2025, so no current schedule copied."
+          ]
+        },
+        {
+          "url": "https://www.waxcafeibiza.com/event-details/90s-vibez",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Historic September 18, 2025 event lists Eivissa location. Not treated as current performance or walk-in schedule; exact street address omitted from guide."
+          ]
+        },
+        {
+          "url": "https://gotane.com/pages/about-us",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Vinyl spanning funk, punk and disco alongside homeware/art; Ibiza location Placa de la Constitucio 3. Amsterdam footer noted; current branch opening and local stock require confirmation."
+          ]
+        },
+        {
+          "url": "https://gotane.com/pages/contact",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Official inquiry channel for local selection. No message sent."
+          ]
+        },
+        {
+          "url": "https://portalcomercial.eivissa.es/en/listings/discos-delta/",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Municipal directory describes former record store now souvenir shop; excluded as verified vinyl stop."
+          ]
+        },
+        {
+          "url": "https://keywordtool.io/",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Free English Global autocomplete returned ibiza record shops and record shops ibiza town. Keyword text only; no cached metrics or volume claim."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/formentera-day-trip/",
+          "checked_at": "2026-12-04",
+          "supported_facts": [
+            "Latest guide matched live. Z68yCwcvCOk loaded Shryder Season, Shaddow - Topic and Play video control."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh free autocomplete supports Ibiza and Ibiza Town record shopping. Operator sites qualify two specific mixed retail formats; municipal directory helps filter outdated shop assumptions.",
+        "distinctiveness": "Music-shopping intent: cafe vinyl versus records with design, branch and stock verification, used-copy checks. Distinct from nightlife performances, hippy-market stalls, Old Town heritage, beaches, ferries, hotels and coworking. Original local evidence and exclusions, not city substitutions."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate reviewed against opened primary operator and municipal sources. No stock, hours, current event schedule, first-person visits, images or invented Spotify URL. GOTANE Amsterdam footer conflict explicitly scoped; WAX old calendar not carried forward.",
+        "music": "Established Shryder Season iframe freshly verified on latest live guide; track, Shaddow - Topic and Play video control loaded.",
+        "responsive": "Full candidate HTML and shared responsive CSS reviewed: cards, music and conversion stack at 760px; fluid player, wrapping source links and full-width mobile buttons.",
+        "visual_preview": "Local browser preview unavailable; complete HTML and responsive CSS reviewed. Live desktop verification pending."
+      },
+      "maintenance": "Current main a1c6ed0 and complete recursive checkout reconciled with queue and all runs; no pending or same-day property, all published paths exist. Latest guide matched live. October/November Pattaya events already archived; remaining December entries have not expired. Conditional JDM deferral retained.",
+      "deployment": {
+        "status": "deployment_pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-03",
       "property_number": 8,
       "path": "cities/ibiza/formentera-day-trip/index.html",
