@@ -8,8 +8,8 @@
       "target_query": "ibiza town museums",
       "path": "cities/ibiza/museums/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/museums/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "3ec32986f1c166cf402958d7daf692ac21740b02",
       "research_sources": [
         {
           "url": "https://mace.eivissa.es/",
@@ -63,11 +63,28 @@
         "editorial": "Full candidate HTML reviewed against opened municipal operator pages. No current Cel d’Or assertion, Casa Broner opening promise, exact hours/prices, firsthand claim, imagery or invented Spotify URL.",
         "music": "YouTube oEmbed HTTP 200; live iframe track/artist/Play control verified.",
         "responsive": "Shared CSS inspected: grids stack at 760px; fluid player, wrapping source links and mobile buttons.",
-        "visual_preview": "Local rendered preview unavailable in cloud browser; full source and responsive CSS reviewed. Live desktop visual review required after deployment."
+        "visual_preview": "Live desktop hero and two-column museum comparison visually reviewed: readable typography, CTA, wrapped text and source links. New-page iframe displayed Shryder Season, Shaddow - Topic and Play video. Mobile responsive CSS reviewed, not rendered; local cloud preview unavailable."
       },
       "maintenance": "Main 49b92456 and complete recursive tree reconciled; no pending or same-day property; all published queue paths exist. Pattaya #11–17 complete, conditional #18 retained as deferred. October/November dated events archived; December dates not yet expired. Manual Qulture and Luxury Lifestyle additions preserved. Old Town neighbor updated with newly verified Casa Broner closure.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 47461066593,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/47461066593",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-05T01:25:09.889Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Ibiza Town Museums: MACE or Museu Puget? | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/museums/",
+          "property_marker": "Ibiza Property #10 · Museums",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_closure_update": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages build/deploy/report jobs succeeded. Initial pre-deployment 404 resolved on one reload after completion. Live DOM metadata, marker, music artist/track/Play control and CTAs verified; hero and art comparison visually reviewed. Separate HTTP 200 checks confirmed new page, hub discovery, neighbor closure notice and sitemap. No indexing claim."
+        }
       }
     },
     {
