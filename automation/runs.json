@@ -2,6 +2,75 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-05",
+      "property_number": 10,
+      "city": "Ibiza",
+      "target_query": "ibiza town museums",
+      "path": "cities/ibiza/museums/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/museums/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://mace.eivissa.es/",
+          "checked_at": "2026-12-05",
+          "supported_facts": [
+            "Museum location and collection links. Cel d’Or banner ends 15 November 2026; not promoted as current."
+          ]
+        },
+        {
+          "url": "https://mace.eivissa.es/w/col%C2%B7lecci%C3%B3-permanent?redirect=/",
+          "checked_at": "2026-12-05",
+          "supported_facts": [
+            "Holdings from the 1960s; artists include Bechtold, Broner, Micus, Tur Costa. No claim all works are on view."
+          ]
+        },
+        {
+          "url": "https://mace.eivissa.es/museu-puget",
+          "checked_at": "2026-12-05",
+          "supported_facts": [
+            "Can Comasema house, Dalt Vila street naming, Gothic courtyard, biographies and painting techniques of father and son."
+          ]
+        },
+        {
+          "url": "https://mace.eivissa.es/casa-broner",
+          "checked_at": "2026-12-05",
+          "supported_facts": [
+            "Temporary closure for roof repairs prominently stated; no reopening date. House and studio built 1960 in Sa Penya. General directory opening implication overridden."
+          ]
+        },
+        {
+          "url": "https://mace.eivissa.es/w/contacte-mace",
+          "checked_at": "2026-12-05",
+          "supported_facts": [
+            "Seasonal shared museum hours and Monday closures. Building-specific notices take priority; exact hours omitted."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-05",
+          "supported_facts": [
+            "HTTP 200; title Shryder Season, author Shaddow - Topic. Live previous guide iframe displayed same track, artist and Play video control."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web results for Ibiza museum visits identify MACE, Puget and Broner; municipal operator pages qualify content and reveal a closure absent from general directory copy. No search volume inferred.",
+        "distinctiveness": "Indoor collection choice and operational checks, distinct from outdoor Old Town route and other Ibiza guides. Artist/technique comparison plus operator closure reconciliation."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate HTML reviewed against opened municipal operator pages. No current Cel d’Or assertion, Casa Broner opening promise, exact hours/prices, firsthand claim, imagery or invented Spotify URL.",
+        "music": "YouTube oEmbed HTTP 200; live iframe track/artist/Play control verified.",
+        "responsive": "Shared CSS inspected: grids stack at 760px; fluid player, wrapping source links and mobile buttons.",
+        "visual_preview": "Local rendered preview unavailable in cloud browser; full source and responsive CSS reviewed. Live desktop visual review required after deployment."
+      },
+      "maintenance": "Main 49b92456 and complete recursive tree reconciled; no pending or same-day property; all published queue paths exist. Pattaya #11–17 complete, conditional #18 retained as deferred. October/November dated events archived; December dates not yet expired. Manual Qulture and Luxury Lifestyle additions preserved. Old Town neighbor updated with newly verified Casa Broner closure.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-04",
       "property_number": 9,
       "path": "cities/ibiza/record-stores/index.html",
