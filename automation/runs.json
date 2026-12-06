@@ -2,6 +2,68 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-06",
+      "property_number": 11,
+      "city": "Ibiza",
+      "target_query": "santa gertrudis ibiza",
+      "path": "cities/ibiza/santa-gertrudis/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-gertrudis/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.santaeulariadesriu.com/en/parishes/santa-gertrudis-de-fruitera",
+          "checked_at": "2026-12-06",
+          "supported_facts": [
+            "Settlement around church; church completed 1797, belfry 1899; small village shopping includes crafts, decor, antiques and leather. No current shop stock or interior opening asserted."
+          ]
+        },
+        {
+          "url": "https://www.parra-romero.com/info",
+          "checked_at": "2026-12-06",
+          "supported_facts": [
+            "Conceptual/minimal art focus; earlier rural Ibiza project distinguished from permanent Santa Gertrudis space opened 2022."
+          ]
+        },
+        {
+          "url": "https://www.parra-romero.com/contact",
+          "checked_at": "2026-12-06",
+          "supported_facts": [
+            "Santa Gertrudis branch at Passeig de Santa Gertrudis 9, Bajo 01; CLOSED FOR THE WINTER SEASON; no reopening date. Madrid hours not applied to Ibiza."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-06",
+          "supported_facts": [
+            "Fresh HTTP 200 confirms Shryder Season by Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/museums/",
+          "checked_at": "2026-12-06",
+          "supported_facts": [
+            "Latest property HTTP 200 with expected marker."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web search returns village visit, shopping and cultural intent. Municipal parish page and gallery operator qualify a useful inland village plan. No search volume claimed.",
+        "distinctiveness": "Heritage-and-shopping village excursion with branch/season distinction, separate from Eivissa museums, Dalt Vila walking, beaches, markets and nightlife. No city-name substitution."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete current checkout with edits.",
+        "editorial": "Full candidate reviewed against opened primary municipal and gallery sources. Winter gallery closure explicit; no transport schedules, prices, stock, current performance, first-person experience, imagery or invented Spotify URL.",
+        "music": "Fresh YouTube oEmbed HTTP 200 identifies track and Shaddow - Topic.",
+        "responsive": "Full HTML and shared CSS inspected: grids stack at 760px, fluid iframe, wrapping source links and full-width mobile CTA.",
+        "visual_preview": "Local cloud browser cannot preview this checkout; full HTML and responsive CSS reviewed. Live visual review remains after deployment."
+      },
+      "maintenance": "Main 2427792 current; recursive tree, queue and all run statuses reconciled, no pending or same-day property, all published queue paths present. Pattaya #11–17 complete; conditional JDM remains deferred. October/November events archived, December listed dates not expired. Manual Qulture and Luxury Lifestyle pages preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-05",
       "property_number": 10,
       "city": "Ibiza",
