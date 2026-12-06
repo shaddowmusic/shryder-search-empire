@@ -8,8 +8,8 @@
       "target_query": "santa gertrudis ibiza",
       "path": "cities/ibiza/santa-gertrudis/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-gertrudis/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "d3adc300b5dc8aa12e5fce601ffc0243b73a275a",
       "research_sources": [
         {
           "url": "https://www.santaeulariadesriu.com/en/parishes/santa-gertrudis-de-fruitera",
@@ -56,11 +56,28 @@
         "editorial": "Full candidate reviewed against opened primary municipal and gallery sources. Winter gallery closure explicit; no transport schedules, prices, stock, current performance, first-person experience, imagery or invented Spotify URL.",
         "music": "Fresh YouTube oEmbed HTTP 200 identifies track and Shaddow - Topic.",
         "responsive": "Full HTML and shared CSS inspected: grids stack at 760px, fluid iframe, wrapping source links and full-width mobile CTA.",
-        "visual_preview": "Local cloud browser cannot preview this checkout; full HTML and responsive CSS reviewed. Live visual review remains after deployment."
+        "visual_preview": "Live desktop hero and two-column heritage/shopping cards visually reviewed: readable typography, CTA and wrapping links. New-page iframe loaded Shryder Season, Shaddow - Topic and Play video control. Mobile responsive CSS reviewed, not rendered; local cloud preview unavailable."
       },
       "maintenance": "Main 2427792 current; recursive tree, queue and all run statuses reconciled, no pending or same-day property, all published queue paths present. Pattaya #11–17 complete; conditional JDM remains deferred. October/November events archived, December listed dates not expired. Manual Qulture and Luxury Lifestyle pages preserved.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 47595215124,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/47595215124",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-06T01:52:26.376Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Santa Gertrudis, Ibiza: Village Visit and Shopping | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-gertrudis/",
+          "property_marker": "Ibiza Property #11 · Santa Gertrudis",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Initial in-progress 404 resolved on one reload after deployment. Live DOM title, canonical, marker, music title/artist/Play control and CTAs verified. Hero and comparison visually reviewed. Separate HTTP 200 checks confirmed page, hub/neighbor links and sitemap. No indexing claim."
+        }
       }
     },
     {
