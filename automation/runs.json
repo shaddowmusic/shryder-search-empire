@@ -8,8 +8,8 @@
       "target_query": "santa eulalia river walk",
       "path": "cities/ibiza/santa-eulalia-river-walk/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-eulalia-river-walk/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "7c268c351c529c641fd537866cde0195b10a6037",
       "research_sources": [
         {
           "url": "https://santaeulariadesriu.com/en/parishes/santa-eularia-des-riu",
@@ -70,11 +70,28 @@
         "editorial": "Full candidate reviewed. Current opened municipal sources underpin heritage/visitor-centre facts; retrieved tourism and explicitly archived route material only support durable geography. No timings, current departure, opening, prices, continuous water flow, step-free promise, image, firsthand claim or invented Spotify URL.",
         "music": "Fresh YouTube oEmbed HTTP 200 confirms Shaddow track.",
         "responsive": "Full HTML/shared CSS reviewed: cards stack at 760px; fluid player, wrapping source links and mobile full-width CTAs.",
-        "visual_preview": "Local cloud browser preview unavailable; full HTML and responsive CSS reviewed. Live review follows deployment."
+        "visual_preview": "Live desktop hero and two-column riverside/heritage comparison visually reviewed: readable typography, CTA and wrapping source links. Iframe displayed Shryder Season, Shaddow - Topic and Play video control. Mobile responsive CSS reviewed, not rendered; local cloud preview unavailable."
       },
       "maintenance": "Main ef94633 and recursive tree reconciled with queue and all run statuses. No pending or same-day property; published queue paths present. Pattaya #11–17 complete; conditional JDM deferral retained. October/November events archived; 3–7 December event has not expired on 7 December; 11–13 December remains future. Unrelated/manual site additions preserved.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 47728259305,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/47728259305",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-07T01:20:22.221Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Santa Eulalia River Walk: Riverside or Heritage Route? | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-eulalia-river-walk/",
+          "property_marker": "Ibiza Property #12 · Santa Eulalia river walk",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Initial pre-deployment 404 resolved on one reload. Live DOM title, canonical, marker, music artist/track/Play control and CTAs verified; desktop hero and comparison visually reviewed. Separate HTTP 200 checks confirmed page, hub/neighbor links and sitemap. No indexing claim."
+        }
       }
     },
     {
