@@ -2,6 +2,82 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-07",
+      "property_number": 12,
+      "city": "Ibiza",
+      "target_query": "santa eulalia river walk",
+      "path": "cities/ibiza/santa-eulalia-river-walk/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-eulalia-river-walk/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://santaeulariadesriu.com/en/parishes/santa-eularia-des-riu",
+          "checked_at": "2026-12-07",
+          "supported_facts": [
+            "Opened municipal directory: Pont Vell, Pont Nou, Puig de Missa and Can Ros heritage places; town grew on plain east of church hill."
+          ]
+        },
+        {
+          "url": "https://santaeulariadesriu.com/en/parishes/santa-eularia-des-riu?catid=201&id=5986:riu-visitor-centre-can-planetes&view=article",
+          "checked_at": "2026-12-07",
+          "supported_facts": [
+            "Opened municipal Can Planetes entry: river-history panels, canals, irrigation, orchards, mills and listed Camino 5 del Rio 50. No hours/admission adopted."
+          ]
+        },
+        {
+          "url": "https://www.ibizafamilymoments.es/en/things-to-do/museums/centro-de-interpretacion-del-rio-can-planetes",
+          "checked_at": "2026-12-07",
+          "supported_facts": [
+            "Retrieved island family-tourism text distinguishes whole urban River Walk from last riverside section; describes mill and irrigation. Subsequent opens returned tool errors; no volatile claim or distance adopted."
+          ]
+        },
+        {
+          "url": "https://www.ibizafamilymoments.es/en/things-to-do/routes/river-walk",
+          "checked_at": "2026-12-07",
+          "supported_facts": [
+            "Search indexed tourism description: self-guided route includes Can Planetes, Ethnographic Museum, Puig de Missa. Direct open inaccessible; not used for present conditions or schedule."
+          ]
+        },
+        {
+          "url": "https://visitsantaeulalia.com/images/recursos/PDF/caminades-2024-cas-en.pdf",
+          "checked_at": "2026-12-07",
+          "supported_facts": [
+            "Fresh indexed official historical route description connects church hill, mill, river mouth and promenade. Full web open unavailable, direct download HTTP 406. Only geographic context used; explicitly historical, no 2024 meeting time/duration recycled."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-07",
+          "supported_facts": [
+            "Fresh HTTP 200 confirms Shryder Season and Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-gertrudis/",
+          "checked_at": "2026-12-07",
+          "supported_facts": [
+            "Latest property HTTP 200 and expected #11 marker."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh search results show specific river-walk intent and official route/visitor-centre material. No search volume claimed.",
+        "distinctiveness": "Riverside versus wider river-and-hill heritage planning in Santa Eulària, distinct from Eivissa fortifications, inland village shopping, beach or museum comparison guides."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate reviewed. Current opened municipal sources underpin heritage/visitor-centre facts; retrieved tourism and explicitly archived route material only support durable geography. No timings, current departure, opening, prices, continuous water flow, step-free promise, image, firsthand claim or invented Spotify URL.",
+        "music": "Fresh YouTube oEmbed HTTP 200 confirms Shaddow track.",
+        "responsive": "Full HTML/shared CSS reviewed: cards stack at 760px; fluid player, wrapping source links and mobile full-width CTAs.",
+        "visual_preview": "Local cloud browser preview unavailable; full HTML and responsive CSS reviewed. Live review follows deployment."
+      },
+      "maintenance": "Main ef94633 and recursive tree reconciled with queue and all run statuses. No pending or same-day property; published queue paths present. Pattaya #11–17 complete; conditional JDM deferral retained. October/November events archived; 3–7 December event has not expired on 7 December; 11–13 December remains future. Unrelated/manual site additions preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-06",
       "property_number": 11,
       "city": "Ibiza",
