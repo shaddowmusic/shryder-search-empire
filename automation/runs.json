@@ -2,6 +2,75 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-08",
+      "property_number": 13,
+      "city": "Ibiza",
+      "target_query": "ses salines ibiza",
+      "path": "cities/ibiza/ses-salines/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/ses-salines/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.santjosep.net/en/what-to-see/heritage/sant-francesc-interpretation-center/",
+          "checked_at": "2026-12-08",
+          "supported_facts": [
+            "Official municipal tourism: centre in church outbuildings, salt exhibition/tools/images/audiovisual and visitor information. No exhibition timetable inferred from separate office hours."
+          ]
+        },
+        {
+          "url": "https://www.santjosep.net/en/routes-ses-salines/",
+          "checked_at": "2026-12-08",
+          "supported_facts": [
+            "Official municipal tourism: Ses Portes and Sa Sal Rossa route names, nature/history interpretation signs. No distance/duration/access invented."
+          ]
+        },
+        {
+          "url": "https://www.caib.es/sites/espaisnaturalsprotegits/es/parque_natural_de_ses_salines_de_ibiza_y_formentera/",
+          "checked_at": "2026-12-08",
+          "supported_facts": [
+            "Park spans southern Ibiza, sea and northern Formentera; four listed self-guided routes belong to Formentera. Salt ponds/dunes restricted; designated routes required. Bird migration habitat and flamingos; no sighting promised."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-08",
+          "supported_facts": [
+            "HTTP 200; Shryder Season, Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=CtLJ4Yh27bI&format=json",
+          "checked_at": "2026-12-08",
+          "supported_facts": [
+            "HTTP 200; Pattaya — Every kingdom needs its own sound. | Shaddow #Shorts; Shaddowmusic. Existing Pattaya maintenance-page music retained."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/santa-eulalia-river-walk/",
+          "checked_at": "2026-12-08",
+          "supported_facts": [
+            "Latest page HTTP 200 with expected #12 marker."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web results support salt-flat, visitor-centre and nature-visit intent; municipal tourism and park authority qualify specific visitor options. No volume claimed.",
+        "distinctiveness": "Salt extraction interpretation, Ibiza-versus-Formentera route distinction and permitted-path nature visit. Separate from beaches, sunset viewpoints, river walks and art museums."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate reviewed against opened municipal tourism and regional park sources. No prices, fixed opening, wildlife guarantee, off-trail shortcut, first-person claim, imagery or invented Spotify URL.",
+        "music": "Fresh oEmbed HTTP 200 for Shryder Season and Pattaya maintenance-page asset.",
+        "responsive": "Full candidate and shared responsive CSS reviewed: cards stack at 760px, fluid iframe, wrapping sources and mobile CTAs.",
+        "visual_preview": "Local cloud preview unavailable; full HTML/CSS reviewed. Live visual review follows publishing."
+      },
+      "maintenance": "Main a7b57fc and complete recursive tree reconciled with queue/runs. No pending or same-day property; published paths exist. Pattaya #11–17 complete, JDM deferred. Wonderfruit 3–7 December expired on 8 December: table, card, FAQ schema and review date updated; original source-check provenance retained. October/November entries already past; 11–13 December future. Manual additions preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-07",
       "property_number": 12,
       "city": "Ibiza",
