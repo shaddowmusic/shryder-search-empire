@@ -8,8 +8,8 @@
       "target_query": "ses salines ibiza",
       "path": "cities/ibiza/ses-salines/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/ses-salines/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "1f8a18eb6bd1e484b672095c479c8dbc12012710",
       "research_sources": [
         {
           "url": "https://www.santjosep.net/en/what-to-see/heritage/sant-francesc-interpretation-center/",
@@ -63,11 +63,29 @@
         "editorial": "Full candidate reviewed against opened municipal tourism and regional park sources. No prices, fixed opening, wildlife guarantee, off-trail shortcut, first-person claim, imagery or invented Spotify URL.",
         "music": "Fresh oEmbed HTTP 200 for Shryder Season and Pattaya maintenance-page asset.",
         "responsive": "Full candidate and shared responsive CSS reviewed: cards stack at 760px, fluid iframe, wrapping sources and mobile CTAs.",
-        "visual_preview": "Local cloud preview unavailable; full HTML/CSS reviewed. Live visual review follows publishing."
+        "visual_preview": "Live desktop hero and two-column centre/walking comparison visually reviewed: readable typography, CTA and wrapping source links. Iframe displayed Shryder Season, Shaddow - Topic and Play video control. Mobile responsive CSS reviewed, not rendered; local cloud preview unavailable."
       },
       "maintenance": "Main a7b57fc and complete recursive tree reconciled with queue/runs. No pending or same-day property; published paths exist. Pattaya #11–17 complete, JDM deferred. Wonderfruit 3–7 December expired on 8 December: table, card, FAQ schema and review date updated; original source-check provenance retained. October/November entries already past; 11–13 December future. Manual additions preserved.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 47961797315,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/47961797315",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-08T01:22:10.987Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Ses Salines, Ibiza: Salt Flats and Visitor Centre | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/ses-salines/",
+          "property_marker": "Ibiza Property #13 · Ses Salines",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "expired_wonderfruit_entry": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Initial pre-deployment 404 resolved on one reload. Live DOM metadata, marker, music artist/title/Play control and CTAs verified; desktop hero and comparison visually reviewed. Separate HTTP 200 checks confirmed page, hub/neighbor links, sitemap and expired Wonderfruit label. No indexing claim."
+        }
       }
     },
     {
