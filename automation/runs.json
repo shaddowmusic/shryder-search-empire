@@ -2,6 +2,75 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-09",
+      "property_number": 14,
+      "city": "Ibiza",
+      "target_query": "can marca cave ibiza",
+      "path": "cities/ibiza/can-marca-cave/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-marca-cave/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.illesbalears.travel/ca/ibiza/cova-visitable-can-marca",
+          "checked_at": "2026-12-09",
+          "supported_facts": [
+            "Opened official tourism agency page: cliff at Port de Sant Miquel, stalactites/stalagmites, smuggling marks; water/light/sound effects. Duration and age estimates omitted."
+          ]
+        },
+        {
+          "url": "https://covadecanmarsa.com/inside-the-cave",
+          "checked_at": "2026-12-09",
+          "supported_facts": [
+            "Fresh indexed operator text: named chambers and staged waterfall display recreates past water movement. Direct open had no readable lines; direct shell HTTP 403. No current tour interval adopted."
+          ]
+        },
+        {
+          "url": "https://covadecanmarsa.com/visit",
+          "checked_at": "2026-12-09",
+          "supported_facts": [
+            "Fresh indexed operator text: stairs, no wheelchair access, meeting at viewpoint/cafe, closed grip shoes and damp stone. Page says roughly 45-minute departures whereas inside page says 30; interval omitted, advise direct check. Direct web open unreadable."
+          ]
+        },
+        {
+          "url": "https://covadecanmarsa.com/terms",
+          "checked_at": "2026-12-09",
+          "supported_facts": [
+            "Fresh indexed operator terms identify guided visits and indicative slots subject to capacity. No legal interpretation or price copied; direct web open unreadable."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-09",
+          "supported_facts": [
+            "Fresh HTTP 200, Shryder Season, Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/ses-salines/",
+          "checked_at": "2026-12-09",
+          "supported_facts": [
+            "Latest property HTTP 200, expected #13 marker and content."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web and structured place lookup identify guided cave-visit planning. Primary tourism description and indexed operator pages support experience/access differentiation. No search volume claimed.",
+        "distinctiveness": "Guided show-cave planning, stairs, staged water display, indicative admission slots; distinct from art museums, outdoor river/heritage walks and salt flats."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate reviewed against official tourism and indexed primary operator text. Direct retrieval limitation disclosed, conflicting intervals omitted. No price, current departure, duration, guaranteed availability, first-person claim, imagery or invented Spotify URL.",
+        "music": "Fresh oEmbed HTTP 200 identifies Shryder Season and Shaddow - Topic.",
+        "responsive": "Full HTML/shared CSS reviewed: cards stack at 760px; fluid iframe, wrapping source links and mobile CTAs.",
+        "visual_preview": "Local cloud preview unavailable; full source and responsive CSS reviewed. Live visual review follows deployment."
+      },
+      "maintenance": "Main 9b23818 current, recursive tree and all queue/run states reconciled; no pending or same-day property, published paths present. Pattaya #11–17 complete, conditional JDM remains deferred. Past October/November and Wonderfruit entries archived; 11–13 December remains future. Manual changes preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-08",
       "property_number": 13,
       "city": "Ibiza",
