@@ -8,8 +8,8 @@
       "target_query": "can marca cave ibiza",
       "path": "cities/ibiza/can-marca-cave/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-marca-cave/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "bd3b0aabf8e4a1f8cded27b6a7e42a956f82b2c8",
       "research_sources": [
         {
           "url": "https://www.illesbalears.travel/ca/ibiza/cova-visitable-can-marca",
@@ -63,11 +63,28 @@
         "editorial": "Full candidate reviewed against official tourism and indexed primary operator text. Direct retrieval limitation disclosed, conflicting intervals omitted. No price, current departure, duration, guaranteed availability, first-person claim, imagery or invented Spotify URL.",
         "music": "Fresh oEmbed HTTP 200 identifies Shryder Season and Shaddow - Topic.",
         "responsive": "Full HTML/shared CSS reviewed: cards stack at 760px; fluid iframe, wrapping source links and mobile CTAs.",
-        "visual_preview": "Local cloud preview unavailable; full source and responsive CSS reviewed. Live visual review follows deployment."
+        "visual_preview": "Live desktop screenshot reviewed: two-column cards, clear text/spacing and intact header. Live AX confirms loaded Shryder Season player with Play video. Mobile responsive CSS reviewed; mobile viewport was not rendered."
       },
       "maintenance": "Main 9b23818 current, recursive tree and all queue/run states reconciled; no pending or same-day property, published paths present. Pattaya #11–17 complete, conditional JDM remains deferred. Past October/November and Wonderfruit entries archived; 11–13 December remains future. Manual changes preserved.",
       "deployment": {
-        "status": "pending"
+        "workflow_run_id": 48203578603,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/48203578603",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-09T01:19:50.037Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Can Marçà Cave, Ibiza: Guided Visit and Access | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-marca-cave/",
+          "property_marker": "Ibiza Property #14 · Can Marçà cave",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Successful Pages workflow for exact production SHA; HTTP 200 content checks for page, hub, museum neighbor and sitemap; live browser title/canonical/H1/embed/CTA checks and desktop screenshot. Initial predeployment 404 resolved with one reload after workflow completion. Google indexing not claimed."
+        }
       }
     },
     {
