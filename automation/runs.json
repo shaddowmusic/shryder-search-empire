@@ -8,8 +8,8 @@
       "target_query": "can jordi blues station ibiza",
       "path": "cities/ibiza/can-jordi-blues-station/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-jordi-blues-station/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "a9b9fb73f943d39d274b1360515d4d8b4898dd84",
       "research_sources": [
         {
           "url": "https://musica.santjosep.org/es/locales/can-jordi-blues-station/",
@@ -49,11 +49,28 @@
         "editorial": "Full HTML reviewed; indexed primary source retrieval limitation disclosed. Current schedules, prices, guaranteed seating/access, imagery, firsthand experience and invented Spotify URLs omitted.",
         "music": "Fresh YouTube oEmbed HTTP 200 identifies Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS inspected: 760px single-column cards/grid/player, full-width buttons, fluid iframe and wrapped source links.",
-        "visual_preview": "Local browser preview unavailable; live visual inspection follows deployment."
+        "visual_preview": "Live desktop hero screenshot reviewed: readable heading, spacing, intact navigation and both hero buttons. Live AX confirms full guide and loaded Shryder Season player with Shaddow - Topic and Play video control. Mobile responsive CSS reviewed, not rendered; local browser preview unavailable."
       },
       "maintenance": "Current main 82b07a3 reconciled with recursive tree, queue and runs. No pending or same-day property; all published paths exist. Pattaya 11–17 complete, JDM remains deferred. Past events already archived; December 11–13 entry remains future. No manual additions changed.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 48448592982,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/48448592982",
+        "verified_at": "2026-12-10T01:29:10.589Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Can Jordi Blues Station, Ibiza: Live Music Guide | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-jordi-blues-station/",
+          "property_marker": "Ibiza Property #15 · Can Jordi Blues Station",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Live browser metadata, full AX content/player and desktop screenshot reviewed. Separate HTTP 200 expected-marker checks for new page, hub, record-shop neighbor and sitemap. No indexing claim."
+        }
       }
     },
     {
