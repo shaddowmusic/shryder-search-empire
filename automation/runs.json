@@ -2,6 +2,61 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-10",
+      "property_number": 15,
+      "city": "Ibiza",
+      "target_query": "can jordi blues station ibiza",
+      "path": "cities/ibiza/can-jordi-blues-station/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-jordi-blues-station/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://musica.santjosep.org/es/locales/can-jordi-blues-station/",
+          "checked_at": "2026-12-10",
+          "supported_facts": [
+            "Fresh indexed municipal music profile: blues/rock atmosphere, shop and bar, terrace beside road, porch concerts, informal acoustic origins, exhibitions in former granary and monthly fanzine. Direct open returned verification screen. No current weekly schedule copied."
+          ]
+        },
+        {
+          "url": "https://www.santjosep.net/establecimientos-emblematicos-de-sant-josep/",
+          "checked_at": "2026-12-10",
+          "supported_facts": [
+            "Fresh indexed municipal tourism history: origins as roadside grocery/bar, concerts developed music meeting-place identity. Direct open returned verification screen."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-10",
+          "supported_facts": [
+            "Fresh HTTP 200; title Shryder Season, author Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-marca-cave/",
+          "checked_at": "2026-12-10",
+          "supported_facts": [
+            "Previous property HTTP 200 with expected #14 marker."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh search and structured local discovery support exact venue/live-concert intent; municipal primary material supports durable setting and music. No search volume claimed.",
+        "distinctiveness": "Specific blues-and-rock roadside concert outing; hub discusses Pereyra and Akasha. No existing Can Jordi guide or overlapping venue coverage found."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full HTML reviewed; indexed primary source retrieval limitation disclosed. Current schedules, prices, guaranteed seating/access, imagery, firsthand experience and invented Spotify URLs omitted.",
+        "music": "Fresh YouTube oEmbed HTTP 200 identifies Shryder Season / Shaddow - Topic.",
+        "responsive": "Shared CSS inspected: 760px single-column cards/grid/player, full-width buttons, fluid iframe and wrapped source links.",
+        "visual_preview": "Local browser preview unavailable; live visual inspection follows deployment."
+      },
+      "maintenance": "Current main 82b07a3 reconciled with recursive tree, queue and runs. No pending or same-day property; all published paths exist. Pattaya 11–17 complete, JDM remains deferred. Past events already archived; December 11–13 entry remains future. No manual additions changed.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-09",
       "property_number": 14,
       "city": "Ibiza",
