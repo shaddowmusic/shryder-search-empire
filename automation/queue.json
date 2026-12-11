@@ -7,7 +7,7 @@
       "path": "cities/tokyo/saxophone-shops/index.html",
       "city": "Tokyo",
       "target_query": "tokyo saxophone shops",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 15,

@@ -8,8 +8,8 @@
       "target_query": "tokyo saxophone shops",
       "path": "cities/tokyo/saxophone-shops/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/saxophone-shops/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "0d05212ca139031788ca2edb740fb29851df481d",
       "research_sources": [
         {
           "url": "https://www.ishibashi.co.jp/windpal/store/",
@@ -70,11 +70,28 @@
         "editorial": "Full candidate reviewed against opened operator sources; no product ranking, purchase/tax advice, stock guarantee, prices, travel times, firsthand review or invented Spotify link.",
         "music": "Fresh oEmbed HTTP 200: Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: 760px stacks cards/grid/music; fluid iframe, full-width mobile buttons and source wrapping.",
-        "visual_preview": "Local preview unavailable; full HTML/CSS reviewed; live visual review follows deployment."
+        "visual_preview": "Live desktop hero screenshot reviewed: readable heading, clean spacing, navigation, CTA buttons. Full live AX confirms guide, closure notice and loaded Shryder Season / Shaddow - Topic player with Play video. Mobile responsive CSS reviewed, not rendered; local preview unavailable."
       },
       "maintenance": "Main 2476733 recursive tree and queue/run states reconciled. No pending or same-day run; all published paths present. Pattaya 11–17 complete, JDM deferred. Expired October/November/Wonderfruit entries already past; December11–13 entry starts today, not expired. Unrelated/manual content preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 48693811058,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/48693811058",
+        "verified_at": "2026-12-11T01:55:07.048Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Tokyo Saxophone Shops: WINDPAL and Ishimori Visits | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/saxophone-shops/",
+          "property_marker": "Tokyo Property #6 · Saxophone shops",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Browser title/canonical/H1/music/CTA inspected; full AX and desktop hero screenshot reviewed. Separate HTTP 200 and expected-marker checks for guide, hub, record-store neighbor and sitemap. No indexing claim."
+        }
       }
     },
     {
