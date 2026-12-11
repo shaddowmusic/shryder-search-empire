@@ -2,6 +2,82 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-11",
+      "property_number": 6,
+      "city": "Tokyo",
+      "target_query": "tokyo saxophone shops",
+      "path": "cities/tokyo/saxophone-shops/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/saxophone-shops/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.ishibashi.co.jp/windpal/store/",
+          "checked_at": "2026-12-11",
+          "supported_facts": [
+            "Opened official branch/service directory: Ochanomizu saxophone specialist, new saxophones, used/vintage instruments, mouthpieces/accessories, trials, repair intake and staff."
+          ]
+        },
+        {
+          "url": "https://www.ishibashi.co.jp/store/windpal.html",
+          "checked_at": "2026-12-11",
+          "supported_facts": [
+            "Opened official WINDPAL branch page: 2-2 Kanda-Surugadai B1F and contact/map. Fixed hours and same-day repair omitted."
+          ]
+        },
+        {
+          "url": "https://www.wood-stone.jp/",
+          "checked_at": "2026-12-11",
+          "supported_facts": [
+            "Opened official English Ishimori site: Wood Stone saxophones/accessories and advance trial-room request; no reservation can mean waiting/no room."
+          ]
+        },
+        {
+          "url": "https://www.ishimori-co.com/info",
+          "checked_at": "2026-12-11",
+          "supported_facts": [
+            "Opened operator address and separate sales/repair schedules; studio/event bookings suspended."
+          ]
+        },
+        {
+          "url": "https://www.ishimori-co.com/",
+          "checked_at": "2026-12-11",
+          "supported_facts": [
+            "Opened current operator notice: temporary December 15 closure, December 29 through January 7 year-end closure. Weekdays correspond to 2026/2027; homepage current December2026 news/calendar corroborates year. Trial and studio distinct."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-11",
+          "supported_facts": [
+            "Fresh HTTP 200: Shryder Season / Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/ibiza/can-jordi-blues-station/",
+          "checked_at": "2026-12-11",
+          "supported_facts": [
+            "Previous property live HTTP check separately performed."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh search and structured local lookup identify Tokyo saxophone specialists; opened operator pages establish branch services, trial process and current closures. No search-volume figures claimed.",
+        "distinctiveness": "Instrument-shop visit and trial preparation; separate from Tokyo recorded-music shopping, jazz ticketing and listening bars. Strong saxophone brand alignment."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate reviewed against opened operator sources; no product ranking, purchase/tax advice, stock guarantee, prices, travel times, firsthand review or invented Spotify link.",
+        "music": "Fresh oEmbed HTTP 200: Shryder Season / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: 760px stacks cards/grid/music; fluid iframe, full-width mobile buttons and source wrapping.",
+        "visual_preview": "Local preview unavailable; full HTML/CSS reviewed; live visual review follows deployment."
+      },
+      "maintenance": "Main 2476733 recursive tree and queue/run states reconciled. No pending or same-day run; all published paths present. Pattaya 11–17 complete, JDM deferred. Expired October/November/Wonderfruit entries already past; December11–13 entry starts today, not expired. Unrelated/manual content preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-10",
       "property_number": 15,
       "city": "Ibiza",

@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "properties": [
+    {
+      "property_number": 6,
+      "path": "cities/tokyo/saxophone-shops/index.html",
+      "city": "Tokyo",
+      "target_query": "tokyo saxophone shops",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 15,
       "path": "cities/ibiza/can-jordi-blues-station/index.html",
