@@ -7,7 +7,7 @@
       "path": "cities/tokyo/observation-decks/index.html",
       "city": "Tokyo",
       "target_query": "tokyo observation decks",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 6,

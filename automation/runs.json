@@ -8,8 +8,8 @@
       "target_query": "tokyo observation decks",
       "path": "cities/tokyo/observation-decks/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/observation-decks/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "24139a748d9b1ea211d1896b98cf46699310d82b",
       "research_sources": [
         {
           "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-000542",
@@ -63,11 +63,28 @@
         "editorial": "Full HTML reviewed against opened primary material; indexed government-calendar limitation logged. No paid prices, fixed schedules, guaranteed views/refund, firsthand imagery or invented Spotify URLs.",
         "music": "Fresh oEmbed HTTP200: Luxury Lifestyle / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: 760px stacked cards/grid/player, full-width buttons, fluid iframe, wrapped sources.",
-        "visual_preview": "Local browser preview unavailable; full HTML/CSS review before publishing; live visual review follows."
+        "visual_preview": "Live desktop hero and two-column comparison screenshots reviewed: readable typography, clean spacing, wrapped source links and intact navigation. Full AX confirms content and loaded Luxury Lifestyle / Shaddow - Topic player with Play video. Mobile CSS reviewed, not rendered; local preview unavailable."
       },
       "maintenance": "Main0a8f550 current; recursive tree reconciled with queue/runs; all published paths exist, no pending or same-day run. Pattaya11–17 complete, JDM deferred. Past Oct/Nov/Wonderfruit entries archived; December11–13 entry still current. Ishimori December15 and year-end closures remain future. Manual pages preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 48911917326,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/48911917326",
+        "verified_at": "2026-12-12T01:19:53.514Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Tokyo Observation Decks: Free View or SHIBUYA SKY? | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/observation-decks/",
+          "property_marker": "Tokyo Property #7 · Observation decks",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/-W9uAE0quwQ?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow succeeded. Live browser metadata, full AX content/player, desktop hero and comparison visually reviewed. Separate HTTP200 expected-marker checks for guide, hub, listening-bar neighbor and sitemap. No indexing claim."
+        }
       }
     },
     {
