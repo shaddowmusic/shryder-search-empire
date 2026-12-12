@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "properties": [
+    {
+      "property_number": 7,
+      "path": "cities/tokyo/observation-decks/index.html",
+      "city": "Tokyo",
+      "target_query": "tokyo observation decks",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 6,
       "path": "cities/tokyo/saxophone-shops/index.html",

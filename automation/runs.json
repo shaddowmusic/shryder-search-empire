@@ -2,6 +2,75 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-12",
+      "property_number": 7,
+      "city": "Tokyo",
+      "target_query": "tokyo observation decks",
+      "path": "cities/tokyo/observation-decks/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/observation-decks/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-000542",
+          "checked_at": "2026-12-12",
+          "supported_facts": [
+            "Opened government guide: north/south observatories at202m, free entry, dedicated elevators from first floor Main Building1, possible sudden closure."
+          ]
+        },
+        {
+          "url": "https://www.yokoso.metro.tokyo.lg.jp/tenbou/",
+          "checked_at": "2026-12-12",
+          "supported_facts": [
+            "Fresh indexed primary visitor text: north/south schedules differ; regular/year-end closures and current calendar. Direct index.html retrieval unavailable twice; no precise hours/wait times adopted."
+          ]
+        },
+        {
+          "url": "https://shibuya-scramble-square.com/en/",
+          "checked_at": "2026-12-12",
+          "supported_facts": [
+            "Opened operator page: 229m, indoor SKY GALLERY46F and outdoor SKY STAGE, SKY GATE, Shibuya Station direct access and official ticket link. Admission-precautions link returned404; not linked."
+          ]
+        },
+        {
+          "url": "https://www.gotokyo.org/en/spot/1749/index.html",
+          "checked_at": "2026-12-12",
+          "supported_facts": [
+            "Opened official tourism guide: rooftop may close for weather/wind; restricted hats/earphones/tripods/selfie sticks, lockers/luggage guidance. Paid price, duration and refund rules not reproduced."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-W9uAE0quwQ&format=json",
+          "checked_at": "2026-12-12",
+          "supported_facts": [
+            "Fresh HTTP200: Luxury Lifestyle / Shaddow - Topic; URL reused from existing verified album page."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/saxophone-shops/",
+          "checked_at": "2026-12-12",
+          "supported_facts": [
+            "Previous property live HTTP200 expected Tokyo#6 marker."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web and structured local discovery show observation-deck comparison intent; opened government/operator/tourism sources support free observatory versus ticketed indoor/outdoor visit. No search-volume claim.",
+        "distinctiveness": "Skyline admission, roof-weather and district planning, distinct from existing nightlife district, jazz, shopping, saxophone and listening-bar guides. Two Tokyo-specific options rather than city-name substitutions."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full HTML reviewed against opened primary material; indexed government-calendar limitation logged. No paid prices, fixed schedules, guaranteed views/refund, firsthand imagery or invented Spotify URLs.",
+        "music": "Fresh oEmbed HTTP200: Luxury Lifestyle / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: 760px stacked cards/grid/player, full-width buttons, fluid iframe, wrapped sources.",
+        "visual_preview": "Local browser preview unavailable; full HTML/CSS review before publishing; live visual review follows."
+      },
+      "maintenance": "Main0a8f550 current; recursive tree reconciled with queue/runs; all published paths exist, no pending or same-day run. Pattaya11–17 complete, JDM deferred. Past Oct/Nov/Wonderfruit entries archived; December11–13 entry still current. Ishimori December15 and year-end closures remain future. Manual pages preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-11",
       "property_number": 6,
       "city": "Tokyo",
