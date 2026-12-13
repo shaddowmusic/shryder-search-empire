@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "properties": [
+    {
+      "property_number": 8,
+      "path": "cities/tokyo/yakatabune-dinner-cruise/index.html",
+      "city": "Tokyo",
+      "target_query": "tokyo yakatabune dinner cruise",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 7,
       "path": "cities/tokyo/observation-decks/index.html",

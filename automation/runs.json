@@ -2,6 +2,68 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-13",
+      "property_number": 8,
+      "city": "Tokyo",
+      "target_query": "tokyo yakatabune dinner cruise",
+      "path": "cities/tokyo/yakatabune-dinner-cruise/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/yakatabune-dinner-cruise/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://reservation.harumiya.co.jp/products/5b420723-6c20-569a-a54f-9470eb7ac37c?lng=en-US",
+          "checked_at": "2026-12-13",
+          "supported_facts": [
+            "Opened exact operator dinner listing: shared Furisode Gozen, min2 participants, approx150min, Japanese/tempura meal and included soft/alcoholic drinks; Ryogoku pier and 15min meeting; route conditional, sunken-floor seats/steps; dietary7days not guaranteed; standard booking11days and separate last-minute route. Prices, fixed departure, cancellation penalties and live availability omitted."
+          ]
+        },
+        {
+          "url": "https://reservation.harumiya.co.jp/?lng=en-US",
+          "checked_at": "2026-12-13",
+          "supported_facts": [
+            "Opened official plan directory distinguishes lunch/dinner and Akane products. No cross-plan inclusions copied."
+          ]
+        },
+        {
+          "url": "https://www.amitatsu.jp/english/schedule/",
+          "checked_at": "2026-12-13",
+          "supported_facts": [
+            "Alternative operator evaluated; fresh indexed primary result found, but direct retrieval unavailable twice. Not included as a verified cruise option or source of page facts."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-W9uAE0quwQ&format=json",
+          "checked_at": "2026-12-13",
+          "supported_facts": [
+            "Fresh HTTP200: Luxury Lifestyle / Shaddow - Topic; retained existing album audio URL."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/observation-decks/",
+          "checked_at": "2026-12-13",
+          "supported_facts": [
+            "Previous property fresh HTTP200 expected Tokyo#7 marker."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web and structured local search identify shared Tokyo yakatabune dinner intent. Opened exact operator plan qualifies dining/boarding/booking facts; no search volume claimed.",
+        "distinctiveness": "One specific shared Japanese dining-boat plan, with Ryogoku boarding and Tokyo route/seating/meal requests. Distinct from Tokyo observation decks, music venues and Bangkok cruise comparison; no city-name substitution."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full candidate checked against exact opened operator plan. No unverified departure, availability, price, fireworks, imagery, firsthand experience or invented Spotify URL. Alternative inaccessible operator omitted.",
+        "music": "Fresh oEmbed HTTP200: Luxury Lifestyle / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: cards/grid/player stack at760px; fluid iframe, full-width mobile buttons and wrapped source links.",
+        "visual_preview": "Local preview unavailable; full HTML and responsive CSS reviewed; live preview follows publication."
+      },
+      "maintenance": "Current mainbc8b9e1 recursive tree reconciled with queue/runs; no pending or same-day property; all published paths present. Pattaya11–17 complete, JDM deferred. Past Oct/Nov/Wonderfruit archived; December11–13 event not expired on final date. Ishimori Dec15/year-end notices still future. Unrelated/manual additions preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-12",
       "property_number": 7,
       "city": "Tokyo",
