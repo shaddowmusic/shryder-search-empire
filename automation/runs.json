@@ -8,8 +8,8 @@
       "target_query": "tokyo yakatabune dinner cruise",
       "path": "cities/tokyo/yakatabune-dinner-cruise/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/yakatabune-dinner-cruise/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "a23a0fa89237edb5a00872b1d977cc2ca88e9599",
       "research_sources": [
         {
           "url": "https://reservation.harumiya.co.jp/products/5b420723-6c20-569a-a54f-9470eb7ac37c?lng=en-US",
@@ -56,11 +56,28 @@
         "editorial": "Full candidate checked against exact opened operator plan. No unverified departure, availability, price, fireworks, imagery, firsthand experience or invented Spotify URL. Alternative inaccessible operator omitted.",
         "music": "Fresh oEmbed HTTP200: Luxury Lifestyle / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: cards/grid/player stack at760px; fluid iframe, full-width mobile buttons and wrapped source links.",
-        "visual_preview": "Local preview unavailable; full HTML and responsive CSS reviewed; live preview follows publication."
+        "visual_preview": "Live desktop soundtrack and two-column cruise cards visually reviewed: readable typography, spacing, player and source links. Live full AX confirms guide and two Telegram CTAs; screenshot confirms loaded Luxury Lifestyle / Shaddow - Topic and Play control. Mobile CSS reviewed, not rendered; local preview unavailable."
       },
       "maintenance": "Current mainbc8b9e1 recursive tree reconciled with queue/runs; no pending or same-day property; all published paths present. Pattaya11–17 complete, JDM deferred. Past Oct/Nov/Wonderfruit archived; December11–13 event not expired on final date. Ishimori Dec15/year-end notices still future. Unrelated/manual additions preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 49052137270,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/49052137270",
+        "verified_at": "2026-12-13T01:39:45.532Z",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Tokyo Yakatabune Dinner Cruise: Harumiya Visit Guide | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/yakatabune-dinner-cruise/",
+          "property_marker": "Tokyo Property #8 · Yakatabune dinner cruise",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/-W9uAE0quwQ?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Exact production SHA Pages workflow succeeded. Browser title/canonical/H1/music/CTA checks, full AX and desktop soundtrack/cruise-card screenshot reviewed. Separate HTTP200 expected-marker checks for guide, hub, observation-deck neighbor and sitemap. No indexing claim."
+        }
       }
     },
     {

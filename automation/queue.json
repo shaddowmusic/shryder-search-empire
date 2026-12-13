@@ -7,7 +7,7 @@
       "path": "cities/tokyo/yakatabune-dinner-cruise/index.html",
       "city": "Tokyo",
       "target_query": "tokyo yakatabune dinner cruise",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 7,
