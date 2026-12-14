@@ -7,7 +7,7 @@
       "path": "cities/tokyo/coworking-day-passes/index.html",
       "city": "Tokyo",
       "target_query": "tokyo coworking day pass",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 8,

@@ -8,8 +8,8 @@
       "target_query": "tokyo coworking day pass",
       "path": "cities/tokyo/coworking-day-passes/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/coworking-day-passes/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "28b53969984ba8a53db84aaefc96a4f24cccf163",
       "research_sources": [
         {
           "url": "https://www.xandwork.com/en/location/shibuya/",
@@ -79,11 +79,29 @@
         "editorial": "Full HTML and sources reviewed. Prices, speed guarantees, fixed schedules, firsthand visits and Spotify omitted; indexed-primary retrieval limitation disclosed.",
         "music": "Both fresh oEmbed HTTP200 with expected titles and artist.",
         "responsive": "Shared CSS reviewed: grids/player stack at760px, fluid iframe, full-width mobile buttons and source-link wrapping.",
-        "visual_preview": "Pending live review; local browser preview unavailable."
+        "visual_preview": "Live desktop soundtrack and two-column workspace cards visually reviewed: readable spacing, typography and wrapped source links. Browser title/canonical/H1/marker/embed/two Telegram checks passed. Player loaded Luxury Lifestyle / Shaddow - Topic with Play control. Mobile CSS reviewed, not rendered; local preview unavailable."
       },
       "maintenance": "Reconciled current main ecaa0ec6 recursive tree, queue and logs: no pending or same-day property. Pattaya11–17 complete;18JDM remains deferred. Archived Dec11–13 Tomorrowland scheduled dates and changed stale upcoming metadata/FAQ on durable events page; all four dated entries now past without asserting actual occurrence. Original Oct5 source provenance retained. No new property beyond Tokyo9.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 49195699450,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/49195699450",
+        "verified_at": "2026-12-14T02:04:26.480103+00:00",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Tokyo Coworking Day Pass: Shibuya or Shinbashi | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/coworking-day-passes/",
+          "property_marker": "Tokyo Property #9 · Coworking day passes",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/-W9uAE0quwQ?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "pattaya_expired_dates": true,
+          "method": "Exact production SHA Pages workflow completed successfully. Live browser DOM/AX and desktop soundtrack/workspace screenshots reviewed. Separate HTTP200 expected marker checks for guide, hub, record-store neighbor, sitemap and archived Pattaya events. Complete fresh published checkout validator PASS. No indexing claim."
+        }
       }
     },
     {
