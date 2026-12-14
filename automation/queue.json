@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "properties": [
+    {
+      "property_number": 9,
+      "path": "cities/tokyo/coworking-day-passes/index.html",
+      "city": "Tokyo",
+      "target_query": "tokyo coworking day pass",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 8,
       "path": "cities/tokyo/yakatabune-dinner-cruise/index.html",

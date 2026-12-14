@@ -2,6 +2,91 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-14",
+      "property_number": 9,
+      "city": "Tokyo",
+      "target_query": "tokyo coworking day pass",
+      "path": "cities/tokyo/coworking-day-passes/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/coworking-day-passes/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.xandwork.com/en/location/shibuya/",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Fresh indexed official text: Jinnan Shibuya address, lobby lounge/coworking floor, hourly/daily versus membership products. Direct web retrieval failed twice; shell retrieval also returned HTTP503. No rates or fixed hours copied."
+          ],
+          "retrieval": "Direct HTTP503; indexed primary source verified by fresh web search."
+        },
+        {
+          "url": "https://www.xandwork.com/en/faq/",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Fresh indexed official FAQ: non-hotel guests allowed; drop-in no reservation; hot desks, private events may restrict access, MyPage availability. No guaranteed seat or 24h daily access inferred."
+          ],
+          "retrieval": "Direct HTTP503; indexed primary source verified by fresh web search."
+        },
+        {
+          "url": "https://basispoint.tokyo/store/coworking/shimbashi/",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Opened branch page: drop-in open area Wi-Fi/power, conversation/web meetings permitted, private booths/BOX/meetingrooms distinct; optional open-seat reservation has different price from unreserved access."
+          ]
+        },
+        {
+          "url": "https://basispoint.tokyo/beginners/",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Opened first-visit guide: walk-in coworking, initial account registration, headphones for webmeetings and branch-specific facilities. Rates omitted."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-W9uAE0quwQ&format=json",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Fresh HTTP200 verified Shaddow identity and expected title; Luxury Lifestyle / Shaddow - Topic; Pattaya / Shaddowmusic respectively."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=CtLJ4Yh27bI&format=json",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Fresh HTTP200 verified Shaddow identity and expected title; Luxury Lifestyle / Shaddow - Topic; Pattaya / Shaddowmusic respectively."
+          ]
+        },
+        {
+          "url": "https://qa.thailand.go.th/issue-focus-detail/-pattaya-turns-365-days-of-events-into-a-world-class-city-strategy",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Maintenance only: compared previously verified Oct5 published Dec11–13 range with Dec14 Bangkok date. Marked dates past; no fresh event occurrence verification claimed."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/yakatabune-dinner-cruise/",
+          "checked_at": "2026-12-14",
+          "supported_facts": [
+            "Fresh HTTP200 with Tokyo Property #8 marker; previous deployed log reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web and structured local discovery identify day-use coworking and distinct Shibuya/Shinbashi operators. Official branch pages distinguish drop-in, reservations and separate rooms. No search-volume claim.",
+        "distinctiveness": "Tokyo-specific workday planning: hotel-based Shibuya hot desks versus Shinbashi open area/booths and optional seat reservation. Distinct from published Tokyo music/shopping/nightlife/cruise guides and Bangkok operators."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete edited checkout.",
+        "editorial": "Full HTML and sources reviewed. Prices, speed guarantees, fixed schedules, firsthand visits and Spotify omitted; indexed-primary retrieval limitation disclosed.",
+        "music": "Both fresh oEmbed HTTP200 with expected titles and artist.",
+        "responsive": "Shared CSS reviewed: grids/player stack at760px, fluid iframe, full-width mobile buttons and source-link wrapping.",
+        "visual_preview": "Pending live review; local browser preview unavailable."
+      },
+      "maintenance": "Reconciled current main ecaa0ec6 recursive tree, queue and logs: no pending or same-day property. Pattaya11–17 complete;18JDM remains deferred. Archived Dec11–13 Tomorrowland scheduled dates and changed stale upcoming metadata/FAQ on durable events page; all four dated entries now past without asserting actual occurrence. Original Oct5 source provenance retained. No new property beyond Tokyo9.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-13",
       "property_number": 8,
       "city": "Tokyo",
