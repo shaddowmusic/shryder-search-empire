@@ -7,7 +7,7 @@
       "path": "cities/tokyo/onsen-ryokan/index.html",
       "city": "Tokyo",
       "target_query": "tokyo onsen ryokan",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 9,

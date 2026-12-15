@@ -8,8 +8,8 @@
       "target_query": "tokyo onsen ryokan",
       "path": "cities/tokyo/onsen-ryokan/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/onsen-ryokan/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "cceed558515edf9571b55dc0481c4a83d69be49d",
       "research_sources": [
         {
           "url": "https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/",
@@ -77,11 +77,28 @@
         "editorial": "Full candidate reviewed against official sources; Yuen tattoo conflict disclosed without guaranteed access. No fixed prices, availability, health claims, firsthand imagery or Spotify links.",
         "music": "Fresh oEmbed HTTP200 Luxury Lifestyle / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: 760px grids/player stack, fluid iframe, mobile full-width buttons, source-link wrapping.",
-        "visual_preview": "Local preview unavailable; pending live review."
+        "visual_preview": "Live browser full AX and metadata checks passed. Desktop hero, soundtrack and two-column comparison screenshots reviewed: readable typography, spacing and loaded Luxury Lifestyle / Shaddow - Topic player with Play control. Mobile responsive CSS reviewed, not rendered; local visual preview unavailable."
       },
       "maintenance": "Current main76fc42d recursive tree and all queue/run state reconciled; no pending or same-day property, published queue paths present. Pattaya11–17 complete;18JDM remains deferred. Pattaya dated events already archived. Ishimori Dec15 closure is today, not expired; dated provenance retained. Unrelated/manual files preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 49438088355,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/49438088355",
+        "verified_at": "2026-12-15T01:26:56.881381+00:00",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Tokyo Onsen Ryokan: HOSHINOYA or Yuen Daita | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/onsen-ryokan/",
+          "property_marker": "Tokyo Property #10 · Onsen ryokan",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/-W9uAE0quwQ?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "method": "Exact production commit Pages workflow succeeded. Live browser metadata/AX and desktop layout inspected. Independent HTTP200 expected-marker checks for guide, Tokyo hub, yakatabune neighbor and sitemap. Fresh complete published checkout validator PASS; no indexing claim."
+        }
       }
     },
     {
