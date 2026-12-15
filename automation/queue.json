@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "properties": [
+    {
+      "property_number": 10,
+      "path": "cities/tokyo/onsen-ryokan/index.html",
+      "city": "Tokyo",
+      "target_query": "tokyo onsen ryokan",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 9,
       "path": "cities/tokyo/coworking-day-passes/index.html",

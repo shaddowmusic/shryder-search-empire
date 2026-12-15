@@ -2,6 +2,89 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-15",
+      "property_number": 10,
+      "city": "Tokyo",
+      "target_query": "tokyo onsen ryokan",
+      "path": "cities/tokyo/onsen-ryokan/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/onsen-ryokan/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Opened official page: high-rise ryokan, six rooms and ochanoma per guest floor with tatami corridor, Otemachi address. No room-private onsen or day-pass availability inferred."
+          ]
+        },
+        {
+          "url": "https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/sp/onsen/",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Opened onsen page: natural spring from1500m underground, indoor bath leading to top-floor outdoor hot spring. Medical benefit claims omitted."
+          ]
+        },
+        {
+          "url": "https://www.uds-hotels.com/en/yuenbettei/daita/",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Opened official rooms/location: Daita address and Shimokitazawa walk; Deluxe Twin outdoor bath explicitly not hot-spring water; annex distinguished."
+          ]
+        },
+        {
+          "url": "https://www.uds-hotels.com/en/yuenbettei/daita/onsen/",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Opened onsen page: Hakone/Ashinoko source carried in; daytrip package rather than bath-only, online booking by15:00 two days ahead; overnight/daytrip access separate; tattoo stickers guidance. Prices, fixed hours and health claims omitted."
+          ]
+        },
+        {
+          "url": "https://www.uds-hotels.com/en/yuenbettei/daita/qa/",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Opened FAQ: no natural onsen water in rooms; not barrier-free, steps; tattoo answer No conflicts with onsen page/Japanese FAQ. Conflict explicitly surfaced, no guaranteed admission."
+          ]
+        },
+        {
+          "url": "https://www.uds-hotels.com/yuenbettei/daita/qa/",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Opened Japanese FAQ and fresh indexed primary text describe covering tattoos with stickers; conflicting English FAQ retained as uncertainty requiring property confirmation."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-W9uAE0quwQ&format=json",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Fresh HTTP200: Luxury Lifestyle / Shaddow - Topic. Existing music URL reused, no Spotify URL invented."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/coworking-day-passes/",
+          "checked_at": "2026-12-15",
+          "supported_facts": [
+            "Fresh HTTP200 with Tokyo Property #9 marker; previous deployed run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web and structured local discovery identify urban ryokan/onsen stays and booked Yuen daytrip intent. Opened official operator room/onsen/FAQ pages reveal specific bathing/room-access distinctions; no search-volume claim.",
+        "distinctiveness": "Overnight ryokan choice in Otemachi versus Daita, room bath water versus shared onsen, reserved daytrip packages and conflicting tattoo information. Distinct from existing Tokyo nightlife, records, workspaces, cruises and skyline guides; no hotel-ranking or city-name substitution."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete current checkout with edits.",
+        "editorial": "Full candidate reviewed against official sources; Yuen tattoo conflict disclosed without guaranteed access. No fixed prices, availability, health claims, firsthand imagery or Spotify links.",
+        "music": "Fresh oEmbed HTTP200 Luxury Lifestyle / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: 760px grids/player stack, fluid iframe, mobile full-width buttons, source-link wrapping.",
+        "visual_preview": "Local preview unavailable; pending live review."
+      },
+      "maintenance": "Current main76fc42d recursive tree and all queue/run state reconciled; no pending or same-day property, published queue paths present. Pattaya11–17 complete;18JDM remains deferred. Pattaya dated events already archived. Ishimori Dec15 closure is today, not expired; dated provenance retained. Unrelated/manual files preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-14",
       "property_number": 9,
       "city": "Tokyo",
