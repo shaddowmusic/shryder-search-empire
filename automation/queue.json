@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "properties": [
+    {
+      "property_number": 11,
+      "path": "cities/tokyo/rehearsal-studios/index.html",
+      "city": "Tokyo",
+      "target_query": "tokyo music rehearsal studios",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 10,
       "path": "cities/tokyo/onsen-ryokan/index.html",

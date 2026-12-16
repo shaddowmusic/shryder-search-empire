@@ -2,6 +2,89 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-16",
+      "property_number": 11,
+      "city": "Tokyo",
+      "target_query": "tokyo music rehearsal studios",
+      "path": "cities/tokyo/rehearsal-studios/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/rehearsal-studios/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.studionoah.live/shinjuku",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Opened official Japanese branch page: Nishi-Shinjuku7-10-12, room codes and size choices, separate REC rooms, dance/theatre rooms lack amps/drums; vocal booths at Shinjuku ANNEX. Prices and inventory guarantees omitted."
+          ]
+        },
+        {
+          "url": "https://www.studionoah.live/faq/",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Opened official FAQ: individual practice booking opens21:00 online/21:30 telephone previous day; observers count as users; recording service requires separate evaluation."
+          ]
+        },
+        {
+          "url": "https://www.studionoah.live/user/",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Opened official user guide: individual-practice category up to2 people, same booking windows as FAQ. General cancellation/registration guide linked; no contractual penalties reproduced."
+          ]
+        },
+        {
+          "url": "https://soundstudiodom.com/about/",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Opened official Japanese page: Koenji PAL location third floor4-25-7; band/DJ studio distinct from event/bar; joining requires ID showing current address; individual practice previous/same day, group farther ahead. Address postal code not copied due inconsistent source listing; no staffed-hours guarantee."
+          ]
+        },
+        {
+          "url": "https://soundstudiodom.com/equipment/a-studio/",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Opened AStudio inventory lists guitar/bass amps, drums, mixer/speakers; equipment may change. No identical inventory across rooms inferred."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Fresh HTTP200: Shryder Season / Shaddow - Topic, existing verified URL reused."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/onsen-ryokan/",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Fresh HTTP200 with Tokyo Property #10 marker; previous deployed run reconciled."
+          ]
+        },
+        {
+          "url": "https://www.ishimori-co.com/",
+          "checked_at": "2026-12-16",
+          "supported_facts": [
+            "Maintenance only: compared Dec15 closure from previously checked Dec11 source with Dec16 Bangkok date. Marked that date past without claiming reopening; retained original source-check date and future yearend notice provenance."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web plus structured local search identify Tokyo room rental/individual rehearsal intent and NOAH/DOM operators; opened official room, equipment and booking pages qualify facts. No search volume claimed.",
+        "distinctiveness": "Travelling musicians booking rehearsal time, room code/backline, two-person individual category, observers, ID and short-notice windows. Distinct from saxophone retail trials, live music attendance, listening bars, coworking and recording service promises."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete current checkout including edits.",
+        "editorial": "Full candidate and primary Japanese operator text reviewed; music rooms distinguished from dance/vocal/REC formats. No prices, inventory guarantees, firsthand experience or Spotify URL invented.",
+        "music": "Fresh oEmbed HTTP200: Shryder Season / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: 760px cards/grid/player stack, fluid iframe, full-width mobile buttons and source-link wrapping.",
+        "visual_preview": "Local preview unavailable; pending live review."
+      },
+      "maintenance": "Current mainff232c0 recursive tree/queue/runs reconciled, no pending or same-day property; all published paths present. Pattaya11–17 complete;18JDM remains deferred. Dated Pattaya entries already past. Ishimori Dec15 closure now explicitly historical; yearend notice and Dec11 verification provenance preserved. Unrelated/manual changes preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-15",
       "property_number": 10,
       "city": "Tokyo",
