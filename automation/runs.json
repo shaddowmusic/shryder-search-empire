@@ -8,8 +8,8 @@
       "target_query": "tokyo music rehearsal studios",
       "path": "cities/tokyo/rehearsal-studios/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/rehearsal-studios/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "e43de96b4477db3d21d8fdf84004a143050f36c9",
       "research_sources": [
         {
           "url": "https://www.studionoah.live/shinjuku",
@@ -77,11 +77,29 @@
         "editorial": "Full candidate and primary Japanese operator text reviewed; music rooms distinguished from dance/vocal/REC formats. No prices, inventory guarantees, firsthand experience or Spotify URL invented.",
         "music": "Fresh oEmbed HTTP200: Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: 760px cards/grid/player stack, fluid iframe, full-width mobile buttons and source-link wrapping.",
-        "visual_preview": "Local preview unavailable; pending live review."
+        "visual_preview": "Live browser full AX and metadata checks passed. Desktop hero, soundtrack and comparison layout reviewed: readable typography and loaded Shryder Season / Shaddow - Topic player with Play control. Mobile CSS reviewed, not rendered; local visual preview unavailable."
       },
       "maintenance": "Current mainff232c0 recursive tree/queue/runs reconciled, no pending or same-day property; all published paths present. Pattaya11–17 complete;18JDM remains deferred. Dated Pattaya entries already past. Ishimori Dec15 closure now explicitly historical; yearend notice and Dec11 verification provenance preserved. Unrelated/manual changes preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 49692287593,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/49692287593",
+        "verified_at": "2026-12-16T01:25:11.896886+00:00",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Tokyo Music Rehearsal Studios: NOAH and DOM | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/rehearsal-studios/",
+          "property_marker": "Tokyo Property #11 · Music rehearsal studios",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_link": true,
+          "sitemap": true,
+          "expired_closure_status": true,
+          "method": "Exact production commit Pages workflow succeeded. First browser visit during deployment returned404; one refresh after workflow success showed correct guide. Live browser metadata/AX and desktop layout reviewed. Independent HTTP200 expected-marker checks for guide, hub, saxophone neighbor including past closure status, and sitemap. Fresh complete published checkout validator PASS; no indexing claim."
+        }
       }
     },
     {
