@@ -8,8 +8,8 @@
       "target_query": "tokyo jazz jam sessions",
       "path": "cities/tokyo/jazz-jam-sessions/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/jazz-jam-sessions/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "e60a9ced286c22e2ddf22b79e9ab5b33e795fef6",
       "research_sources": [
         {
           "url": "https://jazzspot.intro.co.jp/session/",
@@ -77,11 +77,28 @@
         "editorial": "Full candidate and primary operator pages reviewed. No fixed event date/time, price, visitor eligibility, guaranteed turn, language assistance or equipment availability promised. No Spotify invention.",
         "music": "Fresh oEmbed HTTP200: Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed:760px grid/cards/player stack, fluid iframe, fullwidth mobile buttons and source wrapping.",
-        "visual_preview": "Local preview unavailable; pending live review."
+        "visual_preview": "Live browser full AX and metadata checks passed. Desktop hero, soundtrack and participation comparison screenshots reviewed: readable typography, layout and loaded Shryder Season / Shaddow - Topic player with Play control. Mobile responsive CSS reviewed, not rendered; local visual preview unavailable."
       },
       "maintenance": "Canonical mainb86e6d6 state and recursive tree reconciled: no pending/same-day property, all published queue files present. Git clone certificate-chain error persisted on one retry. Retrieved verified-HTTPS complete repository archive and checked all112 files against GitHub Git blob hashes before edits; no TLS checks disabled. Pattaya11–17 complete,18JDM deferred; dated Pattaya entries and IshimoriDec15 closure already archived. Preserved unrelated/manual content.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 49952943487,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/49952943487",
+        "verified_at": "2026-12-17T01:44:08.927113+00:00",
+        "public_checks": {
+          "http_status": 200,
+          "title": "Tokyo Jazz Jam Sessions: Joining INTRO or Learning First | SHRYDER",
+          "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/jazz-jam-sessions/",
+          "property_marker": "Tokyo Property #12 · Jazz jam sessions",
+          "h1_count": 1,
+          "music_embed": "https://www.youtube-nocookie.com/embed/Z68yCwcvCOk?rel=0",
+          "direct_telegram_ctas": 2,
+          "hub_discovery_link": true,
+          "neighbor_links": true,
+          "sitemap": true,
+          "method": "Exact production commit Pages workflow succeeded. Initial HTTP/browser404 while deployment was running resolved with one retry after workflow success. Live browser metadata/AX and desktop layout reviewed. Independent HTTP200 expected-marker checks for guide, hub, jazz-club and rehearsal neighbors and sitemap. Complete112-file hash-verified main snapshot with edits passed validator before publication. No indexing claim."
+        }
       }
     },
     {
