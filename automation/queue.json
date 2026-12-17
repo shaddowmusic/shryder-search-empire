@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "properties": [
+    {
+      "property_number": 12,
+      "path": "cities/tokyo/jazz-jam-sessions/index.html",
+      "city": "Tokyo",
+      "target_query": "tokyo jazz jam sessions",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 11,
       "path": "cities/tokyo/rehearsal-studios/index.html",

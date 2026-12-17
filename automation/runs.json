@@ -2,6 +2,89 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-17",
+      "property_number": 12,
+      "city": "Tokyo",
+      "target_query": "tokyo jazz jam sessions",
+      "path": "cities/tokyo/jazz-jam-sessions/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/jazz-jam-sessions/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://jazzspot.intro.co.jp/session/",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Opened official session invitation. Friday points to sister Cafe Cotton Club Takadanobaba; no fixed date/time or price copied."
+          ]
+        },
+        {
+          "url": "https://jazzspot.intro.co.jp/access/",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Opened official access:2-14-8 Takadanobaba NTBuildingB1, weekly format table and schedule link. Group venue distinct from Marunouchi Cotton Club."
+          ]
+        },
+        {
+          "url": "https://www.somethinjazzclub.com/",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Opened official intro: recommends visitor first-time Jazz/Funk lesson; booking links. No monthly fee or membership commitment made."
+          ]
+        },
+        {
+          "url": "https://www.somethinjazz.com/jp/",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Opened official directory: Ikebukuro address and separate lessons/Jazz/Funk jam categories. No old schedule dates reused."
+          ]
+        },
+        {
+          "url": "https://www.somethinjazz.com/jp/lesson/jazz-lesson-class.html",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Opened official progression from beginner classes to jazz jam; own instrument, drumsticks, shared rhythm instruments guidance for introductory class. No equipment availability promised."
+          ]
+        },
+        {
+          "url": "https://www.somethinjazz.com/jp/about/about-faq.html",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Opened FAQ: firsttimers including experienced begin introductory class, teacher guides next level; lesson reservation, listeners reserve; own instruments except specified rhythm instruments. Unsupported pedagogy outcome claims omitted."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Fresh HTTP200: Shryder Season / Shaddow - Topic; existing verified URL reused."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/tokyo/rehearsal-studios/",
+          "checked_at": "2026-12-17",
+          "supported_facts": [
+            "Fresh HTTP200 expected Tokyo Property#11; previous deployed run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Fresh web plus structured local search identify visiting-player jam-session intent and actual INTRO/SOMETHIN organizers. Opened official invitation/access/class/FAQ sources qualify participation versus visitor lesson. No search-volume claim.",
+        "distinctiveness": "Participating rather than watching a billed show or renting a rehearsal room. Host rotation, preparation, venue identity, first-visit class progression and listener reservation create distinct useful intent."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py and git diff --check against complete canonical snapshot verified by112 GitHub blob hashes, including candidate edits.",
+        "editorial": "Full candidate and primary operator pages reviewed. No fixed event date/time, price, visitor eligibility, guaranteed turn, language assistance or equipment availability promised. No Spotify invention.",
+        "music": "Fresh oEmbed HTTP200: Shryder Season / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed:760px grid/cards/player stack, fluid iframe, fullwidth mobile buttons and source wrapping.",
+        "visual_preview": "Local preview unavailable; pending live review."
+      },
+      "maintenance": "Canonical mainb86e6d6 state and recursive tree reconciled: no pending/same-day property, all published queue files present. Git clone certificate-chain error persisted on one retry. Retrieved verified-HTTPS complete repository archive and checked all112 files against GitHub Git blob hashes before edits; no TLS checks disabled. Pattaya11–17 complete,18JDM deferred; dated Pattaya entries and IshimoriDec15 closure already archived. Preserved unrelated/manual content.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-16",
       "property_number": 11,
       "city": "Tokyo",
