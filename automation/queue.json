@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "properties": [
+    {
+      "property_number": 4,
+      "path": "cities/seoul/gugak-performances/index.html",
+      "city": "Seoul",
+      "target_query": "seoul gugak performances",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 12,
       "path": "cities/tokyo/jazz-jam-sessions/index.html",
