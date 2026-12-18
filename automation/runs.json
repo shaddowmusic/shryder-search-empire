@@ -8,8 +8,8 @@
       "target_query": "seoul gugak performances",
       "path": "cities/seoul/gugak-performances/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/gugak-performances/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "14f5b65fa9e95994fd5c174c137c29079068e0e6",
       "research_sources": [
         {
           "url": "https://www.gugak.go.kr/site/homepage/menu/viewMenu?lang=en&menuid=001001002001001",
@@ -77,11 +77,50 @@
         "editorial": "Full candidate reviewed; primary facts source-linked, general booking policy scoped, no fixed event dates/prices/repertoire copied, no firsthand or Spotify invention.",
         "music": "Fresh YouTube oEmbed HTTP200 Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS inspected:760px grid/card/player stacking, fluid16:9 video, fullwidth mobile buttons; source links wrap.",
-        "visual_preview": "Local visual preview unavailable; full HTML and responsive CSS review before publication. Live review pending."
+        "visual_preview": "Live browser metadata and full AX passed. Desktop hero, soundtrack and comparison screenshots reviewed: readable layout and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local visual preview unavailable.",
+        "sources": "Operator booking/home/calendar fresh HTTP200. KTO pages opened successfully through web research; direct shell fetch returned403 on initial check and one retry, so no direct-shell availability claim."
       },
       "maintenance": "Complete current main c2f7cfa checkout and recursive tree reconciled; all published queue paths exist, no pending or same-day property. Previous guide liveHTTP200. Pattaya11–17 complete;18JDM remains deferred. Existing dated Pattaya events and expired Ishimori closure already archived. Unrelated/manual content preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 50199599350,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/50199599350",
+        "verified_at": "2026-12-18T01:17:04.798607+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/gugak-performances/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Seoul Gugak Performances: National Gugak Center Visit | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/gugak-performances/",
+            "h1_count": 1,
+            "property_marker": "Seoul Property #4 · Gugak performances",
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/record-stores/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit Pages workflow completed/success; public HTTP200 expected title/canonical/marker/H1/music/directTelegram checks; hub,2neighbors and sitemap include new guide. Live desktop browser and full AX reviewed. No Google indexing claim."
       }
     },
     {
