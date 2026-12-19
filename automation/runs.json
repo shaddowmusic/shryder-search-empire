@@ -2,6 +2,103 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-19",
+      "property_number": 5,
+      "city": "Seoul",
+      "target_query": "seoul observation decks",
+      "path": "cities/seoul/observation-decks/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/observation-decks/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Opened current official tourism page: Seoul Sky at Lotte World Tower/Jamsil,300Olympic-ro,Songpa-gu and Jamsil Lines2/8. No ranks, prices or opening schedule reproduced."
+          ]
+        },
+        {
+          "url": "https://seoulsky.lotteworld.com/upload/upFile/seoulsky_product_catalogue.pdf",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Opened official Lotte catalogue:117–123floors and glass-floor Sky Deck. Durable identity only; no old prices/dated offers copied."
+          ]
+        },
+        {
+          "url": "https://www.lottehotel.com/world-hotel/en/activities/seoul-sky-perfect-guide",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Opened Lotte visitor material: observatory, distinct Sky Bridge tour and outdoor features. Expired April–May piano event omitted; no package price/privilege or attraction availability promised."
+          ]
+        },
+        {
+          "url": "https://english.visitseoul.net/area/Namsan-Seoul-Tower/ENP000036",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Opened official tourism page: lower Plaza/upperNSeoulTower distinction,105Namsangongwon-gil,Yongsan address; separately listed cable-car and observatory fees. No price or schedule copied."
+          ]
+        },
+        {
+          "url": "https://english.visitseoul.net/area/SeoulCityHallSkyObservatory/ENP3j3c4a",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Opened official tourism page edited30Nov2026: west-wing8/9floors; Deoksugung/Sejong-daero closer views; free no-reservation observatory; Exit5 connected entrance and dedicated elevator to9F. Seasonal evening hours and separately booked guided tour differentiated without fixed times."
+          ]
+        },
+        {
+          "url": "https://www.nseoultower.co.kr/eng/visit/traffic.asp",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Official search result identifies Namsan shuttle bus access and car-to-shuttle/walk guidance. Full-page web open unavailable; directHTTP503 persisted once. Exact bus intervals/fares/times omitted."
+          ]
+        },
+        {
+          "url": "https://www.nseoultower.co.kr/eng/visit/use.asp",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Official search result says hours subject to weather and last admission precedes closing. Full-page open unavailable; directHTTP503 persisted once. No opening hours copied."
+          ]
+        },
+        {
+          "url": "https://seoulsky.lotteworld.com/en/main/index.do",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Direct operator homepage HTTP403 persisted once; no checkout availability claimed. Used opened official tourism/Lotte catalogue/hotel material for durable facts."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Fresh HTTP200: Shryder Season / Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/gugak-performances/",
+          "checked_at": "2026-12-19",
+          "supported_facts": [
+            "Fresh HTTP200 expected SeoulProperty#4 reconciles previous deployed record."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Free web and structured local venue lookup identify skyline-view comparison intent; official tourism and Lotte pages opened. No volume claim. City Hall adds a smaller free downtown alternative.",
+        "distinctiveness": "High-riseJamsil vsNamsan hilltop vsCityHall central perspective with different arrival/ticket requirements; distinct from Seoul district nightlife, jazz, record shopping and gugak. Not a renamed Tokyo guide."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current main checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed, official factual source claims scoped and distinctiveness checked against Seoul hub and music guides. No copied fixed prices/hours/ranks, expired event offer, guaranteed weather/queues, firsthand visit or invented Spotify destination.",
+        "music": "Fresh oEmbedHTTP200 ShryderSeason/Shaddow-Topic.",
+        "responsive": "Shared CSS inspected:760px grid/player/button stacking; guide3cards stack at900px, fluid16:9iframe, wrapped source links.",
+        "visual_preview": "Local preview unavailable; fullHTML and responsiveCSS review before publication; live visual review pending."
+      },
+      "maintenance": "Complete canonical main0cb5c25 and recursive tree reconciled; all published queue paths present, no pending/same-day property. Yesterday Seoul guide liveHTTP200. Pattaya11–17 complete;18JDM remains deferred. Relevant dated Pattaya events already archived; no new date-specific event promoted. Unrelated/manual content preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-18",
       "property_number": 4,
       "city": "Seoul",

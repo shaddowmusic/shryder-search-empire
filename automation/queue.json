@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "properties": [
+    {
+      "property_number": 5,
+      "path": "cities/seoul/observation-decks/index.html",
+      "city": "Seoul",
+      "target_query": "seoul observation decks",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 4,
       "path": "cities/seoul/gugak-performances/index.html",
