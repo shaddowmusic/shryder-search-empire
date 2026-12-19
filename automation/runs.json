@@ -8,8 +8,8 @@
       "target_query": "seoul observation decks",
       "path": "cities/seoul/observation-decks/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/observation-decks/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "010ade1c8f445f8b5101279d8066b57a22035cfb",
       "research_sources": [
         {
           "url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
@@ -91,11 +91,49 @@
         "editorial": "Full candidate HTML reviewed, official factual source claims scoped and distinctiveness checked against Seoul hub and music guides. No copied fixed prices/hours/ranks, expired event offer, guaranteed weather/queues, firsthand visit or invented Spotify destination.",
         "music": "Fresh oEmbedHTTP200 ShryderSeason/Shaddow-Topic.",
         "responsive": "Shared CSS inspected:760px grid/player/button stacking; guide3cards stack at900px, fluid16:9iframe, wrapped source links.",
-        "visual_preview": "Local preview unavailable; fullHTML and responsiveCSS review before publication; live visual review pending."
+        "visual_preview": "Live browser full AX and metadata checks passed. Desktop hero, soundtrack and three-card comparison screenshots reviewed: readable layout and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local visual preview unavailable."
       },
       "maintenance": "Complete canonical main0cb5c25 and recursive tree reconciled; all published queue paths present, no pending/same-day property. Yesterday Seoul guide liveHTTP200. Pattaya11–17 complete;18JDM remains deferred. Relevant dated Pattaya events already archived; no new date-specific event promoted. Unrelated/manual content preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 50424479203,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/50424479203",
+        "verified_at": "2026-12-19T01:21:32.765179+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/observation-decks/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Seoul Observation Decks: Seoul Sky, Namsan or City Hall | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/observation-decks/",
+            "property_marker": "Seoul Property #5 · Observation decks",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/gugak-performances/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit Pages workflow completed/success. Initial browser404 during propagation resolved with one reload after success. Live metadata/AX and desktop layout reviewed. IndependentHTTP200 title/canonical/marker/H1/music/Telegram checks; hub,2neighbors and sitemap contain new guide. No Google indexing claim."
       }
     },
     {

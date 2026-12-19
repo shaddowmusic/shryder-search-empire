@@ -7,7 +7,7 @@
       "path": "cities/seoul/observation-decks/index.html",
       "city": "Seoul",
       "target_query": "seoul observation decks",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 4,
