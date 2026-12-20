@@ -8,8 +8,8 @@
       "target_query": "seoul luxury hotels",
       "path": "cities/seoul/luxury-hotels/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/luxury-hotels/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "c7d4a0602ce35f597a8558e3a110360906c33d1f",
       "research_sources": [
         {
           "url": "https://www.fourseasons.com/seoul/getting-here/",
@@ -77,11 +77,50 @@
         "editorial": "Full candidate HTML reviewed. Hotel location/category claims checked against opened first-party sources; trip-fit judgments labeled. District/room booking intent distinct from other Seoul guides. No fixed rates, blanket benefits, star/rank claim, firsthand stay, view/availability guarantee or Spotify invention.",
         "music": "Fresh oEmbedHTTP200 LuxuryLifestyle/Shaddow-Topic.",
         "responsive": "SharedCSS reviewed:760px grid/player/button stacking; three cards stack at900px; fluid16:9iframe and wrapping source links.",
-        "visual_preview": "Local preview unavailable; fullHTML/CSS inspection before publication; live review pending."
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero, early soundtrack and three-hotel comparison screenshots reviewed: readable layout and loaded Luxury Lifestyle / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local preview unavailable.",
+        "source_availability": "All six hotel sources opened through web research. IndependentHTTP200 FourSeasons location/accommodations,Hyatt main and Lotte app routes (app shell responses do not independently establish facts). Hyatt directionsPDF direct fetch403 on initial and one retry; PDF successfully opened in web research; historic transport times omitted."
       },
       "maintenance": "Complete main06f39c3 checkout and recursive tree reconciled, allpublishedqueuepaths present, no pending/same-dayproperty. Previous guide liveHTTP200. Pattaya11–17 complete;18JDM deferred. DatedPattayaevents already archived, no new volatileevents promoted. Unrelated/manualcontent preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 50564676165,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/50564676165",
+        "verified_at": "2026-12-20T01:25:34.289906+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/luxury-hotels/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Seoul Luxury Hotels: Choose Gwanghwamun, Samseong or Jamsil | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/luxury-hotels/",
+            "property_marker": "Seoul Property #6 · Luxury hotels",
+            "h1_count": 1,
+            "music_embed": "-W9uAE0quwQ",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/observation-decks/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit Pages workflow completed/success. IndependentHTTP200 expected title/canonical/marker/H1/music/directTelegram checks; hub,2neighbors and sitemap include guide. Live browser metadata/AX and desktop layout reviewed. No indexing claim."
       }
     },
     {
