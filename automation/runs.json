@@ -2,6 +2,89 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-20",
+      "property_number": 6,
+      "city": "Seoul",
+      "target_query": "seoul luxury hotels",
+      "path": "cities/seoul/luxury-hotels/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/luxury-hotels/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.fourseasons.com/seoul/getting-here/",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "Opened operator location:97Saemunan-ro,Jongno;Gwanghwamun/Line5 anchor, palace/stream context. No fixed airport travel time or transfer service promised."
+          ]
+        },
+        {
+          "url": "https://www.fourseasons.com/seoul/accommodations/",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "Opened operator category listing:Deluxe/Premier/family rooms and city-view/palace-view suites; bedding/occupancy differs by category. No size/rank/availability or blanket view guarantee copied."
+          ]
+        },
+        {
+          "url": "https://www.hyatt.com/park-hyatt/en-US/selph-park-hyatt-seoul",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "Opened official current hotel page:606Teheran-ro,Gangnam nearCOEX; contemporary residential-style rooms/suites and floor-to-ceiling windows. Festive performance/dining offers omitted."
+          ]
+        },
+        {
+          "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/documents/2023/09/14/1210/Park-Hyatt-Seoul-Floor-Plan-English.pdf",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "Opened official directions map:Samseong/COEX/WorldTradeCenter location context. Historic transport times/fares not reused."
+          ]
+        },
+        {
+          "url": "https://app.lottehotel.com/seoul-signiel/en/about/location",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "Opened current operator location:76–101FLotteWorldTower,300Olympic-ro,Songpa/Jamsil, Lines2/8 anchor. No fixedairporttimes copied."
+          ]
+        },
+        {
+          "url": "https://app.lottehotel.com/seoul-signiel/en/about/faq",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "Opened operator FAQ: river-view/scenic-bath options can carry extra charges; general and specialdate/package cancellation terms differ. No rate or fixed cancellation deadline copied."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-W9uAE0quwQ&format=json",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "Fresh HTTP200:Luxury Lifestyle/Shaddow-Topic. Existing verified YouTube asset reused; no inference about Instagram/TikTok availability."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/observation-decks/",
+          "checked_at": "2026-12-20",
+          "supported_facts": [
+            "FreshHTTP200 expected SeoulProperty#5 reconciles previous deployment."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Free web plus structured local lookups identify actual FourSeasons/ParkHyatt/SIGNIEL choices. Opened first-party hotel location/accommodation/FAQ sources qualify three different districts and room/view decisions. No search-volume claim.",
+        "distinctiveness": "Booking a Seoul base by Gwanghwamun/Samseong/Jamsil route and category-specific room/view/inclusion checks; distinct from nightlife district hub, viewing attractions and performance guides. Original Seoul-specific hotel research."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current main checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed. Hotel location/category claims checked against opened first-party sources; trip-fit judgments labeled. District/room booking intent distinct from other Seoul guides. No fixed rates, blanket benefits, star/rank claim, firsthand stay, view/availability guarantee or Spotify invention.",
+        "music": "Fresh oEmbedHTTP200 LuxuryLifestyle/Shaddow-Topic.",
+        "responsive": "SharedCSS reviewed:760px grid/player/button stacking; three cards stack at900px; fluid16:9iframe and wrapping source links.",
+        "visual_preview": "Local preview unavailable; fullHTML/CSS inspection before publication; live review pending."
+      },
+      "maintenance": "Complete main06f39c3 checkout and recursive tree reconciled, allpublishedqueuepaths present, no pending/same-dayproperty. Previous guide liveHTTP200. Pattaya11–17 complete;18JDM deferred. DatedPattayaevents already archived, no new volatileevents promoted. Unrelated/manualcontent preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-19",
       "property_number": 5,
       "city": "Seoul",
