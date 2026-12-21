@@ -2,6 +2,75 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-21",
+      "property_number": 7,
+      "city": "Seoul",
+      "target_query": "seoul listening cafes",
+      "path": "cities/seoul/listening-cafes/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/listening-cafes/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=222634",
+          "checked_at": "2026-12-21",
+          "supported_facts": [
+            "Opened officialKTO music-appreciation section:MusicComplexSeoul personalturntable/twoheadphones,Korean/Englishequipmentinstructions,5F49Insadong-gil/AngukLine3,Busanbranch and operatorInstagram. No price/hours/librarycount/guaranteedgroupseating copied."
+          ]
+        },
+        {
+          "url": "https://english.visitseoul.net/restaurants/surokgok-giroksil/ENPz2k7k0",
+          "checked_at": "2026-12-21",
+          "supported_facts": [
+            "Opened officialSTO page edited1Dec2026:SurokgokGiroksil bookstore/bookbar,Koreansongs/lyrics,individualLP/CD/cassette listening,1F5Dongmak-ro38-gil/Mapo,DaeheungLine6,nokidsflag and linkedoperatorInstagram. Sitewide walkingtour reservation boilerplate not applied to venue."
+          ]
+        },
+        {
+          "url": "https://www.instagram.com/music.complex.seoul/",
+          "checked_at": "2026-12-21",
+          "supported_facts": [
+            "Exact venuechannel derived from KTO outboundlink79; webfetchunavailable. No post/event/operatingstatus inferred."
+          ]
+        },
+        {
+          "url": "https://www.instagram.com/surokgok_giroksil/",
+          "checked_at": "2026-12-21",
+          "supported_facts": [
+            "Exact venuechannel derived from VisitSeoul outboundlink59; webfetchunavailable. No post/event or currentreply claimed."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-21",
+          "supported_facts": [
+            "FreshHTTP200:ShryderSeason/Shaddow-Topic; establishedasset reused."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/luxury-hotels/",
+          "checked_at": "2026-12-21",
+          "supported_facts": [
+            "FreshHTTP200 expected SeoulProperty#6 reconciles previousdeployedrecord."
+          ]
+        }
+      ],
+      "search_intent": {
+        "evidence": "Freeweb and localvenue lookup identify personalLP-listening cafe intent. OfficialKTO/STO sources opened. One structuredSurokgok lookup returned unrelatedpharmacy; rejected result, using exactofficialtourism listing. No searchvolume claim.",
+        "distinctiveness": "Choosing/using individualrecordedmusic stations:Insadongtableturntables/headphones vsMapobooks/LP-CD-cassette. Distinct from physicalrecordshopping and billedlivejazz. ORFEO notincluded because current screening/program details notestablished; no separatepage created."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current main checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed. Official tourism format/address/admission flag claims source-checked, group/seating specifics scoped. Listening-session selection differs from record shopping and live-show booking. No oldprice/schedule, inventory/seat guarantee, firsthand visit or inventedSpotify.",
+        "music": "FreshoEmbedHTTP200 ShryderSeason/Shaddow-Topic.",
+        "responsive": "SharedCSS reviewed:760px grid/player/button stack; fluid16:9iframe, sourcewrapping.",
+        "visual_preview": "Localpreview unavailable; fullHTML/responsiveCSS review beforepublishing; livereviewpending."
+      },
+      "maintenance": "Complete main1c68a63 and recursive tree reconciled; publishedqueuefilespresent, no pending/samedayproperty. Previousguide liveHTTP200. Pattaya11–17 complete;18JDM deferred. RelevantdatedPattayaevents alreadyarchived. Unrelated/manualcontent preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-20",
       "property_number": 6,
       "city": "Seoul",
