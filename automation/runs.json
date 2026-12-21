@@ -8,8 +8,8 @@
       "target_query": "seoul listening cafes",
       "path": "cities/seoul/listening-cafes/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/listening-cafes/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "0bf882a9c83caa2535dfb8cb77a244ef37761b14",
       "research_sources": [
         {
           "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=222634",
@@ -63,11 +63,50 @@
         "editorial": "Full candidate HTML reviewed. Official tourism format/address/admission flag claims source-checked, group/seating specifics scoped. Listening-session selection differs from record shopping and live-show booking. No oldprice/schedule, inventory/seat guarantee, firsthand visit or inventedSpotify.",
         "music": "FreshoEmbedHTTP200 ShryderSeason/Shaddow-Topic.",
         "responsive": "SharedCSS reviewed:760px grid/player/button stack; fluid16:9iframe, sourcewrapping.",
-        "visual_preview": "Localpreview unavailable; fullHTML/responsiveCSS review beforepublishing; livereviewpending."
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero, early soundtrack and two-cafe comparison screenshots reviewed: readable layout, wrapped sources and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsiveCSS reviewed, not rendered; localpreview unavailable.",
+        "source_availability": "Both officialtourism articles successfully opened through webresearch. DirectVisitSeoulHTTP200; directKTOHTTP403 initial/one retry. Instagramfetchunavailable; exactsource-linkedchannels only, no posts or currentreply claims."
       },
       "maintenance": "Complete main1c68a63 and recursive tree reconciled; publishedqueuefilespresent, no pending/samedayproperty. Previousguide liveHTTP200. Pattaya11–17 complete;18JDM deferred. RelevantdatedPattayaevents alreadyarchived. Unrelated/manualcontent preserved.",
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 50709906037,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/50709906037",
+        "verified_at": "2026-12-21T01:50:01.400543+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/listening-cafes/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Seoul Listening Cafes: Vinyl Headphones or Books and Music | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/listening-cafes/",
+            "property_marker": "Seoul Property #7 · Listening cafes",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/record-stores/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit Pages workflow completed/success. IndependentHTTP200 expected title/canonical/marker/H1/music/directTelegram checks; hub,2neighbors and sitemap include guide. Live browser metadata/AX and desktop layout reviewed. No indexing claim."
       }
     },
     {
