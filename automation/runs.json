@@ -2,6 +2,107 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-22",
+      "property_number": 8,
+      "city": "Seoul",
+      "target_query": "seoul art museums",
+      "path": "cities/seoul/art-museums/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/art-museums/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.leeumhoam.org/leeum/info/museum",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "Traditional Korean, contemporary and international art; Hannam museum."
+          ]
+        },
+        {
+          "url": "https://www.leeumhoam.org/leeum/info/visit",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "60-16 Itaewon-ro 55-gil, Hangangjin Line 6 uphill approach; preferred-time advance booking recommended, on-site ticketing possible with crowd-related waits. No fixed hours, prices or current show copied."
+          ]
+        },
+        {
+          "url": "https://english.visitseoul.net/area/Leeum-Samsung-Museum-of-Art/ENP001232",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "Traditional collection includes ceramics, classical painting, Buddhist art and metalwork. Older tourism admission details not used over operator guidance."
+          ]
+        },
+        {
+          "url": "https://www.mmca.go.kr/eng/visitingInfo/seoulInfo.do",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "MMCA Seoul, 30 Samcheong-ro, Jongno-gu; Anguk and Gyeongbokgung Line 3 arrival options. Legacy empty exhibition widget not interpreted as museum closure."
+          ]
+        },
+        {
+          "url": "https://www.mmca.go.kr/eng/seoul/viewingInfo/information.do",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "Current official visitor information: individual ticket prices vary by exhibition. Fixed rates and late-hour offers omitted."
+          ]
+        },
+        {
+          "url": "https://www.mmca.go.kr/eng/seoul/reserv/exhibition.do",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "Exact exhibition booking destination followed from official visitor information link 17; opened successfully. No inventory or confirmed slot claimed."
+          ]
+        },
+        {
+          "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=76101",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "MMCA Seoul courtyard concept and varied artistic facilities; tourism pricing/parking not used."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "Fresh HTTP200: Shryder Season, Shaddow - Topic; established music asset."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/listening-cafes/",
+          "checked_at": "2026-12-22",
+          "supported_facts": [
+            "Fresh HTTP200 and Seoul Property #7 marker reconciles previous deployed guide."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-22",
+        "suggestions": [
+          "seoul art museums",
+          "contemporary art museums seoul",
+          "modern art museums seoul",
+          "free art museums seoul",
+          "art museums to visit in seoul"
+        ],
+        "metrics": "Keyword text only; no cached metrics returned. No volume or competition claim.",
+        "distinctiveness": "Two-museum selection by collection, branch, arrival and exhibition admission; original close-looking plan. Distinct from skyline, hotels, recorded listening and live performances. Established art/lifestyle strategy already represented in Bangkok and Ibiza."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current main checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed: unique museum-selection intent, sourced collection/address/admission claims, branch disambiguation and original close-looking plan. No fixed price, lineup, available slot, firsthand visit, invented media or partnership. Hub and two neighbor additions preserve previous factual-review dates.",
+        "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: 760px grid/player/button stack; fluid 16:9 iframe, source wrapping.",
+        "visual_preview": "Local preview not available; live visual review pending publication.",
+        "source_availability": "All used source pages opened through web research. An inferred MMCA booking.do URL failed; replaced with exact successful official linked reserv/exhibition.do, not published."
+      },
+      "maintenance": "Complete main f0a44f93 and recursive tree reconciled; no pending or same-date run, all deployed queue paths present. Prior guide live. Pattaya 11–17 complete and 18 JDM remains deferred; relevant expired events already archived. Unrelated/manual files preserved.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production commit Pages workflow and public content checks."
+      }
+    },
+    {
       "date_bangkok": "2026-12-21",
       "property_number": 7,
       "city": "Seoul",
