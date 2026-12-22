@@ -8,8 +8,8 @@
       "target_query": "seoul art museums",
       "path": "cities/seoul/art-museums/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/art-museums/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "ab5777bb0ffb344811438a8f7fd6a24b27f02242",
       "research_sources": [
         {
           "url": "https://www.leeumhoam.org/leeum/info/museum",
@@ -93,13 +93,50 @@
         "editorial": "Full candidate HTML reviewed: unique museum-selection intent, sourced collection/address/admission claims, branch disambiguation and original close-looking plan. No fixed price, lineup, available slot, firsthand visit, invented media or partnership. Hub and two neighbor additions preserve previous factual-review dates.",
         "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: 760px grid/player/button stack; fluid 16:9 iframe, source wrapping.",
-        "visual_preview": "Local preview not available; live visual review pending publication.",
-        "source_availability": "All used source pages opened through web research. An inferred MMCA booking.do URL failed; replaced with exact successful official linked reserv/exhibition.do, not published."
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero and two-museum comparison screenshots reviewed: readable layout and wrapped source links. Embedded Shryder Season / Shaddow - Topic Play control loaded. Mobile responsive CSS reviewed, not rendered; local preview unavailable.",
+        "source_availability": "All published primary source URLs opened through web research. Direct MMCA visitor and exact booking URLs HTTP200. Direct Leeum introduction/visit HTTP403 initial and one retry; web primary pages successfully opened and source facts checked there. Inferred MMCA booking.do failed and was discarded in favor of successful operator-linked reserv/exhibition.do."
       },
       "maintenance": "Complete main f0a44f93 and recursive tree reconciled; no pending or same-date run, all deployed queue paths present. Prior guide live. Pattaya 11–17 complete and 18 JDM remains deferred; relevant expired events already archived. Unrelated/manual files preserved.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production commit Pages workflow and public content checks."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 50949301098,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/50949301098",
+        "verified_at": "2026-12-22T01:59:00.173979+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/art-museums/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Seoul Art Museums: Leeum or MMCA Seoul? | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/art-museums/",
+            "property_marker": "Seoul Property #8 · Art museums",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/luxury-hotels/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/gugak-performances/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit Pages workflow completed/success. Independent HTTP200 expected title/canonical/property/H1/music/direct Telegram checks; hub, two neighbors and sitemap include guide. Live browser AX/metadata and desktop layout reviewed. No indexing claim."
       }
     },
     {

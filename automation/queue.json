@@ -7,7 +7,7 @@
       "path": "cities/seoul/art-museums/index.html",
       "city": "Seoul",
       "target_query": "seoul art museums",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 7,
