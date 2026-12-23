@@ -8,8 +8,8 @@
       "target_query": "dubai opera dress code",
       "path": "cities/dubai/dubai-opera/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/dubai-opera/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "231711275941a6663778ce083ee2a931b03be278",
       "research_sources": [
         {
           "url": "https://www.dubaiopera.com/en/terms-of-service",
@@ -100,14 +100,52 @@
         "editorial": "Full candidate HTML reviewed. Dress policy separated from original styling suggestions; actual mobile/collection rules, current source links and arrival checks verified. Late-entry inconsistency disclosed without guaranteeing admission. Distinct performance-visit intent; no fixed price, lineup, availability, firsthand visit or partnership. Hub/two neighbor additions preserve older factual-review dates.",
         "music": "Fresh oEmbed HTTP200 Luxury Lifestyle / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: 760px card/grid/player/button stack; fluid 16:9 iframe and wrapping source links.",
-        "visual_preview": "Local preview unavailable; live visual review pending publication.",
+        "visual_preview": "Live browser full AX and metadata passed; desktop hero, early soundtrack, policy/styling cards and ticket-section layout screenshots reviewed. Readable text and loaded Luxury Lifestyle / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local preview unavailable.",
         "sources": "Official sources opened through web research; structured venue lookup corroborates location but reviews/ratings not used. Legacy cmsadmin FAQ conflicts with current terms; current source facts used, late-entry ambiguity scoped conservatively.",
         "source_availability": "All used source pages successfully opened through web research. Direct HTTP checks to six operator pages returned 403 initially and on one safe retry; no site-down claim. Research uses opened primary page content, not direct HTTP status as factual evidence."
       },
       "maintenance": "Complete main 3ed925c5 and recursive tree reconciled; no pending or same-date run, all deployed/published queue files present. Previous page live. Pattaya 11–17 complete and 18 JDM remains deferred. Relevant expired Pattaya event entries already archived. Unrelated/manual content and older factual-review dates preserved.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production commit Pages workflow and public content verification."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 51216181996,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/51216181996",
+        "verified_at": "2026-12-23T01:15:18.832983+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/dubai-opera/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Dubai Opera Dress Code, Tickets & Arrival Guide | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/dubai-opera/",
+            "property_marker": "Dubai Property #5 · Dubai Opera",
+            "h1_count": 1,
+            "music_embed": "-W9uAE0quwQ",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/luxury-hotels/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/rooftop-bars/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "transient": "Initial live browser opened before publication propagated and returned site 404. After exact production workflow completed/success, one safe reload returned expected new guide. Subsequent independent HTTP checks all 200.",
+        "method": "Exact production commit workflow completed/success, expected public title/canonical/property/H1/music/direct Telegram; hub, two neighbors and sitemap include page. Live browser layout reviewed. No indexing claim."
       }
     },
     {
