@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "properties": [
+    {
+      "property_number": 5,
+      "path": "cities/dubai/dubai-opera/index.html",
+      "city": "Dubai",
+      "target_query": "dubai opera dress code",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 8,
       "path": "cities/seoul/art-museums/index.html",

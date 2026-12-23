@@ -2,6 +2,115 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-23",
+      "property_number": 5,
+      "city": "Dubai",
+      "target_query": "dubai opera dress code",
+      "path": "cities/dubai/dubai-opera/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/dubai-opera/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.dubaiopera.com/en/terms-of-service",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Dress exclusions and traditional attire; 30-minute arrival recommendation; event-specific age rules; recording requires explicit permission."
+          ]
+        },
+        {
+          "url": "https://www.dubaiopera.com/en/faqs",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Mobile/print-at-home scanning without exchange; box-office collection documents; third-party collection must be prearranged."
+          ]
+        },
+        {
+          "url": "https://www.dubaiopera.com/en/direction",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Boulevard location, Entrance C and Plaza taxi pickup/drop-off; traffic warning. Rates omitted."
+          ]
+        },
+        {
+          "url": "https://www.dubaiopera.com/en/accessibility",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Wheelchair spaces, lifts and Stalls-level accessible restrooms. No seat availability promised."
+          ]
+        },
+        {
+          "url": "https://www.dubaiopera.com/en/news/latecomer-policy-455227",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Notice refers both to applause and intermission; inconsistent wording with general terms. No late-admission guarantee adopted."
+          ]
+        },
+        {
+          "url": "https://www.dubaiopera.com/en/news/beware-of-fake-accounts-543047",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Operator identifies DubaiOpera.com and PlatinumList.net ticket websites."
+          ]
+        },
+        {
+          "url": "https://www.dubaiopera.com/en",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Official performance booking entry point and separate tour navigation. No volatile lineup, price or schedule copied."
+          ]
+        },
+        {
+          "url": "https://www.dubaiopera.com/en/visit/tours",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Separate tour product exists. Published schedule currently ends 31 December 2026; date, times, duration, pricing, backstage guarantees and tour dress rules deliberately omitted. Current-product check required."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=-W9uAE0quwQ&format=json",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Fresh HTTP200 Luxury Lifestyle / Shaddow - Topic; established music asset."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/seoul/art-museums/",
+          "checked_at": "2026-12-23",
+          "supported_facts": [
+            "Fresh HTTP200, expected Seoul Property #8 marker; prior deployment reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-23",
+        "suggestions": [
+          "dubai opera dress code",
+          "dubai opera dress code men",
+          "dubai opera dress code female",
+          "dubai opera house dress code",
+          "is there a dress code for dubai opera"
+        ],
+        "metrics": "Keyword text only; no cached metrics returned. No search volume or competition claim.",
+        "distinctiveness": "Venue-specific performance readiness: published dress boundaries versus styling suggestions, ticket format, Downtown final approach and conservative late-entry handling. Distinct from existing Dubai district, rooftop, hotel and beach guides; music and luxury travel fit."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed. Dress policy separated from original styling suggestions; actual mobile/collection rules, current source links and arrival checks verified. Late-entry inconsistency disclosed without guaranteeing admission. Distinct performance-visit intent; no fixed price, lineup, availability, firsthand visit or partnership. Hub/two neighbor additions preserve older factual-review dates.",
+        "music": "Fresh oEmbed HTTP200 Luxury Lifestyle / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: 760px card/grid/player/button stack; fluid 16:9 iframe and wrapping source links.",
+        "visual_preview": "Local preview unavailable; live visual review pending publication.",
+        "sources": "Official sources opened through web research; structured venue lookup corroborates location but reviews/ratings not used. Legacy cmsadmin FAQ conflicts with current terms; current source facts used, late-entry ambiguity scoped conservatively.",
+        "source_availability": "All used source pages successfully opened through web research. Direct HTTP checks to six operator pages returned 403 initially and on one safe retry; no site-down claim. Research uses opened primary page content, not direct HTTP status as factual evidence."
+      },
+      "maintenance": "Complete main 3ed925c5 and recursive tree reconciled; no pending or same-date run, all deployed/published queue files present. Previous page live. Pattaya 11–17 complete and 18 JDM remains deferred. Relevant expired Pattaya event entries already archived. Unrelated/manual content and older factual-review dates preserved.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production commit Pages workflow and public content verification."
+      }
+    },
+    {
       "date_bangkok": "2026-12-22",
       "property_number": 8,
       "city": "Seoul",
