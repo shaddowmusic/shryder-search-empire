@@ -2,6 +2,112 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-24",
+      "property_number": 6,
+      "city": "Dubai",
+      "target_query": "dubai jazz clubs",
+      "path": "cities/dubai/jazz-clubs/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/jazz-clubs/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://jasslounge.ae/",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Ground-level Gate District 2 DIFC; jazz and related genres; 21+ label. Stale Tonight label not treated as current date."
+          ]
+        },
+        {
+          "url": "https://jasslounge.ae/faq.php",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Regular minimum spend varies; smart-elegant label with further attire restrictions. Full rules linked, fixed amounts and recurring set times omitted."
+          ]
+        },
+        {
+          "url": "https://jasslounge.ae/lineup.php",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Dated live lineup and exception on 31 December 2026 (closed) contradict blanket nightly claims. Guide tells visitor to check date and exceptions, no daily guarantee."
+          ]
+        },
+        {
+          "url": "https://jasslounge.ae/events.php",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Special shows use ticketed table categories; displayed 23 December event is past and not promoted."
+          ]
+        },
+        {
+          "url": "https://www.palazzoversace.ae/restaurants-and-bars/q-s-bar-and-lounge",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Lobby level West Wing; live-entertainment room; reservation route; smart casual, 21+, indoor smoking. General schedule differs from offers page; fixed hours, prices and artist-curation assertions omitted."
+          ]
+        },
+        {
+          "url": "https://www.palazzoversace.ae/special-offers/special-nights-at-q-s-bar",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Distinguishes background-music lounge sessions from live-entertainment formats. No recurring timetable or packages carried forward."
+          ]
+        },
+        {
+          "url": "https://www.raffles.com/thepalm-dubai/dining/",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "SOLA absent from current operator dining list. Older official PDFs insufficient for active recommendation. SOLA excluded; no closure assertion on published page."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Fresh HTTP200 Shryder Season / Shaddow - Topic; established music asset."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/dubai-opera/",
+          "checked_at": "2026-12-24",
+          "supported_facts": [
+            "Fresh HTTP200 expected Dubai Property #5 marker; previous run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-24",
+        "suggestions": [
+          "dubai jazz clubs",
+          "best jazz clubs in dubai",
+          "jazz club dubai",
+          "jazz clubs in dubai",
+          "jazz bars in dubai"
+        ],
+        "metrics": "Keyword text only; no cached metrics. No volume or competition claim.",
+        "distinctiveness": "Small live-room choice and date-specific music/booking format: DIFC Jass regular minimum versus special-show ticket; hotel Q’s background versus live sessions. Original listening and table-choice guidance. Distinct from Dubai Opera seated performance, district, hotel and rooftop guides."
+      },
+      "research_decisions": [
+        "SOLA excluded: current Raffles dining page does not establish active lounge; older PDFs not current evidence. No extra page created.",
+        "Jass current weekly calendar overrides stale Tonight label and blanket nightly claims. DIFC directory Closed label not interpreted as permanent closure against dated operator calendar.",
+        "Q’s current venue, offers and older tourism schedules differ; no weekly schedule or current act asserted."
+      ],
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current main checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed. Operator-backed addresses, music formats, booking distinctions and entry facts checked separately. No fixed weekly schedule, price, current performer, firsthand review, invented music or venue partnership. Original set/table/listening guidance and relevant neighbor links. Earlier factual-review dates preserved.",
+        "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed: 760px card/grid/player/button stack, fluid 16:9 iframe and wrapping source links.",
+        "visual_preview": "Local preview unavailable; live visual review pending.",
+        "source_availability": "Published operator pages opened through web research. Structured venue lookups corroborate names/location; reviews and ratings not used. Conflicting dated/recurring descriptions scoped; expired 23 December event omitted."
+      },
+      "maintenance": "Complete main cd5134e2 and recursive tree reconciled: no pending or same-date run; all published/deployed queue files present. Prior guide live. Pattaya 11–17 complete, 18 JDM still deferred. Relevant expired event entries already archived. Unrelated/manual content preserved.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production Pages workflow and public content checks."
+      }
+    },
+    {
       "date_bangkok": "2026-12-23",
       "property_number": 5,
       "city": "Dubai",

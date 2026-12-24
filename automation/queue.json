@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "properties": [
+    {
+      "property_number": 6,
+      "path": "cities/dubai/jazz-clubs/index.html",
+      "city": "Dubai",
+      "target_query": "dubai jazz clubs",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 5,
       "path": "cities/dubai/dubai-opera/index.html",
