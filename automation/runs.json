@@ -8,8 +8,8 @@
       "target_query": "dubai jazz clubs",
       "path": "cities/dubai/jazz-clubs/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/jazz-clubs/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "aeecccfaae36e537918111d3c7ff94044874fca0",
       "research_sources": [
         {
           "url": "https://jasslounge.ae/",
@@ -98,13 +98,50 @@
         "editorial": "Full candidate HTML reviewed. Operator-backed addresses, music formats, booking distinctions and entry facts checked separately. No fixed weekly schedule, price, current performer, firsthand review, invented music or venue partnership. Original set/table/listening guidance and relevant neighbor links. Earlier factual-review dates preserved.",
         "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed: 760px card/grid/player/button stack, fluid 16:9 iframe and wrapping source links.",
-        "visual_preview": "Local preview unavailable; live visual review pending.",
-        "source_availability": "Published operator pages opened through web research. Structured venue lookups corroborate names/location; reviews and ratings not used. Conflicting dated/recurring descriptions scoped; expired 23 December event omitted."
+        "visual_preview": "Live browser full AX and metadata passed; desktop hero, early soundtrack and two-room comparison screenshots reviewed. Readable text, wrapped source links and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local preview unavailable.",
+        "source_availability": "Published primary pages opened through web research. Direct Jass home/lineup and both Palazzo Versace pages HTTP200. Direct Jass FAQ/events HTTP403 initially and on one safe retry; opened web primary content used. No site-down inference."
       },
       "maintenance": "Complete main cd5134e2 and recursive tree reconciled: no pending or same-date run; all published/deployed queue files present. Prior guide live. Pattaya 11–17 complete, 18 JDM still deferred. Relevant expired event entries already archived. Unrelated/manual content preserved.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production Pages workflow and public content checks."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 51482453732,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/51482453732",
+        "verified_at": "2026-12-24T01:28:57.458258+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Dubai Jazz Clubs: Jass Lounge or Q’s Bar? | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/jazz-clubs/",
+            "property_marker": "Dubai Property #6 · Jazz clubs",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/luxury-hotels/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/dubai-opera/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit workflow completed/success; independent HTTP200 expected title/canonical/property/H1/music/direct Telegram. Hub, two neighbors and sitemap include guide. Live browser AX/metadata and desktop layout reviewed. No indexing claim."
       }
     },
     {
