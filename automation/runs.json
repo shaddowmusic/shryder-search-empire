@@ -8,8 +8,8 @@
       "target_query": "alserkal avenue galleries",
       "path": "cities/dubai/alserkal-avenue/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/alserkal-avenue/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "79bd8a3da7caf7296d671f4068a81865cfe41f8b",
       "research_sources": [
         {
           "url": "https://alserkal.online/alserkal-avenue",
@@ -111,13 +111,50 @@
         "editorial": "Full candidate HTML reviewed. Gallery/operator addresses and regular days checked, tenant hours distinguished from district access, directory conflict handled using gallery contact. Original close-looking route and arrival plan; no current holiday opening, fixed price, event guarantee, firsthand review or partnership. Relevant hub/neighbor links added; older factual-review dates preserved.",
         "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic.",
         "responsive": "Shared CSS reviewed:760px card/grid/player/button stack; fluid16:9iframe and wrapping links.",
-        "visual_preview": "Local preview unavailable; live visual review pending publication.",
-        "source_availability": "All used primary pages opened via web research. Venue lookups corroborate identities; review claims and ratings not used. Unrelated keyword rows rejected. No transport schedule or popup admission claim generalized."
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero, early soundtrack and two-gallery comparison screenshots reviewed: readable layout, wrapped source links and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local preview unavailable.",
+        "source_availability": "All used primary pages opened via web research; six direct checks (Avenue FAQ/map, Third Line contact/about, CARBON12 home/contact) returned HTTP200. Structured lookups corroborate identities, no review claims used. Unrelated keyword rows rejected. No transit schedule or popup admission claim generalized."
       },
       "maintenance": "Complete main c0717db1 and recursive tree reconciled; no pending or same-date run. All deployed/published queue files present; prior guide live. Pattaya11–17 complete,18JDM still deferred; relevant past event entries remain archived. Existing site and unrelated/manual content preserved.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production Pages workflow and public content checks."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 51704116541,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/51704116541",
+        "verified_at": "2026-12-25T01:47:53.579430+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/alserkal-avenue/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Alserkal Avenue Galleries: Plan an Al Quoz Art Visit | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/alserkal-avenue/",
+            "property_marker": "Dubai Property #7 · Alserkal Avenue",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/luxury-hotels/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit Pages workflow completed/success; independent HTTP200 expected title/canonical/property/H1/music/direct Telegram. Hub, two neighbors and sitemap include guide. Live browser AX/metadata and desktop layout reviewed. No indexing claim."
       }
     },
     {
