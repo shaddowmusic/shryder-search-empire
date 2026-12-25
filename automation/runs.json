@@ -2,6 +2,125 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-25",
+      "property_number": 7,
+      "city": "Dubai",
+      "target_query": "alserkal avenue galleries",
+      "path": "cities/dubai/alserkal-avenue/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/alserkal-avenue/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://alserkal.online/alserkal-avenue",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Cultural district in Al Quoz with contemporary art at its core. Counts and audience statistics omitted."
+          ]
+        },
+        {
+          "url": "https://alserkal.online/faq",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Individual gallery hours differ from general Avenue hours; three street entrances, restricted interior parking and surrounding RTA parking. Transit names/frequencies and payment codes omitted as unstable. Popup free entry applies to a screening, not generalized."
+          ]
+        },
+        {
+          "url": "https://alserkal.online/explore-our-district",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Official directory/map destination followed from Avenue page link."
+          ]
+        },
+        {
+          "url": "https://www.thethirdline.com/about/",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Contemporary artists, exhibitions, talks and art-book publishing; regional/diaspora practices."
+          ]
+        },
+        {
+          "url": "https://www.thethirdline.com/contact/",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Warehouse 78, Street 8, Al Quoz 1; Monday-Saturday regular days. Current operator source prevails over broader directory daily label and tourism unit H80. No same-day holiday opening asserted."
+          ]
+        },
+        {
+          "url": "https://alserkal.online/community/the-third-line",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Contemporary Middle Eastern artists, Warehouse78; directory daily hours not adopted over gallery contact."
+          ]
+        },
+        {
+          "url": "https://www.carbon12.art/",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Current and upcoming exhibition panels have distinct dates; Unit37 address. Fixed exhibition dates/lineup omitted from durable guide."
+          ]
+        },
+        {
+          "url": "https://www.carbon12.art/contact/",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Unit37 Alserkal Avenue Al Quoz1; Monday-Saturday11:30 start, later than Avenue10:00. Exact fixed times omitted in guide, current contact page linked."
+          ]
+        },
+        {
+          "url": "https://alserkal.online/community/carbon-12",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Established/emerging artists through exhibitions, publications and talks; WH37."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Fresh HTTP200 Shryder Season / Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/jazz-clubs/",
+          "checked_at": "2026-12-25",
+          "supported_facts": [
+            "Fresh HTTP200 Dubai Property#6 marker; previous deployment reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-25",
+        "suggestions": [
+          "alserkal avenue galleries",
+          "alserkal avenue galleries dubai",
+          "alserkal avenue art galleries",
+          "alserkal avenue"
+        ],
+        "metrics": "Keyword text only; no cached metrics. Unrelated suggestion rows discarded. No volume/competition claim.",
+        "distinctiveness": "Al Quoz gallery route: warehouse identity, regional versus broader contemporary programming, actual gallery-day overlap, district versus tenant access. Original close-looking route, distinct from live music, hotel, rooftop and theatre plans."
+      },
+      "research_decisions": [
+        "Operator gallery contact used for Warehouse78 and Monday-Saturday over tourism H80 and directory daily label.",
+        "No dated screening/exhibition copied; free screening popup not extrapolated to district or gallery admissions.",
+        "Transit station labels and frequent-service claims not repeated without current route verification."
+      ],
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current main checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed. Gallery/operator addresses and regular days checked, tenant hours distinguished from district access, directory conflict handled using gallery contact. Original close-looking route and arrival plan; no current holiday opening, fixed price, event guarantee, firsthand review or partnership. Relevant hub/neighbor links added; older factual-review dates preserved.",
+        "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic.",
+        "responsive": "Shared CSS reviewed:760px card/grid/player/button stack; fluid16:9iframe and wrapping links.",
+        "visual_preview": "Local preview unavailable; live visual review pending publication.",
+        "source_availability": "All used primary pages opened via web research. Venue lookups corroborate identities; review claims and ratings not used. Unrelated keyword rows rejected. No transport schedule or popup admission claim generalized."
+      },
+      "maintenance": "Complete main c0717db1 and recursive tree reconciled; no pending or same-date run. All deployed/published queue files present; prior guide live. Pattaya11–17 complete,18JDM still deferred; relevant past event entries remain archived. Existing site and unrelated/manual content preserved.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production Pages workflow and public content checks."
+      }
+    },
+    {
       "date_bangkok": "2026-12-24",
       "property_number": 6,
       "city": "Dubai",
