@@ -2,6 +2,117 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-26",
+      "property_number": 8,
+      "city": "Dubai",
+      "target_query": "dubai record stores",
+      "path": "cities/dubai/record-stores/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/record-stores/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.flipsidedxb.com/",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "Unit71 Alserkal Avenue Al Quoz1; catalogue includes electronic subgenres, jazz/soul/funk, regional/Arabic, local labels, used records and CDs/cassettes. Monday closed. Exact hours omitted because Friday differs from district directory."
+          ]
+        },
+        {
+          "url": "https://alserkal.online/community/the-flip-side",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "WH71; music events, films and talks described. Friday15:00 differs from operator12:00; no event schedule or exact opening time asserted."
+          ]
+        },
+        {
+          "url": "https://rawmusicstore.com/",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "Separate new/used record categories and audio equipment. No individual stock, prices or discount copied."
+          ]
+        },
+        {
+          "url": "https://rawmusicstore.com/about-us/",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "Vintage used records, newer editions, audio and vinyl-care accessories. DIFC location footer conflicts with current contact addresses; not used as visit destination."
+          ]
+        },
+        {
+          "url": "https://rawmusicstore.com/contact-us/",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "Al Quoz Unit8 Al Marabea Street14B crossing, plus Pyramid Centre M13 contact. Al Quoz used as shop anchor. No Oud Metha floor asserted because newer operator video gives ground floor."
+          ]
+        },
+        {
+          "url": "https://rawmusicstore.com/listening-gallery-opening-dubai/",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "22Jun2026 opening article describes Oud Metha Listening Gallery and private visits via direct appointment. No guaranteed walk-in demonstration claimed."
+          ]
+        },
+        {
+          "url": "https://www.vinylsouk.com/",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "UAE alternative music/vinyl platform; label, Souk Lab and sessions/fairs, Made in the Emirates series. Past14–15Nov2026 and11Dec2026 entries not copied as upcoming. No future date copied."
+          ]
+        },
+        {
+          "url": "https://www.vinylsouk.com/events",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "Official events destination followed from organizer navigation; use for date/venue/admission checks, no recurring permanent record shop inferred."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "Fresh HTTP200 Shryder Season / Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/alserkal-avenue/",
+          "checked_at": "2026-12-26",
+          "supported_facts": [
+            "Fresh HTTP200 Dubai Property#7 marker; previous deployment reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-26",
+        "suggestions": [
+          "dubai record stores",
+          "vinyl record stores in dubai",
+          "dubai record shops"
+        ],
+        "metrics": "Keyword text only; no cached metrics. Unrelated electronics/books/studios/labels rows discarded; no volume or competition claim.",
+        "distinctiveness": "Physical vinyl-shopping: two specific Al Quoz shop addresses, catalogue directions, branch/pressing checks, separate appointment format and dated fair versus permanent retail. Original listening wish-list and copy-inspection route; distinct from galleries and live-jazz reservations. Not a city-name substitution."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed. Primary shop identities, addresses, catalogue scope and appointment/event distinctions checked. Friday-hour and Raw branch/floor conflicts handled without unsupported times or floor labels. Original pressing/condition enquiry and listening-discovery plan, distinct from gallery and jazz guides. One H1, WebPage/BreadcrumbList schema, hub and three published neighbor links, early verified music, two direct Telegram CTAs. No copied prices, stock guarantees, event dates, firsthand claims or partnerships.",
+        "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic; existing verified artist module, no autoplay.",
+        "responsive": "Shared fluid CSS inspected:760px single-column cards/grid/player and full-width actions;16:9 iframe; source links wrap.",
+        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed; local browser preview unavailable. Live browser layout review follows deployment.",
+        "source_availability": "Primary pages opened through web research. Six shop/district direct checks HTTP200. Vinyl Souk homepage/events direct HTTP403 after one retry, readable through web research; no inaccessible event detail or schedule used."
+      },
+      "decisions": [
+        "Use Flip Side operator contact; disclose Friday-hour conflict without publishing a fixed timetable.",
+        "Use Raw Al Quoz address from current contact, not older DIFC about/showroom footer. Oud Metha location retained only as appointment option; conflicting ground/mezzanine details omitted.",
+        "Vinyl Souk is an organizer/label and event discovery option, not represented as a daily physical shop. Past events not called upcoming."
+      ],
+      "maintenance": "Current main f849668c5054d6a41b339c26ce5fe060f262ec14 and recursive tree reconciled. No pending/same-date run; all deployed/published queue files present. Prior guide HTTP200; candidate404. Pattaya11–17 complete,18JDM remains deferred. Pattaya dated entries remain marked past. Unrelated/manual pages preserved; hub and two relevant neighbors receive discovery links with dateModified/lastmod only, old factual-review dates preserved.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production SHA workflow and public content verification."
+      }
+    },
+    {
       "date_bangkok": "2026-12-25",
       "property_number": 7,
       "city": "Dubai",

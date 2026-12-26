@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "properties": [
+    {
+      "property_number": 8,
+      "path": "cities/dubai/record-stores/index.html",
+      "city": "Dubai",
+      "target_query": "dubai record stores",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 7,
       "path": "cities/dubai/alserkal-avenue/index.html",
