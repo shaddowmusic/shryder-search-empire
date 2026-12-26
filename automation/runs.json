@@ -8,8 +8,8 @@
       "target_query": "dubai record stores",
       "path": "cities/dubai/record-stores/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/record-stores/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "e5a7aa1b111075997310d475c76ea1a2c9aab9c1",
       "research_sources": [
         {
           "url": "https://www.flipsidedxb.com/",
@@ -98,7 +98,7 @@
         "editorial": "Full candidate HTML reviewed. Primary shop identities, addresses, catalogue scope and appointment/event distinctions checked. Friday-hour and Raw branch/floor conflicts handled without unsupported times or floor labels. Original pressing/condition enquiry and listening-discovery plan, distinct from gallery and jazz guides. One H1, WebPage/BreadcrumbList schema, hub and three published neighbor links, early verified music, two direct Telegram CTAs. No copied prices, stock guarantees, event dates, firsthand claims or partnerships.",
         "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic; existing verified artist module, no autoplay.",
         "responsive": "Shared fluid CSS inspected:760px single-column cards/grid/player and full-width actions;16:9 iframe; source links wrap.",
-        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed; local browser preview unavailable. Live browser layout review follows deployment.",
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero, early soundtrack and two-shop comparison screenshots reviewed: readable layout, wrapped source links, loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local preview unavailable.",
         "source_availability": "Primary pages opened through web research. Six shop/district direct checks HTTP200. Vinyl Souk homepage/events direct HTTP403 after one retry, readable through web research; no inaccessible event detail or schedule used."
       },
       "decisions": [
@@ -108,8 +108,45 @@
       ],
       "maintenance": "Current main f849668c5054d6a41b339c26ce5fe060f262ec14 and recursive tree reconciled. No pending/same-date run; all deployed/published queue files present. Prior guide HTTP200; candidate404. Pattaya11–17 complete,18JDM remains deferred. Pattaya dated entries remain marked past. Unrelated/manual pages preserved; hub and two relevant neighbors receive discovery links with dateModified/lastmod only, old factual-review dates preserved.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production SHA workflow and public content verification."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 51878780476,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/51878780476",
+        "verified_at": "2026-12-26T01:41:43.909113+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/record-stores/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Dubai Record Stores: The Flip Side, Raw & Vinyl Souk | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/record-stores/",
+            "property_marker": "Dubai Property #8 · Record stores",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/alserkal-avenue/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production commit Pages workflow completed/success; independent HTTP200 expected title/canonical/property/H1/music/direct Telegram. Hub, two neighbors and sitemap include guide. Live browser AX/metadata and desktop layout reviewed. No indexing claim."
       }
     },
     {
