@@ -8,8 +8,8 @@
       "target_query": "dubai coworking day pass",
       "path": "cities/dubai/coworking-day-passes/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/coworking-day-passes/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "51a4393746390177a36476502e5c436581a851e6",
       "research_sources": [
         {
           "url": "https://nasabdubai.com/",
@@ -99,7 +99,7 @@
         "editorial": "Full candidate HTML reviewed separately from validator. Source-supported two-format comparison, call-booth restriction and meeting-room separation checked. Nasab advertised option distinguished from unverified instant booking; benefits not generalized. Original output-first workday plan, one H1, correct metadata/canonical/schema, early verified artist embed, two direct Telegram CTAs, hub and three published neighbors. No copied prices/hours, guaranteed quiet/seat, firsthand review, partnership or legal/work-permission claim. Old review dates preserved; only intended link/date edits on three existing pages.",
         "music": "Fresh HTTP200 Shryder Season / Shaddow - Topic via oEmbed; existing verified module, no autoplay.",
         "responsive": "Shared CSS reviewed:760px single-column grids/cards/player and full-width actions;fluid16:9iframe,wrapping source links.",
-        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed; local browser preview unavailable. Live browser layout review follows deployment.",
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero, early soundtrack and two-workspace comparison screenshots reviewed: readable text/cards, wrapped links and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local browser preview unavailable.",
         "source_availability": "Official pages opened with web research. Direct Nasab Work/Connect and Rove hotel HTTP200. Letswork day-pass/cowork directHTTP403 after one safe retry, readable through web research. Nasab product page has no usable product details; no checkout functionality promised."
       },
       "decisions": [
@@ -109,8 +109,45 @@
       ],
       "maintenance": "Current main5a0250500458239a80bec43ddd371df8b2d55282, recursive tree and persistent state reconciled. No pending/same-day run; all deployed/published queue files present. Prior guideHTTP200,candidate404. Pattaya11–17 complete,18JDM remains deferred. Four past Pattaya event entries remain archived; no dated event added. Preserve unrelated/manual content and existing factual-review dates; hub/two neighbors receive only discovery links and dateModified/lastmod edits.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production SHA Pages workflow and live content verification."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 52037322725,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/52037322725",
+        "verified_at": "2026-12-27T01:23:06.978439+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/coworking-day-passes/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Dubai Coworking Day Passes: Nasab or Rove City Centre? | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/coworking-day-passes/",
+            "property_marker": "Dubai Property #9 · Coworking day passes",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/luxury-hotels/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/record-stores/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production SHA Pages workflow completed/success. Independent live HTTP200 expected title/canonical/property marker/one H1/music/two direct Telegram links. Hub, two relevant neighbors and sitemap include guide. Live browser AX/metadata and desktop screenshots reviewed; mobile CSS inspected only. No indexing claim."
       }
     },
     {
