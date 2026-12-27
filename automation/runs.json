@@ -2,6 +2,118 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-27",
+      "property_number": 9,
+      "city": "Dubai",
+      "target_query": "dubai coworking day pass",
+      "path": "cities/dubai/coworking-day-passes/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/coworking-day-passes/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://nasabdubai.com/",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Private workspace/social-club identity, KOA Canvas; Drop-In listed among membership options. No leisure inclusion inferred."
+          ]
+        },
+        {
+          "url": "https://nasabdubai.com/work/",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Drop-In advertised as daily shared-workspace access, Nomad as10days/month, general print/copy/scan/WiFi. Prices not copied; general benefits not promised for every pass."
+          ]
+        },
+        {
+          "url": "https://nasabdubai.com/connect/",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "KOA Canvas address and direct contact details. Form error appears alongside contact information; direct confirmation advised, no message sent."
+          ]
+        },
+        {
+          "url": "https://nasabdubai.com/product/drop-in-pass/",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Linked from Work page, but body exposed only footer/contact without usable product/checkout details. Not linked as a working purchase route; enquire-only wording."
+          ]
+        },
+        {
+          "url": "https://www.letswork.io/day-pass",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Single-day/no-subscription marketing and app check-in. Venue-specific conditions prevail; network counts, sample featured venues, reviews and default date not adopted."
+          ]
+        },
+        {
+          "url": "https://www.letswork.io/venues/united-arab-emirates/dubai/rove-city-centre/cowork",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Day access listed; app check-in, no outside food, limited parking/in-house guest priority. Phone-booth icon overridden by detailed policy excluding Letswork members. Exact hours/prices/perk percentages omitted."
+          ]
+        },
+        {
+          "url": "https://www.letswork.io/venues/united-arab-emirates/dubai/rove-city-centre/meeting-rooms",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Separate meeting-room date/time/room selection with pricing; not bundled automatically with coworking. No universal cancellation promise copied."
+          ]
+        },
+        {
+          "url": "https://www.rovehotels.com/en/hotels/rove-city-centre-deira-dubai/",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Hotel address24th/19thBStreet Deira; coworking power/USB outlets. Hotel guest amenities not generalized to external day users; no fixed airport travel time asserted."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Fresh HTTP200 Shryder Season / Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/record-stores/",
+          "checked_at": "2026-12-27",
+          "supported_facts": [
+            "Fresh HTTP200 Dubai Property#8 marker; prior run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-27",
+        "suggestions": [
+          "dubai coworking day pass",
+          "coworking space dubai day pass",
+          "coworking day pass dubai",
+          "day pass coworking dubai"
+        ],
+        "metrics": "Keyword text only; no cached metrics. Unrelated city-tour/UAE Pass/Dubai Pass rows discarded. No volume/competition claim.",
+        "distinctiveness": "One-day work access: direct-enquiry private shared workspace versus app-based hotel coworking, call privacy and amenity restriction, room versus seat product and arrival checks. Original output-first workday plan; Dubai-specific operator details, distinct from hotel stays, record shopping and other city coworking guides."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed separately from validator. Source-supported two-format comparison, call-booth restriction and meeting-room separation checked. Nasab advertised option distinguished from unverified instant booking; benefits not generalized. Original output-first workday plan, one H1, correct metadata/canonical/schema, early verified artist embed, two direct Telegram CTAs, hub and three published neighbors. No copied prices/hours, guaranteed quiet/seat, firsthand review, partnership or legal/work-permission claim. Old review dates preserved; only intended link/date edits on three existing pages.",
+        "music": "Fresh HTTP200 Shryder Season / Shaddow - Topic via oEmbed; existing verified module, no autoplay.",
+        "responsive": "Shared CSS reviewed:760px single-column grids/cards/player and full-width actions;fluid16:9iframe,wrapping source links.",
+        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed; local browser preview unavailable. Live browser layout review follows deployment.",
+        "source_availability": "Official pages opened with web research. Direct Nasab Work/Connect and Rove hotel HTTP200. Letswork day-pass/cowork directHTTP403 after one safe retry, readable through web research. Nasab product page has no usable product details; no checkout functionality promised."
+      },
+      "decisions": [
+        "Nasab Drop-In is an advertised enquiry option; empty product body/form error disclosed through direct-confirmation guidance, no instant booking promise.",
+        "Rove City Centre phone-booth icon does not override detailed exclusion for Letswork users. Meeting rooms treated as separate booking product.",
+        "Omit prices, fixed hours, network/ratings statistics, universal unlimited perks and any same-day desk guarantee."
+      ],
+      "maintenance": "Current main5a0250500458239a80bec43ddd371df8b2d55282, recursive tree and persistent state reconciled. No pending/same-day run; all deployed/published queue files present. Prior guideHTTP200,candidate404. Pattaya11–17 complete,18JDM remains deferred. Four past Pattaya event entries remain archived; no dated event added. Preserve unrelated/manual content and existing factual-review dates; hub/two neighbors receive only discovery links and dateModified/lastmod edits.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production SHA Pages workflow and live content verification."
+      }
+    },
+    {
       "date_bangkok": "2026-12-26",
       "property_number": 8,
       "city": "Dubai",
