@@ -8,8 +8,8 @@
       "target_query": "lisbon sunset cruise",
       "path": "cities/lisbon/sunset-cruises/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/sunset-cruises/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "6b756c0173c4b64e1b1b1bc79b5497a60890e762",
       "research_sources": [
         {
           "url": "https://taguscruises.com/en/boat-tours-lisbon",
@@ -92,7 +92,7 @@
         "editorial": "Full candidate HTML reviewed separately from validator. Exact operator marinas, relative sunset timing, inclusions, boarding limits and different policy routes checked. Original dock-first arrival and onward-reservation plan; distinct from Lisbon rooftop, hotel and performance guides. One H1, accurate metadata/canonical/WebPage/BreadcrumbList, early verified Shaddow embed, two direct Telegram CTAs, hub and three published neighbors. No fixed fares, exact daily time, unlimited drinks, clear-sunset/boat/seat guarantee, firsthand claims or partnerships. Only intended discovery/date edits on existing pages; old factual-review dates preserved.",
         "music": "Fresh oEmbedHTTP200 Shryder Season / Shaddow - Topic; verified existing Lisbon artist module,noautoplay.",
         "responsive": "Shared CSS reviewed:760px cards/grid/player stack,fluid16:9iframe,full-width actions,source link wrapping.",
-        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed. Local preview unavailable through the supported browser surface; live browser layout review follows deployment.",
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero, early soundtrack and two-sailing comparison screenshots reviewed: readable text/cards, wrapped source links and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local preview unavailable through supported browser surface.",
         "source_availability": "All six checked operator/tourism direct URLs HTTP200; Tagus FAQ primary content available through web after one transient retry. Candidate404. No aggregator price/itinerary/food claim used."
       },
       "decisions": [
@@ -102,8 +102,45 @@
       ],
       "maintenance": "Current main c37903a133be23e0c2cff2e9e89174aa1d6725ee, recursive tree and persistent state reconciled. No pending or same-date run; all published/deployed queue files present. Prior guide HTTP200; candidate404. Pattaya11–17 complete;18JDM remains deferred. Four past Pattaya event entries remain archived. No dated event added. Unrelated/manual content preserved. Lisbon hub and two relevant neighbors receive discovery links and dateModified/lastmod edits only; existing factual-review dates preserved.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production SHA Pages workflow and public content verification."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 52202255467,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/52202255467",
+        "verified_at": "2026-12-28T01:28:48.582327+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/sunset-cruises/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Lisbon Sunset Cruises: Choose the Boat and the Right Dock | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/sunset-cruises/",
+            "property_marker": "Lisbon Property #7 · Sunset cruises",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/rooftop-bars/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/luxury-hotels/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production SHA Pages workflow completed/success. Independent live HTTP200 expected title/canonical/property marker/one H1/music/two direct Telegram links. Hub, two relevant neighbors and sitemap include guide. Live browser AX/metadata and desktop screenshots reviewed; mobile CSS inspected only. No indexing claim."
       }
     },
     {
