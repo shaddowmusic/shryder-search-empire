@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "properties": [
+    {
+      "property_number": 7,
+      "path": "cities/lisbon/sunset-cruises/index.html",
+      "city": "Lisbon",
+      "target_query": "lisbon sunset cruise",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 9,
       "path": "cities/dubai/coworking-day-passes/index.html",

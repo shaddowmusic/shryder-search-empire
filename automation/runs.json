@@ -2,6 +2,111 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-28",
+      "property_number": 7,
+      "city": "Lisbon",
+      "target_query": "lisbon sunset cruise",
+      "path": "cities/lisbon/sunset-cruises/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/sunset-cruises/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://taguscruises.com/en/boat-tours-lisbon",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "2h sunset product, departure relative to sunset, skipper/fuel/soft-drink inclusions. Exact price and daily departure guarantee omitted."
+          ]
+        },
+        {
+          "url": "https://taguscruises.com/en",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "Bom Sucesso Gate1 van/redflag boarding directions; fixed car journey time not copied."
+          ]
+        },
+        {
+          "url": "https://taguscruises.com/en/faqs",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "Regular versus private format,15mincheck-in,BomSucesso return/no city-centre landing,wintercoat guidance. Different voluntary/operator cancellation and food policies; exact refund percentages/charges omitted. Initial verification interstitial resolved on one safe web retry."
+          ]
+        },
+        {
+          "url": "https://taguscruises.com/en/terms-and-conditions",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "Page last-update20Nov2019; no current universal refund promise inferred from old terms."
+          ]
+        },
+        {
+          "url": "https://www.lisbonbyboat.com/toursbyboat/sunset-sailing-tour",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "2h ends sunset,date-dependent departure,two drinks/cheese/crackers. Assigned yacht/seat,boardingsteps/no wheelchairaccess,guest versus weather cancellation. Fixed fares/refund deadlines not copied."
+          ]
+        },
+        {
+          "url": "https://www.lisbonbyboat.com/contacts",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "Sunset meets bluevanDocaBelém near DiscoveriesMonument,15mincheck-in. Otherproducts use otherdocks; confirmationprevails."
+          ]
+        },
+        {
+          "url": "https://www.visitlisboa.com/en/places/lisbon-by-boat",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "Tourism listing corroborates operator and sunset meetingpoint. Officehours/ratings/discounts not used as sailing times or claims."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "Fresh HTTP200 Shryder Season / Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/dubai/coworking-day-passes/",
+          "checked_at": "2026-12-28",
+          "supported_facts": [
+            "Fresh HTTP200 Dubai Property#9 marker; prior run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-28",
+        "suggestions": [
+          "lisbon sunset cruise",
+          "best lisbon sunset cruise",
+          "lisbon sunset cruise with wine and snacks",
+          "lisbon sunset cruise unlimited drinks"
+        ],
+        "metrics": "Keyword text only; no cached metrics. No volume/competition claim. Competitor and unrelated rows discarded. Unlimited-drinks query used to clarify actual inclusions, never asserted as product benefit.",
+        "distinctiveness": "Tagus shared-sailing choice with two distinct Belém marinas, date-relative timing, return and onward-reservation planning, food/boarding/cancellation differences. Original dock-first itinerary checks; distinct from rooftop drinks, hotels and live performances, not a city-name substitution."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed separately from validator. Exact operator marinas, relative sunset timing, inclusions, boarding limits and different policy routes checked. Original dock-first arrival and onward-reservation plan; distinct from Lisbon rooftop, hotel and performance guides. One H1, accurate metadata/canonical/WebPage/BreadcrumbList, early verified Shaddow embed, two direct Telegram CTAs, hub and three published neighbors. No fixed fares, exact daily time, unlimited drinks, clear-sunset/boat/seat guarantee, firsthand claims or partnerships. Only intended discovery/date edits on existing pages; old factual-review dates preserved.",
+        "music": "Fresh oEmbedHTTP200 Shryder Season / Shaddow - Topic; verified existing Lisbon artist module,noautoplay.",
+        "responsive": "Shared CSS reviewed:760px cards/grid/player stack,fluid16:9iframe,full-width actions,source link wrapping.",
+        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed. Local preview unavailable through the supported browser surface; live browser layout review follows deployment.",
+        "source_availability": "All six checked operator/tourism direct URLs HTTP200; Tagus FAQ primary content available through web after one transient retry. Candidate404. No aggregator price/itinerary/food claim used."
+      },
+      "decisions": [
+        "Use exact marina names and booking confirmation, not broad Belém or general citycentre map pin.",
+        "Do not merge operator food/refund conditions. TagusFAQ and old2019terms not generalized into a universal current refund guarantee.",
+        "Do not publish fixed sunset clock time, same-day seats, exact fares, unlimited drinks, specific yacht/clear-sunset or monument-entry promises."
+      ],
+      "maintenance": "Current main c37903a133be23e0c2cff2e9e89174aa1d6725ee, recursive tree and persistent state reconciled. No pending or same-date run; all published/deployed queue files present. Prior guide HTTP200; candidate404. Pattaya11–17 complete;18JDM remains deferred. Four past Pattaya event entries remain archived. No dated event added. Unrelated/manual content preserved. Lisbon hub and two relevant neighbors receive discovery links and dateModified/lastmod edits only; existing factual-review dates preserved.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production SHA Pages workflow and public content verification."
+      }
+    },
+    {
       "date_bangkok": "2026-12-27",
       "property_number": 9,
       "city": "Dubai",
