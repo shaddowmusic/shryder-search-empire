@@ -2,6 +2,119 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-29",
+      "property_number": 8,
+      "city": "Lisbon",
+      "target_query": "lisbon fado museum",
+      "path": "cities/lisbon/fado-museum/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/fado-museum/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.museudofado.pt/en/permanent-exhibition-en",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Fado history from nineteenth-century Lisbon, Portuguese guitar, media contexts, objects and interactive/audio interpretation. Specific loans/artworks not promised."
+          ]
+        },
+        {
+          "url": "https://www.museudofado.pt/en/visit",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Address; Tue–Sun10–18,last17:30; closures Jan1/May1/Dec24/25/31; four audio-guide languages and wheelchair facilities. Prices omitted; documents-centre time typo and bilingual day conflict not adopted."
+          ]
+        },
+        {
+          "url": "https://www.museudofado.pt/",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Official box-office/BOL ticket route; annual closure list. Future events at CCB and other venues not copied as museum-admission inclusions."
+          ]
+        },
+        {
+          "url": "https://www.museudofado.pt/en/facilities-and-services-en",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Shop recordings/books, auditorium activities and rehearsal-room appointment service; no stock/access guarantee."
+          ]
+        },
+        {
+          "url": "https://www.museudofado.pt/en/guided-visits-en",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Four guided-visit languages and enquiry/booking contact, separate from ordinary admission. No automatic guide or fixed price assumed."
+          ]
+        },
+        {
+          "url": "https://www.museudofado.pt/en",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "English museum programme includes off-site events; no dates added."
+          ]
+        },
+        {
+          "url": "https://www.bol.pt/Comprar/Bilhetes/169110-visita_museu_do_fado-museu_do_fado/",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Museum-linked visit listing. Reduced/free categories require proof and museum-box-office route. Shorter closure list omits Dec24/31; museum primary calendar prevails. No90day validity or price guarantee copied."
+          ]
+        },
+        {
+          "url": "https://www.visitlisboa.com/en/places/museum-of-fado",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Tourism source corroborates museum identity, address, permanent/temporary displays and listening approach. No rating/restaurant/current transit claims used."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Fresh HTTP200 Shryder Season / Shaddow - Topic."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/sunset-cruises/",
+          "checked_at": "2026-12-29",
+          "supported_facts": [
+            "Fresh HTTP200 Lisbon Property#7 marker; previous run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-29",
+        "suggestions": [
+          "lisbon fado museum",
+          "fado music museum lisbon",
+          "fado museum lisbon tickets",
+          "fado museum lisbon opening hours",
+          "fado museum lisbon card"
+        ],
+        "metrics": "Keyword text only; no cached metrics. No volume/competition claim. Review queries not used as evidence of firsthand quality; show query kept separate from museum intent.",
+        "distinctiveness": "Daytime museum listening/history visit: exhibition route, audio interpretation, ticket categories, holiday calendar and separate guide/event arrangements. Original voice/instrument/media listening route; distinct from existing concert/dinner-show booking and record-store shopping guides."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including edits; git diff --check clean.",
+        "editorial": "Full candidate HTML reviewed separately from validator. Permanent-exhibition scope, address, official ticket route, weekly/holiday opening and guide/event distinctions checked. Primary museum closure calendar prevails over shortened BOL list. Original voice/instrument/media listening route; distinct from show bookings and record shopping. One H1, correct metadata/canonical/WebPage/BreadcrumbList, early verified artist embed, two direct Telegram CTAs, hub and three published neighbors. No dated event, artwork-loan, price, admission-availability, firsthand or partnership promise. Existing pages contain only intended discovery/date edits; prior factual-review dates preserved.",
+        "music": "Fresh oEmbedHTTP200 Shryder Season / Shaddow - Topic; existing verified Lisbon module,noautoplay. No museum recordings fetched or reproduced.",
+        "responsive": "Shared CSS reviewed:760px grid/card/player stack,fluid16:9iframe,full-width actions,source-link wrapping.",
+        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed. Local preview unavailable through supported browser surface; live browser layout review follows deployment.",
+        "source_availability": "Six primary museum/tourism direct checks HTTP200. Museum-linked BOL listing opened with web research; exact route verified. Candidate404. No aggregator facts or stock/price guarantees used."
+      },
+      "decisions": [
+        "Museum visitor calendar prevails over BOL shortened closure list, especially31December. No inference of opening from ticket validity.",
+        "Documents-centre days differ between languages and English has time typo; use appointment-only wording without timetable.",
+        "Event promotion does not mean museum-site concert or inclusion in admission; no dated events copied."
+      ],
+      "maintenance": "Current main ad0569337e9b12bb4368ea7cfbe41b0fc657a536, recursive tree and persistent state reconciled. No pending/same-date run; all published/deployed queue files present. Prior guideHTTP200,candidate404. Pattaya11–17 complete,18JDM remains deferred. Four past Pattaya entries remain archived. Existing site/manual content preserved; Lisbon hub and two relevant neighbors receive discovery links/dateModified/lastmod only; prior factual-review dates preserved.",
+      "deployment": {
+        "status": "pending",
+        "method": "Await exact production SHA Pages workflow and public content verification."
+      }
+    },
+    {
       "date_bangkok": "2026-12-28",
       "property_number": 7,
       "city": "Lisbon",
