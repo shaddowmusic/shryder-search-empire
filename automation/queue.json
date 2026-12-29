@@ -7,7 +7,7 @@
       "path": "cities/lisbon/fado-museum/index.html",
       "city": "Lisbon",
       "target_query": "lisbon fado museum",
-      "status": "deployment_pending"
+      "status": "deployed"
     },
     {
       "property_number": 7,

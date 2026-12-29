@@ -8,8 +8,8 @@
       "target_query": "lisbon fado museum",
       "path": "cities/lisbon/fado-museum/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/fado-museum/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "51ee9da428b1ce79552808c82f6bc50c6af78c79",
       "research_sources": [
         {
           "url": "https://www.museudofado.pt/en/permanent-exhibition-en",
@@ -100,7 +100,7 @@
         "editorial": "Full candidate HTML reviewed separately from validator. Permanent-exhibition scope, address, official ticket route, weekly/holiday opening and guide/event distinctions checked. Primary museum closure calendar prevails over shortened BOL list. Original voice/instrument/media listening route; distinct from show bookings and record shopping. One H1, correct metadata/canonical/WebPage/BreadcrumbList, early verified artist embed, two direct Telegram CTAs, hub and three published neighbors. No dated event, artwork-loan, price, admission-availability, firsthand or partnership promise. Existing pages contain only intended discovery/date edits; prior factual-review dates preserved.",
         "music": "Fresh oEmbedHTTP200 Shryder Season / Shaddow - Topic; existing verified Lisbon module,noautoplay. No museum recordings fetched or reproduced.",
         "responsive": "Shared CSS reviewed:760px grid/card/player stack,fluid16:9iframe,full-width actions,source-link wrapping.",
-        "visual_preview": "Full candidate HTML and responsive shared CSS reviewed. Local preview unavailable through supported browser surface; live browser layout review follows deployment.",
+        "visual_preview": "Live browser full AX and metadata passed. Desktop hero, early soundtrack, listening-route cards and ticket/closure information screenshots reviewed: readable text, wrapped links and loaded Shryder Season / Shaddow - Topic Play control. Mobile responsive CSS reviewed, not rendered; local preview unavailable through supported browser surface.",
         "source_availability": "Six primary museum/tourism direct checks HTTP200. Museum-linked BOL listing opened with web research; exact route verified. Candidate404. No aggregator facts or stock/price guarantees used."
       },
       "decisions": [
@@ -110,8 +110,45 @@
       ],
       "maintenance": "Current main ad0569337e9b12bb4368ea7cfbe41b0fc657a536, recursive tree and persistent state reconciled. No pending/same-date run; all published/deployed queue files present. Prior guideHTTP200,candidate404. Pattaya11–17 complete,18JDM remains deferred. Four past Pattaya entries remain archived. Existing site/manual content preserved; Lisbon hub and two relevant neighbors receive discovery links/dateModified/lastmod only; prior factual-review dates preserved.",
       "deployment": {
-        "status": "pending",
-        "method": "Await exact production SHA Pages workflow and public content verification."
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 52425090929,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/52425090929",
+        "verified_at": "2026-12-29T01:28:34.646405+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/fado-museum/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Lisbon Fado Museum: Listening, Tickets & Visit Planning | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/fado-museum/",
+            "property_marker": "Lisbon Property #8 · Fado Museum",
+            "h1_count": 1,
+            "music_embed": "Z68yCwcvCOk",
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/fado-shows/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/record-stores/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "Exact production SHA Pages workflow completed/success. Independent live HTTP200 expected title/canonical/property marker/one H1/music/two direct Telegram links. Hub, two relevant neighbors and sitemap include guide. Live browser AX/metadata and desktop screenshots reviewed; mobile CSS inspected only. No indexing claim."
       }
     },
     {
