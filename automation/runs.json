@@ -2,6 +2,111 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-30",
+      "property_number": 6,
+      "city": "Miami",
+      "target_query": "miami jazz clubs",
+      "path": "cities/miami/jazz-clubs/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/miami/jazz-clubs/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.thebetsyhotel.com/dine/piano-bar",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Piano Bar live jazz, Ocean Drive, food from LT. General bar hours not treated as showtimes."
+          ]
+        },
+        {
+          "url": "https://www.thebetsyhotel.com/calendar",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Dated location-labelled Piano Bar listings, regular no-cover/no-minimum copy, other promenade/holiday formats. No future dates copied."
+          ]
+        },
+        {
+          "url": "https://www.thebetsyhotel.com/event-calendar/jazz-betsy-donald-chan-5",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Past Dec3 listing: lobby drinks versus LT table; date not represented as upcoming."
+          ]
+        },
+        {
+          "url": "https://armstrongjazzhouse.com/faq/",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Multiple nightly shows; table versus bar/outdoor seating and limited reservations; cover charge, consecutive shows by arrangement. Exact fare/hours omitted."
+          ]
+        },
+        {
+          "url": "https://armstrongjazzhouse.com/contact-us/",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "271 Miracle Mile, Coral Gables; reservation button versus non-booking message form. Closing times differ from FAQ; not copied."
+          ]
+        },
+        {
+          "url": "https://www.thecornermiami.com/events",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Mixed jazz/DJ/nonmusic calendar. No future weekly jazz schedule inferred."
+          ]
+        },
+        {
+          "url": "https://www.thecornermiami.com/events/downtown-jazz",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Dec1 2026 past Downtown Jazz/jazztronica event; address1035NMiamiAve. Explicit past context only."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Fresh HTTP200 Shryder Season / Shaddow - Topic; existing Miami artist module."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/lisbon/fado-museum/",
+          "checked_at": "2026-12-30",
+          "supported_facts": [
+            "Fresh HTTP200 Lisbon Property#8 marker, prior deployed run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-30",
+        "suggestions": [
+          "miami jazz clubs",
+          "best miami jazz clubs",
+          "jazz clubs miami beach",
+          "jazz clubs in south beach miami",
+          "latin jazz clubs miami"
+        ],
+        "metrics": "Text only; no cached metrics. No volume or competition claim. Historical/racial identity queries not generalized without specific coverage.",
+        "distinctiveness": "Jazz listening versus general Miami salsa/walk-in/concert hub: South Beach piano-bar admission and dining versus Coral Gables multi-show table reservation; date-gated Downtown Jazz. Original seat/sound/full-set plan. Core rooms not in existing hub; not a city-name swap."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including edits; git diff --check clean.",
+        "editorial": "Full actual candidate HTML reviewed. Two core listening rooms distinct from hub, precise seating/dining differences, original full-set plan, past Corner event clearly archived. One H1, accurate metadata/canonical/WebPage/BreadcrumbList, early verified music, two direct Telegram CTAs, hub and three published neighbors. No fixed hours/fares, future lineup, universal holiday terms, guaranteed seat or firsthand/affiliation claims. Existing changes limited to discovery/dateModified; old factual-review dates preserved.",
+        "music": "Fresh oEmbed HTTP200 Shryder Season / Shaddow - Topic; no autoplay.",
+        "responsive": "Shared CSS inspected:760px single-column grids/player/full-width actions,fluid16:9iframe,source-link wrapping.",
+        "visual_preview": "Local browser preview unavailable through supported browser surface. Full HTML/CSS review before publication; live preview pending.",
+        "source_availability": "All seven official pages opened with web research. Armstrong and Corner direct HTTP200. Betsy direct HTTP403 after one safe retry, full current primary content readable through web research; no booking functionality tested or promised."
+      },
+      "decisions": [
+        "No fixed fares, exact hours, future lineup or guaranteed seating; source disagreements omitted.",
+        "The Corner Dec1 listing explicitly past; no Tuesday recurrence inferred.",
+        "Keep regular admission terms separate from dining/holiday booking. No firsthand visits or venue affiliation claimed."
+      ],
+      "maintenance": "Current main4f761f18e5c9bb71c1e9454e73d289206162d316 and recursive checkout/state reconciled. No pending/today run; no missing published queue files. Prior guideHTTP200,candidate404. Pattaya11–17 complete;18JDM deferred. Four past Pattaya events remain archived. No future dated event added; preserve manual/unrelated pages and existing factual-review dates. Hub/two neighbors only discovery/dateModified changes and corresponding sitemap lastmods.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-29",
       "property_number": 8,
       "city": "Lisbon",

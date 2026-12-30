@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "properties": [
+    {
+      "property_number": 6,
+      "path": "cities/miami/jazz-clubs/index.html",
+      "city": "Miami",
+      "target_query": "miami jazz clubs",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 8,
       "path": "cities/lisbon/fado-museum/index.html",
