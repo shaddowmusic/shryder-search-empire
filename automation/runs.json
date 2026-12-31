@@ -2,6 +2,111 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2026-12-31",
+      "property_number": 7,
+      "city": "Miami",
+      "target_query": "miami wallcast",
+      "path": "cities/miami/wallcast-concerts/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/miami/wallcast-concerts/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://www.nws.edu/tickets/wallcast-concerts",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "Selected live performances projected outdoors, free public admission, blanket/picnic invitation, southeast park restrooms during concerts and caption route. No imagery/audio fetched or reused."
+          ]
+        },
+        {
+          "url": "https://www.nws.edu/tickets/concerts-and-events/2026-27-season/wallcast-concerts/wallcast-concert-strange-magic-ravel-plus-stravinsky/",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "Jan30 2027 19:30 SoundScape Park official WALLCAST listing; free/no tickets. Verifies active series; volatile date/lineup not copied into durable guide."
+          ]
+        },
+        {
+          "url": "https://www.nws.edu/tickets/plan-your-visit/",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "New World Center50017thStreet; occasional ArshtCenter concerts, indoor admission/seating/late-entry guidance scoped to hall. No indoor door times generalized to park."
+          ]
+        },
+        {
+          "url": "https://www.nws.edu/tickets/plan-your-visit/parking/",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "PennsylvaniaAvenueGarage1661PennsylvaniaAve viaLincolnLaneNorth;17thStreetGarage1755MeridianAve. Exact rates/payment/ride-time claims omitted; current confirmation advised."
+          ]
+        },
+        {
+          "url": "https://www.nws.edu/tickets/plan-your-visit/accessibility/",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "Contact route and indoor-specific access/listening/seat guidance. Indoor ALDs/sensory room/garage bridge not generalized to outdoor lawn."
+          ]
+        },
+        {
+          "url": "https://www.miamibeachfl.gov/city-hall/parks-and-recreation/parks-facilities-directory/miami-beach-soundscape-park/",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "1670WashingtonAvenue park adjacent to NewWorldCenter. Generic sunrise/sunset hours not used as event hours; event-specific restroom guidance prevails."
+          ]
+        },
+        {
+          "url": "https://www.miamibeachfl.gov/soundscape-cinema-series-set-to-launch-17th-season/",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "City-run cinema series at same site, distinct from live orchestra. Movie schedules/weather policy not applied to WALLCAST."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "FreshHTTP200 ShryderSeason/Shaddow-Topic, existing Miami artist module."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/miami/jazz-clubs/",
+          "checked_at": "2026-12-31",
+          "supported_facts": [
+            "FreshHTTP200 MiamiProperty#6 marker, prior deployed run reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2026-12-31",
+        "suggestions": [
+          "miami wallcast",
+          "new world symphony miami wallcast",
+          "wallcast miami beach schedule",
+          "wallcast concert miami",
+          "wallcast concerts miami beach"
+        ],
+        "metrics": "Keyword text only,no cached metrics. No volume/competition claim. Movie-query row used to distinguish cinema,not to represent films as symphony concerts.",
+        "distinctiveness": "Specific outdoor orchestra-projection visit: verify correct event/location, separate free park admission from hall tickets and cinema, lawn/captions/restrooms/arrival. Original pre-concert plan, distinct from jazz dinner/table bookings and salsa/Bandshell hub; not a city substitution."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including edits; git diff --check clean.",
+        "editorial": "Full actual HTML reviewed independently from validator. Outdoor concert, hall tickets and city cinema clearly distinguished; correct separate park/building/garage addresses and event-specific restroom/caption facts. Original lawn-first arrival/listening plan, distinct from hub and jazz table guide. One H1, accurate metadata/canonical/WebPage/BreadcrumbList, early verified Shaddow embed, two direct Telegram CTAs, hub and three published neighbors. No fixed future schedules, parking fare, weather/seat promise, firsthand/affiliation claims or copied media. Three existing pages limited to discovery section/dateModified; old source-review dates preserved.",
+        "music": "Fresh oEmbedHTTP200 ShryderSeason/Shaddow-Topic; existing module,noautoplay.",
+        "responsive": "Shared CSS reviewed:760px single-column cards/grid/player,full-width actions,fluid16:9iframe and wrapping source links.",
+        "visual_preview": "Local browser preview unavailable through supported browser surface. Full HTML/CSS review before publication; live preview pending.",
+        "source_availability": "All seven official pages freshly opened with web research. Five NWS URLs directHTTP403 after one safe retry; readable current primary content through web research. Both city URLs directHTTP200. No source error interpreted as closure; no booking or caption-session functionality claimed tested."
+      },
+      "decisions": [
+        "Durable guide links current organizer calendar; verified Jan30 future event supports active series but no volatile future schedule copied.",
+        "Free outdoor admission does not grant indoor seat; hall-only amenities not promised for lawn.",
+        "Cinema weather/time policies and generic park hours not generalized to WALLCAST. No fixed parking fares, travel times, reserved lawn spot or weather guarantee."
+      ],
+      "maintenance": "Current maine3a826762d7d6257afdd9893d1f06dc5779dbf64, recursive tree and persistent state reconciled. No pending/same-date run,no missing published queue files. Prior guideHTTP200,candidate404. Pattaya11–17complete,18JDM remains deferred; four past events stay archived. Dec1Corner jazz context already past. No dated event added. Preserve manual/unrelated content; hub/two neighbors receive only discovery/dateModified changes,old factual-review dates preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-30",
       "property_number": 6,
       "city": "Miami",
