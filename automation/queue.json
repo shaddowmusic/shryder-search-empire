@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "properties": [
+    {
+      "property_number": 8,
+      "path": "cities/miami/listening-bars/index.html",
+      "city": "Miami",
+      "target_query": "miami listening bars",
+      "status": "deployment_pending"
+    },
     {
       "property_number": 7,
       "path": "cities/miami/wallcast-concerts/index.html",

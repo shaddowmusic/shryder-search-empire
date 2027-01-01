@@ -2,6 +2,125 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2027-01-01",
+      "property_number": 8,
+      "city": "Miami",
+      "target_query": "miami listening bars",
+      "path": "cities/miami/listening-bars/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/miami/listening-bars/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://danteshifi.com/",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "Wynwood vinyl listening concept, RichMedina collection, public bar versus member/exclusive events. Miami Tock link followed; no first/best/quiet/capacity claim."
+          ]
+        },
+        {
+          "url": "https://www.exploretock.com/danteshifi/",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "Official Dante reservation destination followed. Web body only JS shell on initial+one safe retry; no seating durations, prices or availability adopted."
+          ]
+        },
+        {
+          "url": "https://miamisound.bar/about-us",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "Downtown123SE2ndAve; vinyl/hi-fi system, phone reservation and Resy link. Equipment superlatives omitted."
+          ]
+        },
+        {
+          "url": "https://miamisound.bar/",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "Official phone reservation route. No table confirmed or inquiry sent."
+          ]
+        },
+        {
+          "url": "https://miamisound.bar/private-events",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "Buyouts only for private events, distinct from ordinary tables. Inconsistent package arithmetic not copied; no pricing/capacity claim."
+          ]
+        },
+        {
+          "url": "https://resy.com/cities/miami-fl/venues/miami-sound-bar",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "Operator table link redirects here; web body JS shell, no current inventory/terms asserted."
+          ]
+        },
+        {
+          "url": "https://400vinylroom.com/",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "159NE6thStfloor9, official OpenTable route. Template/demo/dev links ignored. Ambiguous18/21 age gate not used as admission policy. Hours differ from hotel; no timetable/fare/undatedevent copied."
+          ]
+        },
+        {
+          "url": "https://www.galehotelmiami.com/dining",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "400VinylRoom floor9, vinyl-onlyDJ program; Yamashiro separate restaurant. General hours differ from venue, omitted."
+          ]
+        },
+        {
+          "url": "https://www.opentable.com/restaurant/profile/1508332",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "Venue-linked restRef1508332 identifies this profile. Three timed listening sessions, table turnover, variant minimum/deposit wording and attire policy. Exact amounts/times omitted; defaultDec31date not treated as liveJan1availability."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "FreshHTTP200 ShryderSeason/Shaddow-Topic. Existing Miami artist module."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/miami/wallcast-concerts/",
+          "checked_at": "2027-01-01",
+          "supported_facts": [
+            "FreshHTTP200 MiamiProperty#7 marker; prior deployment reconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2027-01-01",
+        "suggestions": [
+          "miami listening bars",
+          "best listening bars miami",
+          "vinyl listening bars miami",
+          "miami listening room",
+          "listening bars miami"
+        ],
+        "metrics": "Keyword text only,no cached metrics. No volume/competition claim. Generic live-music/location rows discarded; no best ranking inferred.",
+        "distinctiveness": "Recorded-vinyl selector discovery versus live band/piano/jazz or outdoor orchestra screening. Three operator-specific decisions: public/member access, table/private buyout, timed listening sessions. Original sequence/detail/track-identification listening plan; rooms not in city hub,not a city-name substitution."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout with candidate edits; git diff --check clean.",
+        "editorial": "Full actual candidate HTML independently reviewed. Three vinyl rooms and operator-specific public/member,table/buyout,timed-session distinctions; original listening sequence/detail/track-identification plan. Distinct from live-jazz and orchestra guides. One H1,correct title/description/canonical/OG/WebPage/BreadcrumbList,early verified music,two directTelegramCTAs,hub and threepublishedneighbors. No copied fixedhours,prices,liveavailability,guaranteedquiet/stock,firsthand/affiliation claims. Existingpages only intendeddiscovery/dateModified changes;oldfactualreviewdatespreserved.",
+        "music": "Fresh oEmbedHTTP200 ShryderSeason/Shaddow-Topic; existingmodule,noautoplay.",
+        "responsive": "Shared CSS inspected:760px single-column cards/grid/player,full-width actions,fluid16:9iframe,wrapping source links.",
+        "visual_preview": "Local browser preview unavailable through supported browser surface; full HTML/CSS review before publication,live preview pending.",
+        "source_availability": "Seven core operator/hotel/booking URLs freshly readable with web research. Six directHTTP200;Dantehomepage directHTTP403 after one safe retry,readable through web. Official Tock/Resy destinations JSshells,not used as proof of bookable inventory. OpenTable availability URL inaccessible through web; venue-linked profile read successfully instead,terms only. No reservation/inquiry sent."
+      },
+      "decisions": [
+        "Omit conflicting400hours and unclear agegate,booking-defaultdates,packageprice arithmetic,undatedevents and availability claims.",
+        "Tock/Resy JS shells do not establish current bookable seats; direct operator routes remain enquiry/read-terms guidance.",
+        "No first/best/quiet guarantee,firsthandvisit,sponsorship or venue playlist/stock claim."
+      ],
+      "maintenance": "Current main2ffbdc179ba0defda178d09ee066dfe0075c010a, recursive tree and persistent state reconciled. No pending/todayrun; allpublishedqueuefilespresent. PriorpageHTTP200,candidate404. Pattaya11–17complete;18JDMdeferred. FourPattayaeventsarchived;Dec1Cornercontextpast. No futuredate copied into newguide. Existingmanual/unrelatedpages preserved; three discovery/dateModified edits only with corresponding sitemaplastmods; oldfactualreviewdates preserved.",
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2026-12-31",
       "property_number": 7,
       "city": "Miami",
