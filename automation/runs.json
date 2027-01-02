@@ -8,8 +8,8 @@
       "target_query": "theatro municipal rio tour",
       "path": "cities/rio-de-janeiro/theatro-municipal/index.html",
       "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/rio-de-janeiro/theatro-municipal/",
-      "status": "deployment_pending",
-      "commit_sha": null,
+      "status": "deployed",
+      "commit_sha": "57dfaf76949fe40d849772993eee79e13381d3a6",
       "research_sources": [
         {
           "url": "https://theatromunicipal.rj.gov.br/setor-educativo/",
@@ -86,7 +86,7 @@
         "editorial": "Full actual HTML independently reviewed. Correct regularsame-day vs specialthematic/Fever vsperformance distinctions,entry/language/holidaychecks and originalmusicianquestion/route/laterlistening plan. OneH1,correctmetadata/canonical/OG/WebPage/BreadcrumbList,earlyverifiedartistplayer,two directTelegramCTAs,hub and threepublishedneighbors. No fixedprices/sessiontimes/durations,guaranteedbackstage/rehearsalorcurrentseat,firsthand/partnershipclaims. DatedFever no-ticket observation nottheatreclosure. Existingthreepages onlydiscovery/dateModified edits;oldreviewdatespreserved.",
         "music": "Fresh oEmbedHTTP200 ShryderSeason/Shaddow-Topic; existingRio module,noautoplay.",
         "responsive": "SharedCSS inspected:760px single-column cards/grid/player/checklist,full-widthactions,fluid16:9iframe,wrappingsourcelinks.",
-        "visual_preview": "Localbrowserpreviewunavailable throughsupportedbrowser surface;fullHTML/CSS reviewbeforepublication,livepreviewpending.",
+        "visual_preview": "Live desktop browser preview passed: readable hero, working section navigation, aligned three-column visit cards and source links. The YouTube player loaded Shryder Season by Shaddow - Topic with a Play control. Browser DOM confirmed the expected title, canonical, one H1 and two direct Telegram links. Mobile CSS inspected; mobile rendering and a local preview were not available through the supported browser surface.",
         "source_availability": "Allcoretheatre/charter/program/Feverprimarysources freshlyread throughwebresearch. Fiveoperator/state URLs directHTTP503afterone saferetry; notinterpretedasclosure,readableprimarycontentthroughwebincluding46pagecharter. Fever directHTTP200and no-ticketmessage checked. No booking/contactsent."
       },
       "decisions": [
@@ -102,7 +102,45 @@
         }
       ],
       "deployment": {
-        "status": "pending"
+        "status": "completed",
+        "conclusion": "success",
+        "workflow_run_id": 53227729285,
+        "workflow_url": "https://github.com/shaddowmusic/shryder-search-empire/actions/runs/53227729285",
+        "verified_at": "2027-01-02T01:15:05.754631+00:00",
+        "public_checks": [
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/rio-de-janeiro/theatro-municipal/",
+            "status": 200,
+            "guide_link_or_canonical": true,
+            "title": "Theatro Municipal Rio: Tours, Tickets & Visit Planning | SHRYDER",
+            "canonical": "https://shaddowmusic.github.io/shryder-search-empire/cities/rio-de-janeiro/theatro-municipal/",
+            "property_marker": true,
+            "h1_count": 1,
+            "music_embed": true,
+            "direct_telegram_ctas": 2
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/rio-de-janeiro/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/rio-de-janeiro/jazz-clubs/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/rio-de-janeiro/record-stores/",
+            "status": 200,
+            "guide_link_or_canonical": true
+          },
+          {
+            "url": "https://shaddowmusic.github.io/shryder-search-empire/sitemap.xml",
+            "status": 200,
+            "guide_link_or_canonical": true
+          }
+        ],
+        "method": "GitHub Pages workflow succeeded for exact production SHA 57dfaf76949fe40d849772993eee79e13381d3a6. Fresh public HTTP content and live desktop browser checks passed. This records deployment verification, not Google indexing."
       }
     },
     {
