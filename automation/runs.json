@@ -2,6 +2,110 @@
   "version": 1,
   "runs": [
     {
+      "date_bangkok": "2027-01-02",
+      "property_number": 7,
+      "city": "Rio de Janeiro",
+      "target_query": "theatro municipal rio tour",
+      "path": "cities/rio-de-janeiro/theatro-municipal/index.html",
+      "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/rio-de-janeiro/theatro-municipal/",
+      "status": "deployment_pending",
+      "commit_sha": null,
+      "research_sources": [
+        {
+          "url": "https://theatromunicipal.rj.gov.br/setor-educativo/",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "Regular public tours use same-day box office on boulevard13deMaio; specialhistory/backstage/children formats separately announced. English/Spanish smaller groups/minimum condition. Fixed times/fares/capacity/staffname not copied."
+          ]
+        },
+        {
+          "url": "https://theatromunicipal.rj.gov.br/fale-conosco/",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "PraçaFloriano s/n Centro address; official info and education-service-charter links. Informationdesk hours not generalized to tour schedule."
+          ]
+        },
+        {
+          "url": "https://theatromunicipal.rj.gov.br/wp-content/uploads/2026/12/Carta-de-Servi%C3%A7os-2026.pdf",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "Official linked2026charter,PDFphysicalpages41–46:regularpublic vsinstitutionalgroups vsthematic; same-dayregular tickets,holiday/pontofacultativo exclusions,smaller languagegroups,onlineFever thematic. No all-room guarantee/prices/fixedhours copied."
+          ]
+        },
+        {
+          "url": "https://www.transparencia.rj.gov.br/wp-content/uploads/2026/12/Carta-de-Servicos_Fundacao-Teatro-Municipal_-2026.pdf",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "State-hosted same46pagecharter corroborates currentoperatorlinked edition. Direct download503 initially; fully parsed through webresearch. No need storesourcePDFinrepo."
+          ]
+        },
+        {
+          "url": "https://theatromunicipal.rj.gov.br/programacao-beta/",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "Program index includes older announcements and differentrooms. No old date relabelled upcoming; follow datedfull event before purchase."
+          ]
+        },
+        {
+          "url": "https://feverup.com/m/151877",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "Fresh Jan2 content says no tickets for sale,despite historicalregular-tour descriptions. Duration/language/capacity differ from currentcharter; not used as currentbuy route. Availabilitysnapshot explicitlydatedonpage."
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z68yCwcvCOk&format=json",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "FreshHTTP200 ShryderSeason/Shaddow-Topic; existing verified Rio module."
+          ]
+        },
+        {
+          "url": "https://shaddowmusic.github.io/shryder-search-empire/cities/miami/listening-bars/",
+          "checked_at": "2027-01-02",
+          "supported_facts": [
+            "FreshHTTP200 MiamiProperty#8 marker; priorrunreconciled."
+          ]
+        }
+      ],
+      "search_intent": {
+        "source": "Keyword Tool guest / Google / Global / English",
+        "checked_at": "2027-01-02",
+        "suggestions": [
+          "theatro municipal rio tour",
+          "theatro municipal rio de janeiro tours",
+          "theatro municipal do rio de janeiro tour",
+          "tour guiado theatro municipal rio de janeiro",
+          "theatro municipal do rio de janeiro tickets"
+        ],
+        "metrics": "Keyword text only,no cachedmetrics. No volume/competitionclaim. UnrelatedRiofilm/safety/generaltravel andvirtualtour rows discarded.",
+        "distinctiveness": "Workingtheatre visitorintent: regularsame-daytour vsseparate thematicbackstage vsperformance ticket; correctentry/language/holidaychecks. Originalmusicianquestion/route/laterlistening plan distinctfromRiojazzclubs,sambagatherings andrecordshopping; notacityswap."
+      },
+      "qa": {
+        "validator": "PASS: python3 scripts/validate_factory.py against complete current checkout including actual candidate edits; git diff --check clean.",
+        "editorial": "Full actual HTML independently reviewed. Correct regularsame-day vs specialthematic/Fever vsperformance distinctions,entry/language/holidaychecks and originalmusicianquestion/route/laterlistening plan. OneH1,correctmetadata/canonical/OG/WebPage/BreadcrumbList,earlyverifiedartistplayer,two directTelegramCTAs,hub and threepublishedneighbors. No fixedprices/sessiontimes/durations,guaranteedbackstage/rehearsalorcurrentseat,firsthand/partnershipclaims. DatedFever no-ticket observation nottheatreclosure. Existingthreepages onlydiscovery/dateModified edits;oldreviewdatespreserved.",
+        "music": "Fresh oEmbedHTTP200 ShryderSeason/Shaddow-Topic; existingRio module,noautoplay.",
+        "responsive": "SharedCSS inspected:760px single-column cards/grid/player/checklist,full-widthactions,fluid16:9iframe,wrappingsourcelinks.",
+        "visual_preview": "Localbrowserpreviewunavailable throughsupportedbrowser surface;fullHTML/CSS reviewbeforepublication,livepreviewpending.",
+        "source_availability": "Allcoretheatre/charter/program/Feverprimarysources freshlyread throughwebresearch. Fiveoperator/state URLs directHTTP503afterone saferetry; notinterpretedasclosure,readableprimarycontentthroughwebincluding46pagecharter. Fever directHTTP200and no-ticketmessage checked. No booking/contactsent."
+      },
+      "decisions": [
+        "Usecurrentoperatorlinked2026charter overolderFeverregular-tourtiming/language copy; emptyFeverinventory notinterpretedastheatreclosure.",
+        "Separate regularsame-dayboxoffice fromdate-specificthematicFever tickets; no assumed backstage/rehearsal access orperformanceseat.",
+        "Omit volatileprices/fixedsessiontimes/durations/discounteligibility;askrouteaccessibilitydirectly."
+      ],
+      "maintenance": "Current main0954051f627f5657a53977678ddfdc2046151d3c,recursivetree/persistentstate reconciled. Nopending/todayrun;allpublishedqueuefilespresent. PriorpageHTTP200,candidate404. Pattaya11–17complete,18JDMdeferred;fourpasteventsarchived. No futureeventadded. Preserveunrelated/manualpages. Threeexistingpagesonlydiscovery/dateModified editswithcorrespondingsitemaplastmods;oldfactualreviewdatespreserved.",
+      "follow_up_checks": [
+        {
+          "url": "https://feverup.com/m/151877",
+          "reason": "DatedJan2no-ticket snapshot; recheck whenmaintaining thisguide,updateavailability note onlyafterfreshverification."
+        }
+      ],
+      "deployment": {
+        "status": "pending"
+      }
+    },
+    {
       "date_bangkok": "2027-01-01",
       "property_number": 8,
       "city": "Miami",
